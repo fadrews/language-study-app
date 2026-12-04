@@ -1,0 +1,2030 @@
+# Duolingo Spanish for English Learners — study dataset
+# Source: original Anki package; one row per source note (2,025 rows).
+# Encoding: UTF-8. Delimiter: TAB. Empty fields mean the source note did not supply a value.
+# type preserves the source grammar/vocabulary category. descriptors holds category-specific data as name=value pairs separated by semicolons.
+id	type	spanish	english	alternate_spanish	alternate_english	descriptors
+1414696042016	Pronouns & Determiners	Él	He			Gender=Masculine
+1414696215488	Pronouns & Determiners	Ella	She			Gender=Feminine
+1414696421512	Verbs Present Indicative	Comer	Eat			Yo=como; Tú=comes; Él=come; Nosotros=comemos; Ellos=comen
+1414696517678	Pronouns & Determiners	Tú	You	Usted		Plurality=Singular
+1414696794321	Pronouns & Determiners	Usted	You	Tú		Plurality=Singular
+1414696823858	Nouns	Manzana	Apple			Plural=Manzanas; Gender=Feminine; Article=La
+1414696865925	Nouns	Pan	Bread			Gender=Masculine; Article=El
+1414697016010	Nouns	Agua	Water			Gender=Feminine; Article=El
+1414697030552	Nouns	Leche	Milk			Gender=Feminine; Article=La
+1414705396928	Basic - Front & Back	Hola	Hello		Hi	
+1414705480567	Basic - Front & Back	Adiós	Bye		Goodbye	
+1414705506149	Basic - Front & Back	Buenos días	Good morning		Good day	
+1414705563125	Basic - Front & Back	Gracias	Thanks		Thank you	
+1414705637269	Basic - Front & Back	Mucho gusto	Nice To Meet you			
+1414705685208	Nouns	Día	Day			Plural=Días; Gender=Masculine; Article=El
+1414705758187	Basic - Front & Back	Buenas Noches	Good Night		Good Evening	
+1414705841120	Nouns	Noche	Night			Plural=Noches; Gender=Feminine; Article=La
+1414706185517	Adverbs, Conjunctions & Prepositions	No	No		Not	
+1414706469746	Basic - Front & Back	Perdón	Excuse Me	Disculpe	SorryPardonForgiveness	
+1414706793626	Basic - Front & Back	De Nada	You're welcome		You are welcome	
+1414706851139	Basic - Front & Back	Por favor	Please			
+1414706921067	Adverbs, Conjunctions & Prepositions	Sí	Yes			
+1414707015413	Basic - Front & Back	Lo siento	I'm Sorry	Perdón	I am Sorry	
+1414707081259	Basic - Front & Back	Disculpe	Excuse me	Perdón		
+1414707365183	Nouns	Español	Spanish			Gender=Masculine; Article=El
+1414707488073	Nouns	Inglés	English			Gender=Masculine; Article=El
+1414707556666	Pronouns & Determiners	Nosotros	We			Gender=Masculine
+1414707614813	Pronouns & Determiners	Nosotras	We			Gender=Feminine
+1414707826547	Pronouns & Determiners	Ustedes	You			Plurality=Plural
+1414707916670	Pronouns & Determiners	Ellos	They			Gender=Masculine
+1414707950946	Pronouns & Determiners	Ellas	They			Gender=Feminine
+1414708020118	Pronouns & Determiners	Los	The			Gender=Masculine; Plurality=Plural
+1414708080076	Pronouns & Determiners	Las	The			Gender=Feminine; Plurality=Plural
+1414708171025	Nouns	Vino	Wine			Gender=Masculine; Article=El
+1414708193593	Nouns	Libro	Book			Plural=Libros; Gender=Maculine; Article=El
+1414708206522	Nouns	Carta	Letter			Plural=Cartas; Gender=Feminine; Article=La
+1414708226666	Verbs Present Indicative	Escribir	Write			Yo=escribo; Tú=escribes; Él=escribe; Nosotros=escribimos; Ellos=escriben
+1414708957955	Verbs Present Indicative	Leer	Read			Yo=leo; Tú=lees; Él=lee; Nosotros=leemos; Ellos=leen
+1414709045998	Nouns	Diario	Newspaper	Periódico		Plural=Diarios; Gender=Masculine; Article=El
+1414709098166	Nouns	Persona	Person			Plural=Personas; Gender=Feminine; Article=La
+1414768240854	Nouns	Arroz	Rice			Gender=Masculine; Article=El
+1414768325574	Nouns	Pescado	Fish			Plural=Pescados; Gender=Masculine; Article=El
+1414768414032	Nouns	Huevo	Egg			Plural=Huevos; Gender=Masculine; Article=El
+1414768500632	Verbs Present Indicative	Cocinar	Cook			Yo=cocino; Tú=cocinas; Él=cocina; Nosotros=cocinamos; Ellos=cocinan
+1414768605683	Nouns	Pollo	Chicken			Gender=Masculine; Article=El
+1414768769157	Nouns	Queso	Cheese			Gender=Masculine; Article=El
+1414768780332	Nouns	Fruta	Fruit			Gender=Feminine; Article=La
+1414768790429	Nouns	Pasta	Pasta			Gender=Feminine; Article=La
+1414768799620	Nouns	Jugo	Juice			Gender=Masculine; Article=El
+1414768811040	Nouns	Naranja	Orange			Plural=Naranjas; Gender=Feminine; Article=La
+1414768822777	Nouns	Carne	Meat			Gender=Masculine; Article=El
+1414768885453	Nouns	Sopa	Soup			Gender=Femine; Article=La
+1414768901770	Nouns	Tomate	Tomato			Plural=Tomates; Gender=Masculine; Article=El
+1414768923758	Nouns	Almuerzo	Lunch			Gender=Masculine; Article=El
+1414768957306	Nouns	Fresa	Strawberry			Plural=Fresas; Gender=Feminine; Article=La
+1414769009687	Nouns	Limón	Lemon			Plural=Limones; Gender=Masculine; Article=El
+1414769031117	Nouns	Comida	Food			Gender=Feminine; Article=La
+1414789775015	Verbs Present Indicative	Hablar	Talk		To Speak	Yo=hablo; Tú=hablas; Él=habla; Nosotros=hablamos; Ellos=hablan
+1414792010083	Verbs Present Indicative	Beber	Drink	Tomar		Yo=bebo; Tú=bebes; Él=bebe; Nosotros=bebemos; Ellos=beben
+1414793383063	Ser, Estar, and other	Ser	Be	Estar		Tense=Present Indicative; Yo=soy; Tú=eres; Él=es; Nosotros=somos; Ellos=son
+1414796112485	Nouns	Papa	Potato			Plural=Papas; Gender=Feminine; Article=La
+1414796135143	Nouns	Salsa	Sauce		Salsa	Plural=Salsas; Gender=Feminine; Article=La
+1414796154576	Nouns	Cebolla	Onion			Plural=Cebollas; Gender=Feminine; Article=La
+1414796167071	Nouns	Cena	Supper		Dinner	Gender=Feminine; Article=La
+1414796181226	Nouns	Desayuno	Breakfast			Gender=Masculine; Article=El
+1414796211664	Nouns	Azúcar	Sugar			Gender=Maculine; Article=El
+1414796240778	Nouns	Sal	Salt			Gender=Masculine; Article=El
+1414796269141	Nouns	Menú	Menu			Plural=Menús; Gender=Masculine; Article=El
+1414796301468	Nouns	Emparedado	Sandwich			Plural=Emparedados; Gender=Masculine; Article=El
+1414796338718	Nouns	Cerveza	Beer			Plural=Cervezas; Gender=Feminine; Article=La
+1414796348774	Nouns	Vegetales	Vegetables			Gender=Masculine; Article=Los
+1414796383594	Nouns	Té	Tea			Gender=Masculine; Article=El
+1414876604138	Nouns	Nombre	Name			Plural=Nombres; Gender=Masculine; Article=El
+1414876685538	Nouns	Bola	Ball			Plural=Bolas; Gender=Feminine; Article=La
+1414876745577	Nouns	Bolígrafo	Pen	Pluma	Ballpoint Pen	Plural=Bolígrafos; Gender=Masculine; Article=El
+1414878578787	Nouns	Zapato	Shoe			Plural=Zapatos; Gender=Masculine; Article=El
+1414878629162	Nouns	Zona	Zone	Región	Area	Plural=Zonas; Gender=Feminine; Article=La
+1414878808639	Nouns	Visión	Vision		SightView	Gender=Feminine; Article=La
+1414878938093	Nouns	Viernes	Friday			
+1414879061915	Nouns	Víctima	Victim			Plural=Víctimas; Gender=Feminine; Article=La
+1414880067392	Nouns	Vez	Time	TiempoHoraRato		Plural=Veces; Gender=Feminine; Article=La
+1414880303970	Adverbs, Conjunctions & Prepositions	Una Vez	Once			
+1414880431756	Adverbs, Conjunctions & Prepositions	A veces	Sometimes			
+1414880893235	Basic - Front & Back	Por la noche	At night	En la noche		
+1414886504437	Nouns	Vestido	Dress			Plural=Vestidos; Gender=Masculine; Article=El
+1414886564038	Nouns	Verdad	Truth		Right	Gender=Feminine; Article=La
+1414886687196	Nouns	Verano	Summer		Dry Season	Gender=Masculine; Article=El
+1414886808700	Adverbs, Conjunctions & Prepositions	También	Also	Además	TooAs Well	
+1414886943916	Adverbs, Conjunctions & Prepositions	Además	Besides		In additionAlso	
+1414887022482	Adverbs, Conjunctions & Prepositions	Ya	Already		NowYesSureAnymoreNo longerRight now	
+1414887926055	Adverbs, Conjunctions & Prepositions	Únicamente	Only	Úinco (adjective)SolamenteSólo		
+1414888008840	Adverbs, Conjunctions & Prepositions	Totalmente	Totally			
+1414888061579	Adverbs, Conjunctions & Prepositions	Todavía	Yet	Aún	StillEven	
+1414888152595	Adverbs, Conjunctions & Prepositions	Aún	Still	Todavía	YetEven	
+1414888216775	Adverbs, Conjunctions & Prepositions	Adelante	Forward		Ahead	
+1414888412935	Adverbs, Conjunctions & Prepositions	Antes	Before	Anteriormente	FirstIn the past	
+1414888497356	Adverbs, Conjunctions & Prepositions	Alrededor	Around		About	
+1414888683619	Adverbs, Conjunctions & Prepositions	Anteriormente	Previously	Antes	Before	
+1414888787782	Adverbs, Conjunctions & Prepositions	Apenas	Barely		JustHardly	
+1414888862687	Adverbs, Conjunctions & Prepositions	Casi	Almost		Nearly	
+1414890070319	Pronouns & Determiners	Algo	Something		Anything	Gender=Masculine; Plurality=Singular
+1414890126060	Pronouns & Determiners	Ambas	Both	Los/Las Dos		Gender=Feminine; Plurality=Plural
+1414890217863	Pronouns & Determiners	Ambos	Both		Los/Las Dos	Gender=Masculine; Plurality=Plural
+1414945944774	Pronouns & Determiners	Caulquiera	Anybody	AlgunoAlguien	Any OneAnybodyAnyoneEither (of them)	
+1414946605958	Pronouns & Determiners	Cuánto	How many			Plurality=Singular
+1414946695296	Pronouns & Determiners	Cuántos	How Many			Plurality=Plural
+1414946943835	Pronouns & Determiners	Ninguno	Neither	Ni	NobodyNone	
+1414947051733	Pronouns & Determiners	Nadie	Nobody	Ninguno	No one	
+1414947080569	Pronouns & Determiners	Nada	Nothing			
+1414947154212	Pronouns & Determiners	Alguien	Somebody		SomeoneAnybodyAnyone	
+1414947630370	Pronouns & Determiners	Esto	This			Gender=Neutral
+1414947751298	Pronouns & Determiners	Éstos	These ones			Gender=Masculine
+1414947827992	Pronouns & Determiners	Éste	This one			Gender=Masculine
+1414948153950	Pronouns & Determiners	Eso	That		QueAquéllo	Gender=Neutral
+1414948370971	Pronouns & Determiners	Cuál	Which		Which oneWhat	Plurality=Singular
+1414948480932	Pronouns & Determiners	Cuáles	Which		Which onesWhat	Plurality=Plural
+1414948510543	Pronouns & Determiners	Qué	What	CuálCuáles	That	
+1414948744708	Pronouns & Determiners	Quién	Who			Plurality=Singular
+1414948795522	Pronouns & Determiners	Quiénes	Who			Plurality=Plural
+1414952809869	Nouns	Ventana	Window			Plural=Ventanas; Gender=Feminine; Article=La
+1414952850264	Nouns	Vehículo	Vehicle			Plural=Vehículo; Gender=Masculine; Article=El
+1414953062943	Nouns	Vecino	Neighbour (male)			Plural=Vecinos; Gender=Masculine; Article=El
+1414953119528	Nouns	Vaso	Glass		Vase	Plural=Vasos; Gender=Masculine; Article=El
+1414953259623	Nouns	Animal	Animal			Plural=Animales; Gender=Masculine; Article=El
+1414953283592	Nouns	Araña	Spider			Plural=Arañas; Gender=Feminine; Article=La
+1414953333557	Nouns	Caballo	Horse			Plural=Caballos; Gender=Masculine; Article=El
+1414953389605	Nouns	Cangrejo	Crab		Crayfish	Gender=Masculine; Article=El
+1414953450744	Nouns	Conejo	Rabbit			Gender=Masculine; Article=El
+1414953500743	Nouns	Elefante	Elephant			Plural=Elefantes; Gender=Masculine; Article=El
+1414953542620	Nouns	Gato	Cat			Plural=Gatos; Gender=Masculine; Article=El
+1414953588101	Nouns	Gata	Cat			Plural=Gatas; Gender=Feminine; Article=La
+1414953601975	Nouns	Mono	Monkey			Gender=Masculine; Article=El
+1414953671501	Nouns	Pájaro	Bird			Plural=Pájaros; Gender=Masculine; Article=El
+1414953719190	Nouns	Pato	Duck			Plural=Patos; Gender=Masculine; Article=El
+1414953749834	Nouns	Perro	Dog			Plural=Perros; Gender=Masculine; Article=El
+1414953774610	Nouns	Tortuga	Turtle			Plural=Tortugas; Gender=Feminine; Article=La
+1414954027516	Nouns	Oso	Bear			Gender=Masculine; Article=El
+1414954040393	Nouns	Pingüino	Penguin			Gender=Masculine; Article=El
+1414954070582	Nouns	Ratón	Mouse			Gender=Masculine; Article=El
+1414954134863	Nouns	León	Lion			Gender=Masculine; Article=El
+1414954169954	Nouns	Toro	Bull			Gender=Masculine; Article=El
+1414954199686	Nouns	Cerdo	Pig		Pork	Gender=Masculine; Article=El
+1414954244277	Nouns	Llave	Key			Plural=Llaves; Gender=Feminine; Article=La
+1414954417037	Nouns	Palabra	Word			Plural=Palabras; Gender=Feminine; Article=La
+1414954565599	Pronouns & Determiners	Mi	My			Plurality=Singular
+1414954712332	Pronouns & Determiners	Tu	Your	Su		Plurality=Singular
+1414954742728	Pronouns & Determiners	Su	His		HerYour (formal)Their	Plurality=Singular
+1414954783277	Pronouns & Determiners	Su	Hers		HisYour (formal)Their	Plurality=Singular
+1414954818947	Pronouns & Determiners	Su	Their		HisHerYour (formal)Their	Plurality=Singular
+1414954870864	Pronouns & Determiners	Mis	My			Plurality=Plural
+1414954890637	Pronouns & Determiners	Tus	Your	Sus		Plurality=Plural
+1414954904187	Pronouns & Determiners	Sus	His		HerYour (formal)Their	Plurality=Plural
+1414954946888	Pronouns & Determiners	Sus	Her		HisYour (formal)Their	Plurality=Plural
+1414954963698	Pronouns & Determiners	Sus	Their		HisHerYour (formal)	Plurality=Plural
+1414955380010	Adjevtives	Mío / Míos / Mía / Mías	Mine		My	
+1414955421423	Adjevtives	Tuyo / Tuyos / Tuya / Tuyas	Yours		Your (familiar)	
+1414955456547	Adjevtives	Suyo / Suyos / Suya / Suyas	Theirs		HisHersYours (formal)	
+1414955485809	Adjevtives	Nuestro / Nuestros / Nuestra / Nuestras	Ours		Our	
+1414956210273	Nouns	Abrigo	Coat			Plural=Abrigos; Gender=Masculine; Article=El
+1414956261700	Nouns	Pantalón	Pants		Trousers	Plural=Pantalones; Gender=Masculine; Article=El
+1414956355899	Nouns	Camisa	Shirt			Plural=Camisas; Gender=Feminine; Article=La
+1414956424945	Nouns	Sombrero	Hat			Plural=Sombreros; Gender=Masculine; Article=El
+1414956438912	Nouns	Ropa	Clothing			Plural=Ropas; Gender=Feminine; Article=La
+1414956455484	Nouns	Falda	Skirt			Plural=Faldas; Gender=Feminine; Article=La
+1414956540752	Nouns	Traje	Suit			Gender=Masculine; Article=El
+1414956552503	Nouns	Calcetines	Socks			Gender=Masculine; Article=Los
+1414956616110	Nouns	Gafas	Glasses			Gender=Feminine; Article=Las
+1414956637750	Nouns	Suéter	Sweater			Gender=Masculine; Article=El
+1414956686487	Nouns	Corbata	Tie			Gender=Femine; Article=La
+1414956736421	Nouns	Cinturón	Belt			Gender=Masculine; Article=El
+1414956768491	Nouns	Bota	Boot			Plural=Botas; Gender=Feminine; Article=La
+1414957757401	Adverbs, Conjunctions & Prepositions	Cómo	How		Pardon?Sorry?Excuse me?What!	
+1414957860408	Adverbs, Conjunctions & Prepositions	Cuándo	When			
+1414958122564	Nouns	Pregunta	Question			Plural=Preguntas; Gender=Feminine; Article=La
+1414958935299	Verbs Present Indicative	Caminar	Walk	Andar		Yo=camino; Tú=caminas; Él=camina; Nosotros=caminamos; Ellos=caminan
+1414959028989	Verbs Present Indicative	Correr	Run	Dirigir		Yo=corro; Tú=corres; Él=corre; Nosotros=corremos; Ellos=corren
+1414963729055	Verbs Present Indicative	Dormir	Sleep			Yo=duermo; Tú=duermes; Él=duerme; Nosotros=dormimos; Ellos=duermen
+1414963925495	Verbs Present Indicative	Hacer	Do		To Make	Yo=hago; Tú=haces; Él=hace; Nosotros=hacemos; Ellos=hacen
+1414964064050	Verbs Present Indicative	Nadar	Swim			Yo=nado; Tú=nadas; Él=nada; Nosotros=nadamos; Ellos=nadan
+1414964085686	Verbs Present Indicative	Oír	Hear	Escuchar	To Listen	Yo=oigo; Tú=oyes; Él=oye; Nosotros=oímos; Ellos=oyen
+1414964312418	Verbs Present Indicative	Pagar	Pay			Yo=pago; Tú=pagas; Él=paga; Nosotros=pagamos; Ellos=pagan
+1414964389557	Ser, Estar, and other	Poder	be able		Can	Tense=Present Indicative; Yo=puedo; Tú=puedes; Él=puede; Nosotros=podemos; Ellos=pueden
+1414964484895	Verbs Present Indicative	Querer	Want	Desear	To Love	Yo=quiero; Tú=quieres; Él=quiere; Nosotros=queremos; Ellos=quieren
+1414964574114	Verbs Present Indicative	Tener	Have			Yo=tengo; Tú=tienes; Él=tiene; Nosotros=tenemos; Ellos=tienen
+1414964645200	Verbs Present Indicative	Tocar	Touch		To Play (an instrument)	Yo=toco; Tú=tocas; Él=toca; Nosotros=tocamos; Ellos=tocan
+1414964766731	Verbs Present Indicative	Ir	Go			Yo=voy; Tú=vas; Él=va; Nosotros=vamos; Ellos=van
+1414964790056	Verbs Present Indicative	Ver	See			Yo=veo; Tú=ves; Él=ve; Nosotros=vemos; Ellos=ven
+1414965056505	Nouns	Color	Colour		color	Plural=Colores; Gender=Masculine; Article=El
+1414965104142	Adjevtives	Blanco / Blancos / Blanca / Blancas	White			
+1414965132369	Adjevtives	Rojo / Rojos / Roja / Rojas	Red			
+1414965144010	Adjevtives	Negro / Negros / Negra / Negras	Black			
+1414965159054	Adjevtives	Azul / Azules	Blue			
+1414965173653	Adjevtives	Amarillo / Amarillos / Amarilla / Amarillas	Yellow			
+1414965187307	Adjevtives	Verde / Verdes	Green			
+1414965217201	Adjevtives	Gris / Grises	Grey			
+1414965242442	Adjevtives	Naranja	Orange			
+1414965654676	Adverbs, Conjunctions & Prepositions	Aunque	Although		Even if	
+1414965693974	Adverbs, Conjunctions & Prepositions	Como	Like		AsI eat	
+1414965808731	Adverbs, Conjunctions & Prepositions	Cuando	When			
+1414965844747	Adverbs, Conjunctions & Prepositions	Mientras	While		As long as	
+1414965919519	Adverbs, Conjunctions & Prepositions	Ni	Nor		NeitherNot	
+1414965983843	Adverbs, Conjunctions & Prepositions	O	Or			"Notes=If the word after ""or"" starts with ""o"" or ""ho,"" then you have to use ""u"" instead of ""o."""
+1414966164607	Adverbs, Conjunctions & Prepositions	Pero	But	Sino		
+1414966198662	Adverbs, Conjunctions & Prepositions	Sino	But	Pero		
+1414966213471	Adverbs, Conjunctions & Prepositions	Porque	Because			
+1414966246577	Adverbs, Conjunctions & Prepositions	Por que	Why			
+1414966256579	Adverbs, Conjunctions & Prepositions	Que	That	QuéEseEsaEsoaquélaquélloaquélla	Than	
+1414966505903	Adverbs, Conjunctions & Prepositions	Si	If			
+1414966539215	Adverbs, Conjunctions & Prepositions	Y	And			"Notes=If the word after ""and"" starts with an ""i"" or ""hi"" (which sounds the same as ""i"" because the ""h"" in Spanish is always silent), then you need to use ""e"" instead of ""y."""
+1414972013584	Nouns	Tío	Uncle			Plural=Tíos; Gender=Masculine; Article=El
+1414972080933	Nouns	Tía	Aunt			Plural=Tías; Gender=Feminine; Article=La
+1414972100473	Nouns	Primo	Cousin			Plural=Primos; Gender=Masculine; Article=El
+1414972212565	Nouns	Papá	Dad		Papa	Plural=Papá; Gender=Masculine; Article=El
+1414972279756	Nouns	Mamá	Mom		Mama	Plural=Mamás; Gender=Feminine; Article=La
+1414972310696	Nouns	Padre	Father		Parent	Plural=Padres; Gender=Masculine; Article=El
+1414972342469	Nouns	Novio	Boyfriend			Gender=Masculine; Article=El
+1414972370015	Nouns	Novia	Girlfriend			Gender=Feminine; Article=La
+1414972394729	Nouns	Marido	Husband	Esposo		Gender=Masculine; Article=El
+1414972414311	Nouns	Madre	Mother			Plural=Madres; Gender=Feminine; Article=La
+1414972440284	Nouns	Hijo	Son		Child	Plural=Hijos; Gender=Mascline; Article=El
+1414972471558	Nouns	Hija	Daughter			Plural=Hijas; Gender=Feminine; Article=La
+1414972483979	Nouns	Hermana	Sister			Plural=Hermanas; Gender=Feminine; Article=La
+1414972515598	Nouns	Hermano	Brother		Sibling	Plural=Hermanos; Gender=Masculine; Article=El
+1414972533901	Nouns	Familia	Family			Plural=Familias; Gender=Feminine; Article=La
+1414972570317	Nouns	Esposa	Wife		Spouse	Gender=Feminine; Article=La
+1414972641687	Nouns	Esposo	Husband	Marido	Spouse	Gender=Masculine; Article=El
+1414972662474	Nouns	Bebé	Baby		Infant	Plural=Bebés; Gender=Masculine; Article=El
+1414972729946	Nouns	Abuela	Grandmother		Grandma	Plural=Abuelas; Gender=Feminine; Article=La
+1414972762653	Nouns	Abuelo	Grandfather		GrandpaGrandparent	Plural=Abuelos; Gender=Masculine; Article=El
+1414974611212	Adverbs, Conjunctions & Prepositions	A	To		AtByIn	
+1414974692565	Adverbs, Conjunctions & Prepositions	Acerca	About	Alrededor		
+1414974930607	Adverbs, Conjunctions & Prepositions	Cerca	Near			
+1414974991351	Adverbs, Conjunctions & Prepositions	Sobre	On top of		On Over	
+1414975057299	Adverbs, Conjunctions & Prepositions	Sin	Without			
+1414975103619	Adverbs, Conjunctions & Prepositions	Según	According to		it depends	
+1415030129091	Adverbs, Conjunctions & Prepositions	Al	To the		AtWhenOn the	"Notes=You must always contract ""a"" and ""el"" to ""al"""
+1415030167525	Adverbs, Conjunctions & Prepositions	Bajo	Under	Debajo	QuietlyI DecendShort	
+1415030308894	Adverbs, Conjunctions & Prepositions	Con	With			
+1415030538213	Adverbs, Conjunctions & Prepositions	Conmigo	With me			"Notes=You must always contract ""con"" and ""mi"" to ""conmigo"""
+1415030572483	Adverbs, Conjunctions & Prepositions	Contra	Against			
+1415030693235	Adverbs, Conjunctions & Prepositions	De	Of	Para	FromTo	Notes=A
+1415030797892	Adverbs, Conjunctions & Prepositions	Del	Of the		From theBy the	"Notes=You must always contract ""de"" and ""el"" to ""del"""
+1415030858862	Adverbs, Conjunctions & Prepositions	Desde	Since		From	
+1415030931698	Adverbs, Conjunctions & Prepositions	Durante	During		For	
+1415030969524	Adverbs, Conjunctions & Prepositions	Hasta	Until		Up toTo	
+1415031029429	Adverbs, Conjunctions & Prepositions	En	In		OnAt	
+1415031140624	Adverbs, Conjunctions & Prepositions	Entre	Between	En medio	AmongHe/She/It/You Enter	
+1415031435292	Adverbs, Conjunctions & Prepositions	Hacia	Towards		TowardTo	
+1415031920148	Por and Para	Gracias {{c1::Por}} la ayuda	Thanks for the help			Extra=Use POR to express GRATITUDE or apology
+1415032305924	Adverbs, Conjunctions & Prepositions	Ayer	Yesterday		Past	Notes=What do we call the day before today?
+1415032360194	Adverbs, Conjunctions & Prepositions	Hoy	Today		Nowadays	
+1415032375130	Nouns	La Mañana	Morning			Gender=Feminine
+1415032431867	Adverbs, Conjunctions & Prepositions	Mañana	Tomorrow		Future	
+1415032483998	Nouns	Calendario	Calendar			Plural=Calendarios; Gender=Masculine; Article=El
+1415032917319	Nouns	Tarde	Evening		AfternoonLateLater	Plural=Tardes; Gender=Feminine; Article=La
+1415032965157	Nouns	Abril	April			Gender=Masculine; Article=El
+1415033549638	Nouns	Agosto	August			Gender=Masculine; Article=El
+1415033741206	Nouns	Deciembre	December			Gender=Masculine; Article=El
+1415033864065	Nouns	Enero	January			Gender=Masculine; Article=El
+1415033886163	Nouns	Febrero	February			Gender=Masculine; Article=El
+1415033910620	Nouns	Julio	July			Gender=Masculine; Article=El
+1415034017772	Nouns	Junio	June			Gender=Masculine; Article=El
+1415034029002	Nouns	Marzo	March			Gender=Masculine; Article=El
+1415034047134	Nouns	Mayo	May			Gender=Masculine; Article=El
+1415034062896	Nouns	Noviembre	November			Gender=Masculine; Article=El
+1415034095309	Nouns	Octubre	October			Gender=Masculine; Article=El
+1415034112572	Nouns	Septiembre	September			Gender=Masculine; Article=El
+1415034140183	Nouns	Sábado	Saturday			Gender=Masculine; Article=El
+1415034276816	Nouns	Miércoles	Wednesday			
+1415034403062	Nouns	Lunes	Monday			
+1415034480420	Nouns	Jueves	Thursday			
+1415034509688	Nouns	Domingo	Sunday			
+1415034547817	Nouns	Año	Year			Plural=Años; Gender=Masculine; Article=El
+1415034616968	Nouns	Estación	Station		SeasonRadio station	Plural=Estaciónes; Gender=Feminine; Article=La
+1415034840679	Nouns	Temporada	Season	Estación		Plural=Temporadas; Gender=Feminine; Article=La
+1415035200007	Nouns	Semana	Week			Plural=Semanas; Gender=Feminine; Article=La
+1415035284630	Nouns	Segundo	Second			Plural=Segundos; Gender=Masculine; Article=El
+1415035367484	Pronouns & Determiners	Rato	[A]while	Mientras	Time	
+1415035489938	Nouns	Primavera	Spring		Primrose	Gender=Feminine; Article=La
+1415035551085	Nouns	Momento	Moment		Period	Plural=Momentos; Gender=Masculine; Article=El
+1415035613180	Nouns	Minuto	Minute			Plural=Minutos; Gender=Masculine; Article=El
+1415035646136	Nouns	Mes	Month		Myself	Plural=Meses; Gender=Masculine; Article=El
+1415035688386	Nouns	Invierno	Winter		Rainy season	Gender=Masculine; Article=El
+1415035737616	Nouns	Hora	Hour		TimeAppointment	Plural=Horas; Gender=Feminine; Article=La
+1415035853440	Nouns	Fiesta	Party		HolidayFestival	Plural=Fiestas; Gender=Feminine; Article=La
+1415037290571	Nouns	Baño	Bathroom		WashroomWatercloset	Plural=Baños; Gender=Masculine; Article=El
+1415037356422	Nouns	Cama	Bed			Plural=Camas; Gender=Feminine; Article=La
+1415037408767	Nouns	Cartera	Wallet		BillfoldPurse	Plural=Carteras; Gender=Feminine; Article=La
+1415038009705	Nouns	Cepillo	Brush			Plural=Cepillos; Gender=Masculine; Article=El
+1415038102509	Nouns	Cocina	Kitchen		He/She/It/You cook	Plural=Cocinas; Gender=Feminine; Article=La
+1415038156242	Nouns	Cuchara	Spoon			Plural=Cucharas; Gender=Feminine; Article=La
+1415038312711	Nouns	Cuchillo	Knife			Plural=Cuchillos; Gender=Masculine; Article=El
+1415038345622	Nouns	Cuna	Crib		CradleCot	Plural=Cunas; Gender=Feminine; Article=La
+1415038391822	Nouns	Dormitorio	Bedroom	Habitación	Dormitory	Plural=Dormitorios; Gender=Masculine; Article=El
+1415038476911	Nouns	Escalera	Ladder		StairsSteps	Plural=Escaleras; Gender=Feminine; Article=La
+1415038552293	Nouns	Escritorio	Desk		OfficeStudy	Plural=Escritorios; Gender=Masculine; Article=El
+1415038604457	Nouns	Espejo	Mirror			Plural=Espejos; Gender=Masculine; Article=El
+1415038645201	Nouns	Esponja	Sponge			Plural=Esponjas; Gender=Feminine; Article=La
+1415038677174	Nouns	Habitación	Room	SalaDormitorio	BedroomHabitat	Plural=Habitaciones; Gender=Feminine; Article=La
+1415038852972	Nouns	Horno	Oven		Furnace	Plural=Hornos; Gender=Masculine; Article=El
+1415038894305	Nouns	Jabón	Soap			Gender=Masculine; Article=El
+1415038948276	Nouns	Lámpara	Lamp			Plural=Lámparas; Gender=Feminine; Article=La
+1415038982974	Nouns	Lavadora	Washing Machine			Gender=Feminine; Article=La
+1415039079702	Verbs Present Indicative	Limpiar	Clean			Yo=limpio; Tú=limpias; Él=limpia; Nosotros=limpiamos; Ellos=limpian
+1415039156218	Nouns	Mesa	Table			Plural=Mesas; Gender=Feminine; Article=La
+1415039212588	Nouns	Paraguas	Umbrella		Umbrellas	Gender=Masculine; Article=El
+1415039252016	Nouns	Pared	Wall		SideFace	Plural=Paredes; Gender=Feminine; Article=La
+1415039424902	Nouns	Piscina	Swimming Pool		Pool	Plural=Piscinas; Gender=Feminine; Article=La
+1415039489779	Nouns	Piso	Floor		Ground	Gender=Masculine; Article=El
+1415039547349	Nouns	Plato	Plate		DishPlatter	Plural=Platos; Gender=Masculine; Article=El
+1415039571648	Nouns	Puerta	Door		Gate	Plural=Puertas; Gender=Feminine; Article=La
+1415039600199	Nouns	Rasuradora	Razor		Electric razorShaver	Plural=Rasuradoras; Gender=Feminine; Article=La
+1415039660703	Nouns	Refrigerador	Refrigerator		FridgeCooling unit	Gender=Masculine; Article=El
+1415039705933	Nouns	Sartén	Frying Pan		PanSkillet	Gender=Feminine; Article=La
+1415039839669	Nouns	Secadora	Dryer			Gender=Feminine; Article=La
+1415039878318	Nouns	Silla	Chair			Plural=Sillas; Gender=Feminine; Article=La
+1415039899802	Nouns	Sofá	Sofa		CouchSettee	Plural=Sofás; Gender=Masculine; Article=El
+1415039998107	Nouns	Sótano	Basement		Cellar	Gender=Masculine; Article=El
+1415040030391	Nouns	Taza	Cup	Copa		Plural=Tazas; Gender=Feminine; Article=La
+1415040098195	Nouns	Techo	Ceiling		Roof	Gender=Masculine; Article=El
+1415040129693	Nouns	Teléfono	Telephone		Phone	Plural=Teléfonos; Gender=Masculine; Article=El
+1415040162287	Nouns	Televisión	Television		T.V.	Gender=Feminine; Article=La
+1415041040176	Nouns	Tamaño	Size			Gender=Masculine; Article=El
+1415041087776	Adjevtives	Alto / Altos / Alta / Altas	Tall		High	
+1415041147158	Adjevtives	Bajo / Bajos / Baja / Bajas	Short	CortoPequeño	LowUnder	
+1415041281006	Adjevtives	Corto / Cortos / Corta / Cortas	Short	BajoPequeño	Brief	
+1415041340593	Adjevtives	Enorme / Enormes	Enormous		Huge	
+1415041393537	Adjevtives	Largo / Largos / Larga / Largas	Long			
+1415041445681	Adjevtives	Pequeño / Pequeños / Pequeña / Pequeñas	Small		YoungShortLittle one	
+1415041808707	Adjevtives	Grande / Grandes	Large		GreatBig	"Notes=Use ""Gran"" in front of singular nouns"
+1415046079968	Occupations	Abogado / Abogada	Lawyer			
+1415046096272	Occupations	Actor / Actriz	Actor/Actress			
+1415046137134	Occupations	Artista	Artist			
+1415046173571	Occupations	Atleta	Athlete			
+1415046203816	Occupations	Autor / Autora	Author			
+1415046226409	Occupations	Cajero / Cajera	Cashier			
+1415046246466	Occupations	Capitán / Capitana	Captain			
+1415046296202	Occupations	Cocinero / Cocinera	Cook			
+1415046319686	Occupations	Comandante	Commander			
+1415046347067	Occupations	Conductor / Conductora	Driver		Conductor	
+1415046367631	Nouns	Coronel	Colonel			Gender=Masculine; Article=El
+1415046412533	Occupations	Doctor / Doctora	Doctor	Médico(a)		
+1415046426359	Occupations	Empleado / Empleada	Employee			
+1415046533082	Occupations	Empresario / Empresaria	Buisnessman/womanEntrepreneur			
+1415046562378	Occupations	Enfermero / Enfermera	Nurse			
+1415046592053	Occupations	Especialista	Specialist			
+1415046863981	Occupations	Estudiante	Student			
+1415046883465	Occupations	Granjero / Granjera	Farmer			
+1415046911827	Nouns	Guardia	Guard			Plural=Guardias; Gender=Feminine; Article=La
+1415046960716	Occupations	Ingeniero / Ingeniera	Engineer			
+1415047274741	Nouns	Especialidad	Specialty			Gender=Feminine; Article=La
+1415047378410	Occupations	Jefe / Jefa	Boss			
+1415047395328	Occupations	Juez / Jueza	Judge			
+1415047487904	Occupations	Maestro / Maestra	Teacher			
+1415047513708	Occupations	Mesero / Mesera	Waiter/Waitress			
+1415047543706	Occupations	Panadero / Panadera	Baker			
+1415047577265	Occupations	Periodista	Journalist			
+1415047604147	Occupations	Poeta	Poet			
+1415047674621	Nouns	Policía	Police			Gender=Feminine; Article=La
+1415047696938	Nouns	Príncipe	Prince			Gender=Masculine; Article=El
+1415047725744	Nouns	Profesión	Profession		Occupation	Gender=Feminine; Article=La
+1415047773280	Occupations	Profesor / Profesora	Professor			
+1415047805247	Occupations	Rey / Reina	King/Queen			
+1415047841854	Occupations	Sacerdote / Sacerdotisa	Priest/Priestess			
+1415047892929	Occupations	Secretario / Secretaria	Secretary			
+1415047933698	Nouns	Soldado	Soldier			Plural=Soldados; Gender=Masculine; Article=El
+1415047950577	Nouns	Trabajo	Work		Job	Plural=Trabajos; Gender=Masculine; Article=El
+1415051241929	Adjevtives	Barato / Baratos / Barata / Baratas	Cheap			
+1415051267625	Adjevtives	Bilingüe	Bilingual			
+1415051307208	Adjevtives	Bonito / Bonitos / Bonita / Bonitas	Pretty		BeautifulLovely	
+1415051379553	Adjevtives	Bueno / Buenos / Buena / Buenas	Good			"Notes=Use ""Buen"" in front of Masculine Singular Nouns"
+1415051439256	Adjevtives	Capaz	Able		Capable	
+1415051465302	Adjevtives	Caro / Caros / Cara / Caras	Expensive		Cara (Feminine Singular) also means Face	
+1415051496207	Adjevtives	Cierto / Ciertos / Cierta / Ciertas	True	Verdadero	Certain	
+1415051545337	Adjevtives	Claro / Claros / Clara / Claras	Clear		LightBright	
+1415051599312	Adjevtives	Diferente / Diferentes	Different	DistintoOriginal		
+1415051804694	Adjevtives	Distinto / Distintos / Distinta / Distintas	Distinct		Different	
+1415051836368	Adjevtives	Duro / Duros / Dura / Duras	Hard	FuerteDificil	ToughStiff	
+1415051919495	Adjevtives	Familiar	Familiar		informal	
+1415051968428	Adjevtives	Feo / Feos / Fea / Feas	Ugly		UnpleasantBad	
+1415052013434	Adjevtives	Final / Finales	Final		EndUltimate	
+1415052057401	Adjevtives	Fuerte / Fuertes	Strong		HeavyHard	
+1415052301348	Adjevtives	Histórico / Históricos / Histórica / Históricas	Historical		Historic	
+1415052332165	Adjevtives	Importante / Importantes	Important			
+1415052403593	Adjevtives	Imposible	Impossible			
+1415052413752	Adjevtives	Inteligente / Inteligentes	Intelligent			
+1415052437251	Adjevtives	Joven / Jóvenes	Young			
+1415052497277	Adjevtives	Junto / Juntos / Junta / Juntas	Together		At the same timeBoth	Notes=Junta(s) as a noun means Meeting or Committee
+1415052728857	Adjevtives	Justo / Justos / Justa / Justas	Just	SóloApenas	Fair	
+1415052795520	Adjevtives	Local / Locales	Local			
+1415053842184	Adjevtives	Malo / Malos / Mala / Malas	Bad		Poor	"Notes=Use ""Mal"" in front of Masculine Singular Nouns"
+1415053907302	Adjevtives	Pobre / Pobres	Poor	Malo	ShappyBadPauper	
+1415054024660	Adjevtives	Mayor / Mayores	Older	Más viejoAntiguo	MajorGreaterElderly	
+1415054106491	Adjevtives	Mismo / Mismos / Misma / Mismas	Same	IgualIdéntico	EvenAnyway	
+1415054207776	Adjevtives	Necesario / Necesarios / Necesaria / Necesarias	Necessary		Inevitable	
+1415054272011	Adjevtives	Nuevo / Nuevos / Nueva / Nuevas	New			
+1415054302156	Adjevtives	Mejor / Mejores	Better		SuperiorHigher	
+1415056064989	Adjevtives	Menor / Menores	Younger	Más joven	MinorLess	
+1415056177782	Adjevtives	Natural / Naturales	Natural	Lógico	Native	
+1415056383808	Adjevtives	Normal / Normales	Normal		RegularOrdinary	
+1415056425775	Adjevtives	Pasado / Pasados / Pasada / Pasadas	Past		LastHappened	
+1415056491238	Adjevtives	Peor	Worse			
+1415056971640	Adjevtives	Personal / Personales	Personal			
+1415057018677	Adjevtives	Plano / Planos / Plana / Planas	Flat		PlaneLevel	
+1415057094132	Adjevtives	Popular / Populares	Popular			
+1415057135535	Adjevtives	Posible	Possible			
+1415057171952	Adjevtives	Positivo / Positivos / Positiva / Positvas	Positive			
+1415057216333	Adjevtives	Viejo / Viejos / Vieja / Viejas	Old			
+1415057294426	Adjevtives	Solo / Solos / Sola / Solas	Alone		SoloLonely	
+1415057433594	Adjevtives	Único / Únicos / Úinca / Úincas	Only	SóloSolamenteÚnicamente	UniqueExtraordinary	
+1415057565732	Adjevtives	Útil / Útiles	Useful			
+1415057594723	Adjevtives	Tradicional / Tradicionales	Traditional	Clásico		
+1415057623471	Adjevtives	Suficiente	Sufficient		Enough	
+1415057650129	Adjevtives	Rico / Ricos / Rica / Ricas	Rich		WealthyDelicious	
+1415057726767	Adjevtives	Seguro / Seguros / Segura / Seguras	Safe		SureSecure	
+1415057791396	Adjevtives	Siguiente / Siguientes	Following		Next	
+1415057844180	Adjevtives	Simple	Simple			
+1415057868988	Adjevtives	Responsable / Responsables	Responsable			
+1415057884640	Adjevtives	Reciente / Recientes	Recent			
+1415057919489	Adjevtives	Real / Reales	Real		Royal	
+1415057972128	Adjevtives	Rápido / Rápidos / Rápida / Rápidas	Quick		RapidFast	
+1415058019249	Adjevtives	Público / Públicos / Pública / Públicas	Public			
+1415058061210	Adjevtives	Próximo / Próximos / Próxima / Próximas	Next	Siguiente	CloseNear	
+1415058143958	Adjevtives	Propio / Propios / Propia / Propias	Own			
+1415058276914	Adjevtives	Primero / Primeros / Primera / Primeras	First	Antes	MainBasic	"Notes=User ""Primer"" in front of Masculine Singular Nouns"
+1415058413928	Adjevtives	Principal / Principales	Main	Primero	Principal	
+1415058472691	Adjevtives	Profesional / Profesionales	Professional			
+1415115153412	Verbs Present Indicative	Saber	Know (facts)	Conocer		Yo=sé; Tú=sabes; Él=sabe; Nosotros=sabemos; Ellos=saben
+1415115362165	Verbs Present Indicative	Estudiar	Study		To Review	Yo=estudio; Tú=estudias; Él=estudia; Nosotros=estudiamos; Ellos=estudian
+1415115465133	Verbs Present Indicative	Seguir	Follow		To Continue	Note (Yo)=Verbs ending in 'guir' change to 'go' in the first person present; Yo=sigo; Tú=sigues; Él=sigue; Nosotros=seguimos; Ellos=siguen
+1415115725267	Verbs Present Indicative	Jugar	Play	Tocar (To Play an Instrument)		Yo=juego; Tú=juegas; Él=juega; Nosotros=jugamos; Ellos=juegan
+1415115824288	Verbs Present Indicative	Encontrar	Find		To Encounter	Yo=encuentro; Tú=encuentras; Él=encuentra; Nosotros=encontramos; Ellos=encuentran
+1415115904127	Verbs Present Indicative	Quedar	Stay		To RemainTo Be LeftTo Be Located	Yo=quedo; Tú=quedas; Él=queda; Nosotros=quedamos; Ellos=quedan
+1415116016945	Verbs Present Indicative	Llevar	Take	Tomar	To CarryTo BringTo Wear	Yo=llevo; Tú=llevas; Él=lleva; Nosotros=llevamos; Ellos=llevan
+1415116306369	Verbs Present Indicative	Ayudar	Help			Yo=ayudo; Tú=ayudas; Él=ayuda; Nosotros=ayudamos; Ellos=ayudan
+1415116481220	Verbs Present Indicative	Abrir	Open			Yo=abro; Tú=abres; Él=abre; Nosotros=abrimos; Ellos=abren
+1415116680382	Verbs Present Indicative	Acabar	Finish	Terminar	To End	Yo=acabo; Tú=acabas; Él=acaba; Nosotros=acabamos; Ellos=acaban
+1415116754541	Verbs Present Indicative	Aceptar	Accept		To ApproveTo Agree to	Yo=acepto; Tú=aceptas; Él=acepta; Nosotros=aceptamos; Ellos=aceptan
+1415116874013	Verbs Present Indicative	Aparecer	Appear	Parecer	To Show Up	Note (Yo)=Verbs ending in 'cer' change to 'zco' in the first person present; Yo=aparezco; Tú=apareces; Él=aparece; Nosotros=aparecemos; Ellos=aparecen
+1415116925591	Verbs Present Indicative	Bajar	Lower	Reducir	To DecendTo Go Down	Yo=bajo; Tú=bajas; Él=baja; Nosotros=bajamos; Ellos=bajan
+1415117040997	Verbs Present Indicative	Buscar	Search For		To Look For	Yo=busco; Tú=buscas; Él=busca; Nosotros=buscamos; Ellos=buscan
+1415117142669	Verbs Present Indicative	Caber	Fit			Yo=quepo; Tú=cabes; Él=cabe; Nosotros=cabemos; Ellos=caben
+1415117215770	Verbs Present Indicative	Cerrar	Close		To Shut	Yo=cierro; Tú=cierras; Él=cierra; Nosotros=cerramos; Ellos=cierran
+1415117437225	Verbs Present Indicative	Comenzar	Commence	EmpezarIniciar	To StartTo Begin	Yo=comienzo; Tú=comienzas; Él=comienza; Nosotros=comenzamos; Ellos=comienzan
+1415118113718	Verbs Present Indicative	Volver	Return	Regresar	To Go Back	Yo=vuelvo; Tú=vuelves; Él=vuelve; Nosotros=volvemos; Ellos=vuelven
+1415118190801	Verbs Present Indicative	Visitar	Visit			Yo=visito; Tú=visitas; Él=visita; Nosotros=visitamos; Ellos=visitan
+1415118510376	Verbs Present Indicative	Venir	Come	Llegar	To Arrive	Yo=vengo; Tú=vienes; Él=viene; Nosotros=venimos; Ellos=vienen
+1415118626888	Verbs Present Indicative	Tomar	Take (possession)	Llevar	To Drink	Yo=tomo; Tú=tomas; Él=toma; Nosotros=tomamos; Ellos=toman
+1415118693654	Verbs Present Indicative	Soñar	Dream			Yo=sueño; Tú=sueñas; Él=sueña; Nosotros=soñamos; Ellos=sueñan
+1415118758720	Verbs Present Indicative	Sentir	Feel		To Regret	Yo=siento; Tú=sientes; Él=siente; Nosotros=sentimos; Ellos=sienten
+1415118922897	Verbs Present Indicative	Servir	Serve		To Work/Function	Yo=sirvo; Tú=sirves; Él=sirve; Nosotros=servimos; Ellos=sirven
+1415120190405	Verbs Present Indicative	Respetar	Respect			Yo=respeto; Tú=respetas; Él=respeta; Nosotros=respetamos; Ellos=respetan
+1415122284595	Verbs Present Indicative	Requerir	Require	Nesesitar	To NeedTo Request	Yo=requiero; Tú=requieres; Él=requiere; Nosotros=requerimos; Ellos=requieren
+1415122546784	Verbs Present Indicative	Recordar	Remember		To Remind	Yo=recuerdo; Tú=recuerdas; Él=recuerda; Nosotros=recordamos; Ellos=recuerdan
+1415122627662	Verbs Present Indicative	Probar	Taste		To TryTo Test	Yo=pruebo; Tú=pruebas; Él=prueba; Nosotros=probamos; Ellos=prueban
+1415122893652	Verbs Present Indicative	Presentar	Introduce		To Present	Yo=presento; Tú=presentas; Él=presenta; Nosotros=presentamos; Ellos=presentan
+1415123053349	Verbs Present Indicative	Pesar	Weigh		To be heavySorryGriefRemorse	Yo=peso; Tú=pesas; Él=pesa; Nosotros=pesamos; Ellos=pesan
+1415123188690	Verbs Present Indicative	Pensar	Think	Creer		Yo=pienso; Tú=piensas; Él=piensa; Nosotros=pensamos; Ellos=piensan
+1415123501750	Verbs Present Indicative	Parecer	Seem		To Appear	Note (Yo)=Verbs ending in 'cer' change to 'zco' in the first person present; Yo=parezco; Tú=pareces; Él=parece; Nosotros=parecemos; Ellos=parecen
+1415123546573	Verbs Present Indicative	Mostrar	Show	DemostrarPresentar	To Display	Yo=muestro; Tú=muestras; Él=muestra; Nosotros=mostramos; Ellos=muestran
+1415123720276	Verbs Present Indicative	Mirar	Look at		To Watch	Yo=miro; Tú=miras; Él=mira; Nosotros=miramos; Ellos=miran
+1415123826122	Verbs Present Indicative	Llegar	Come	Venir	To ArriveTo Reach	Yo=llego; Tú=llegas; Él=llega; Nosotros=llegamos; Ellos=llegan
+1415123954885	Verbs Present Indicative	Incluir	Include			Stem Change Note=Verbs ending in 'UIR' add 'Y' before the ending in the present tense; Yo=incluyo; Tú=incluyes; Él=incluye; Nosotros=incluimos; Ellos=incluyen
+1415124024652	Verbs Present Indicative	Importar	Import		To be of Importance (if used with a gustar-like construction)To be of concequenceTo Matter	Yo=importo; Tú=importas; Él=importa; Nosotros=importamos; Ellos=importan
+1415124122795	Verbs Present Indicative	Firmar	Sign			Yo=firmo; Tú=firmas; Él=firma; Nosotros=firmamos; Ellos=firman
+1415124189860	Ser, Estar, and other	Estar	Be	Ser		Tense=Present Indicative; Yo=estoy; Tú=estás; Él=está; Nosotros=estamos; Ellos=están
+1415125344597	Verbs Present Indicative	Entregar	Deliver		To hand over	Yo=entrego; Tú=entregas; Él=entrega; Nosotros=entregamos; Ellos=entregan
+1415125386372	Verbs Present Indicative	Entrar	Enter		To come inTo go in	Yo=entro; Tú=entras; Él=entra; Nosotros=entramos; Ellos=entran
+1415125465781	Verbs Present Indicative	Empezar	Begin	ComenzarIniciar	To Start	Yo=empiezo; Tú=empiezas; Él=empieza; Nosotros=empezamos; Ellos=empiezan
+1415125575039	Verbs Present Indicative	Decir	Say		To Tell	Yo=digo; Tú=dices; Él=dice; Nosotros=decimos; Ellos=dicen
+1415125656535	Verbs Present Indicative	Depender	Depend			Yo=dependo; Tú=dependes; Él=depende; Nosotros=dependemos; Ellos=dependen
+1415125746736	Verbs Present Indicative	Dar	Give			Yo=doy; Tú=das; Él=da; Nosotros=damos; Ellos=dan
+1415125774032	Verbs Present Indicative	Culpar	Blame		To AccuseTo Condemn	Yo=culpo; Tú=culpas; Él=culpa; Nosotros=culpamos; Ellos=culpan
+1415125837816	Verbs Present Indicative	Contar	Count			Yo=cuento; Tú=cuentas; Él=cuenta; Nosotros=contamos; Ellos=cuentan
+1415125866620	Verbs Present Indicative	Conocer	Know	Saber	To Meet	Note (Yo)=Verbs ending in 'cer' change to 'zco' in the first person present; Yo=conozco; Tú=conoces; Él=conoce; Nosotros=conocemos; Ellos=conocen
+1415126324824	Pronouns & Determiners	Aquel	That (Over there)			Gender=Masculine; Plurality=Singular
+1415126436512	Pronouns & Determiners	Aquella	That (over there)			Gender=Feminine; Plurality=Singular
+1415126451279	Pronouns & Determiners	Aquellos	Those (over there)			Gender=Masculine; Plurality=Plural
+1415126468574	Pronouns & Determiners	Aquellas	Those (Over there)			Gender=Feminine; Plurality=Plural
+1415126483806	Pronouns & Determiners	Cada	Every		Each	
+1415126533711	Pronouns & Determiners	Cualquier	Any	AlgunoAlgunaAlgunosAlgunas		
+1415126620249	Pronouns & Determiners	Mucho	A lot		ManyMuch	Gender=Masculine; Plurality=Singular
+1415126779365	Pronouns & Determiners	Muchos	A lot		ManyMuch	Gender=Masculine; Plurality=Plural
+1415126793190	Pronouns & Determiners	Ningún	None		No oneNobody	Gender=Masculine; Plurality=Singular (before noun)
+1415126938914	Pronouns & Determiners	Ninguna	None		No OneNobody	Gender=Feminine; Plurality=Singular
+1415126958544	Pronouns & Determiners	Poco	Few		LittleNot many	Gender=Masculine; Plurality=Singular
+1415127076165	Pronouns & Determiners	Poca	Few		LittleNot many	Gender=Feminine; Plurality=Singular
+1415127091631	Pronouns & Determiners	Pocos	Few		LittleNot many	Gender=Masculine; Plurality=Plural
+1415127104740	Pronouns & Determiners	Pocas	Few		LittleNot many	Gender=Feminine; Plurality=Plural
+1415128079159	Adverbs, Conjunctions & Prepositions	Absolutamente	Absolutely		Totally	
+1415128209921	Adverbs, Conjunctions & Prepositions	Actualmente	Currently			
+1415128239202	Adverbs, Conjunctions & Prepositions	Ahora	Now	YaAquí	A moment ago	
+1415131140282	Adverbs, Conjunctions & Prepositions	Allí	There			
+1415131173170	Adverbs, Conjunctions & Prepositions	Aproximadamente	Aproximately		AroundAbout	
+1415131222220	Adverbs, Conjunctions & Prepositions	Aquí	Here		Now	
+1415136594960	Adverbs, Conjunctions & Prepositions	Así	Like That		Like ThisThat Way	
+1415136715172	Adverbs, Conjunctions & Prepositions	Bastante	Enough	Suficiente	Plenty ofQuite a lot	
+1415136780165	Adverbs, Conjunctions & Prepositions	Bien	Well		GoodFine	
+1415136853657	Adverbs, Conjunctions & Prepositions	Completamente	Completely			
+1415136981383	Adverbs, Conjunctions & Prepositions	Debajo	Underneath		Beneath	
+1415137157892	Adverbs, Conjunctions & Prepositions	Definitivamente	Definitely			
+1415137856924	Adverbs, Conjunctions & Prepositions	Demasiado	Too Much		Too Many	
+1415139107807	Adverbs, Conjunctions & Prepositions	Despacio	Slowly	Lentamente	QuietlySoftly	
+1415139201753	Adverbs, Conjunctions & Prepositions	Lentamente	Slowly	Despacio		
+1415139231671	Adverbs, Conjunctions & Prepositions	Después	After		LateThenAfterwards	
+1415139294025	Adverbs, Conjunctions & Prepositions	Dónde	Where			
+1415139412087	Adverbs, Conjunctions & Prepositions	Entonces	Then	Después	WellAnyway	
+1415139523162	Adverbs, Conjunctions & Prepositions	Especialmente	Especially		Specially Particularly	
+1415139639615	Adverbs, Conjunctions & Prepositions	Exactamente	Exactly			
+1415139661626	Adverbs, Conjunctions & Prepositions	Fácilmente	Easily			
+1415139681141	Adverbs, Conjunctions & Prepositions	Finalmente	Finally			
+1415139699547	Adverbs, Conjunctions & Prepositions	Generalmente	Generally		Usually	
+1415139719200	Adverbs, Conjunctions & Prepositions	Igualmente	Equally		Likewise	
+1415139802889	Adverbs, Conjunctions & Prepositions	Inmediatamente	Immediately			
+1415139834023	Adverbs, Conjunctions & Prepositions	Jamás	Never	Nunca		
+1415139872882	Adverbs, Conjunctions & Prepositions	Lejos	Far		Far awayA long way off	
+1415139910090	Adverbs, Conjunctions & Prepositions	Luego	Later		AfterwardsThen	
+1415139984263	Adverbs, Conjunctions & Prepositions	Más	More		MostPlus	
+1415140084559	Adverbs, Conjunctions & Prepositions	Menos	Less	Menor	FewerLeast	
+1415140140849	Adverbs, Conjunctions & Prepositions	Muy	Very		Too	
+1415140278008	Adverbs, Conjunctions & Prepositions	Naturalmente	Naturally	Por SupuestoDesde Luego	Of course	
+1415140302705	Adverbs, Conjunctions & Prepositions	Normalmente	Normally		Usually	
+1415140330503	Adverbs, Conjunctions & Prepositions	Nuevamente	Once Again		Again	
+1415140422339	Adverbs, Conjunctions & Prepositions	Nunca	Never	Jamás		
+1415140470491	Adverbs, Conjunctions & Prepositions	Perfectamente	Perfectly			
+1415140512718	Adverbs, Conjunctions & Prepositions	Prácticamente	Practically		Virtually	
+1415140543451	Adverbs, Conjunctions & Prepositions	Principalmente	Principally		Mainly	
+1415140564586	Adverbs, Conjunctions & Prepositions	Probablemente	Probably	Seguramente		
+1415140583459	Adverbs, Conjunctions & Prepositions	Pronto	Soon		EarlyPrompt	
+1415140635124	Adverbs, Conjunctions & Prepositions	Quizá	Perhaps	Quizás	Maybe	
+1415140678316	Adverbs, Conjunctions & Prepositions	Quizás	Perhaps	Quizá	Maybe	
+1415140700397	Adverbs, Conjunctions & Prepositions	Rápidamente	Rapidly		Quickly	
+1415140728139	Adverbs, Conjunctions & Prepositions	Realmente	Really			
+1415140744475	Adverbs, Conjunctions & Prepositions	Recientemente	Recently	ReciénHace Poco		
+1415140763432	Adverbs, Conjunctions & Prepositions	Seguramente	Surely		ProbablyCertainly	
+1415140813999	Adverbs, Conjunctions & Prepositions	Siempre	Alway		StillAfter all	
+1415140846322	Adverbs, Conjunctions & Prepositions	Simplemente	Simply			
+1415140898221	Adverbs, Conjunctions & Prepositions	Solamente	Only	ÚnicamenteÚincasSólo		
+1415140953064	Adverbs, Conjunctions & Prepositions	Sólo	Only	ÚnicamenteÚincasSolamente	Just	
+1415141021579	Adverbs, Conjunctions & Prepositions	Por Supuesto	Of course	NaturalmenteDesde Luego		
+1415141093031	Adverbs, Conjunctions & Prepositions	Tampoco	Neither	NiNinguno	Either	
+1415141176657	Adverbs, Conjunctions & Prepositions	Tan	So			Notes=Tan + Como = As + As I.E. As strong as a horse = Tan fuerte como un caballo
+1415142818879	Nouns	Tren	Train			Plural=Trenes; Gender=Masculine; Article=El
+1415142922597	Nouns	Tijera	Scissors			Plural=Tijeras; Gender=Feminine; Article=Las
+1415142923880	Nouns	Tarjeta	Card			Plural=Tarjetas; Gender=Feminine; Article=La
+1415142956563	Nouns	Rueda	Wheel		Tire	Plural=Ruedas; Gender=Feminine; Article=La
+1415143020101	Nouns	Revista	Magazine		Journal	Plural=Revistas; Gender=Feminine; Article=La
+1415143059991	Nouns	Reloj	Clock		Watch	Plural=Relojes; Gender=Masculine; Article=El
+1415143100489	Nouns	Regla	Rule			Plural=Reglas; Gender=Feminine; Article=La
+1415143130689	Nouns	Radio	Radio			Plural=Radios; Gender=Masculine; Article=El
+1415143161109	Nouns	Puente	Bridge			Plural=Puentes; Gender=Masculine; Article=El
+1415143186700	Nouns	Maleta	Suitcase		TrunkBag	Plural=Maletas; Gender=Feminine; Article=La
+1415144771700	Nouns	Foto	Photo		PhotographPicture	Plural=Fotos; Gender=Feminine; Article=La
+1415201903261	Nouns	Polvo	Powder		Dust	Gender=Masculine; Article=El
+1415201949404	Nouns	Pluma	Feather		QuillPen	Plural=Plumas; Gender=Feminine; Article=La
+1415202004579	Nouns	Pieza	Piece		Part	Plural=Piezas; Gender=Feminine; Article=La
+1415202380477	Nouns	Periódico	Newspaper	Diario	PeriodicalPaper	Plural=Periódicos; Gender=Masculine; Article=El
+1415202447384	Nouns	Papel	Paper			Plural=Papeles; Gender=Masculine; Article=El
+1415202753691	Nouns	Pantalla	Screen			Gender=Feminine; Article=La
+1415204422164	Nouns	Página	Page		Chaper	Plural=Páginas; Gender=Feminine; Article=La
+1415204465069	Nouns	Objeto	Object		I object	Plural=Objetos; Gender=Masculine; Article=El
+1415204753735	Nouns	Nota	Note			Plural=Notas; Gender=Feminine; Article=La
+1415204785717	Nouns	Motor	Motor		Engine	Plural=Motores; Gender=Masculine; Article=El
+1415204825866	Nouns	Moto	Motorcycle		MotorbikeScooter	Plural=Motos; Gender=Feminine; Article=La
+1415204856941	Nouns	Moneda	Coin		Currency	Plural=Monedas; Gender=Feminine; Article=La
+1415205041442	Nouns	Mochila	Backpack		PacksackRucksack	Plural=Mochilas; Gender=Feminine; Article=La
+1415205096555	Nouns	Máquina	Machine			Plural=Máquinas; Gender=Feminine; Article=La
+1415205235200	Nouns	Mapa	Map			Plural=Mapas; Gender=Masculine; Article=El
+1415205420187	Nouns	Lista	List			Plural=Listas; Gender=Feminine; Article=La
+1415206854455	Nouns	Fuente	Fountain		Spring	Plural=Fuentes; Gender=Feminine; Article=La
+1415207369420	Nouns	Dólare	Dollar			Plural=Dolares; Gender=Masculine; Article=El
+1415207412177	Nouns	Documento	Document			Plural=Documentos; Gender=Masculine; Article=El
+1415207454456	Nouns	Dinero	Money			Gender=Masculine; Article=El
+1415207476716	Nouns	Cosa	Thing	Aparato		Plural=Cosas; Gender=Feminine; Article=La
+1415207502332	Nouns	Copa	Cup	Taza	Glass	Plural=Copas; Gender=Feminine; Article=La
+1415207563868	Nouns	Computadora	Computer			Plural=Computadoras; Gender=Feminine; Article=La
+1415207589538	Nouns	Columna	Column		Pillar	Plural=Columnas; Gender=Feminine; Article=La
+1415207625203	Nouns	Coche	Car	Auto	Automobile	Plural=Coches; Gender=Masculine; Article=El
+1415207716603	Nouns	Celular	Cellphone			Gender=CellMobile phone
+1415208776363	Nouns	Campana	Bell			Plural=Campanas; Gender=Feminine; Article=La
+1415208793677	Nouns	Cámara	Camera			Plural=Cámaras; Gender=Feminine; Article=La
+1415208837665	Nouns	Caja	Box		Case	Plural=Cajas; Gender=Feminine; Article=La
+1415208862795	Nouns	Cadena	Chain		String	Plural=Cadenas; Gender=Feminine; Article=La
+1415208889349	Nouns	Botella	Bottle			Plural=Botellas; Gender=Feminine; Article=La
+1415208912498	Nouns	Bomba	Bomb			Plural=Bombas; Gender=Feminine; Article=La
+1415208944705	Nouns	Bolsa	Bag	Maleta	PurseHandbag	Plural=Bolsas; Gender=Feminine; Article=La
+1415208986537	Nouns	Bicicleta	Bicycle		Bike	Plural=Bicicletas; Gender=Feminine; Article=La
+1415209016852	Nouns	Batería	Battery		Drum	Plural=Baterías; Gender=Feminine; Article=La
+1415209050389	Nouns	Barco	Boat		ShipVessel	Plural=Barcos; Gender=Masculine; Article=El
+1415209108094	Nouns	Bandera	Flag		Pennant	Plural=Banderas; Gender=Feminine; Article=La
+1415209141311	Nouns	Avión	Airplane		PlaneAircraftAeroplane	Gender=Masculine; Article=El
+1415209187193	Nouns	Autobús	Bus			Plural=Autobuses; Gender=Masculine; Article=El
+1415209357188	Nouns	Auto	Automobile	Coche	AutoCar	Plural=Autos; Gender=Masculine; Article=El
+1415209421638	Nouns	Arma	Weapon		Arms	Plural=Armas; Gender=Feminine; Article=La
+1415209483577	Nouns	Aparato	Apparatus		GadgetThing	Plural=Aparatos; Gender=Masculine; Article=El
+1415209563986	Nouns	Alcohol	Alcohol		Drink	Gender=Masculine; Article=El
+1415210339997	Nouns	Aceite	Oil			Gender=Masculine; Article=El
+1415211137690	Nouns	Universidad	University			Plural=Universidades; Gender=Feminine; Article=La
+1415212336872	Nouns	Torre	Tower			Plural=Torres; Gender=Feminine; Article=La
+1415212353488	Nouns	Territorio	Territory		Region	Gender=Masculine; Article=El
+1415212419946	Nouns	Terreno	Terrain		LandSoil	Gender=Masculine; Article=El
+1415212447837	Nouns	Salón	Living room		SalonSitting roomHall	Gender=Masculine; Article=El
+1415212610942	Nouns	Sala	Hall	Salón	LoungeRoom	Plural=Salas; Gender=Feminine; Article=La
+1415212668118	Nouns	Ruta	Route		Road	Plural=Rutas; Gender=Feminine; Article=La
+1415212700697	Nouns	Restaurante	Restaurant	El	Masculine	Plural=Restaurantes
+1415212740671	Nouns	Región	Region	Territorio	AreaZoneDistrict	Plural=Regiones; Gender=Feminine; Article=La
+1415213064425	Nouns	Puerto	Port		Harbor	Plural=Puertos; Gender=Masculine; Article=El
+1415213107442	Nouns	Pueblo	Town		Village	Plural=Pueblos; Gender=Masculine; Article=El
+1415213154291	Nouns	Plaza	Plaza		Square	Gender=Feminine; Article=La
+1415213198215	Nouns	Playa	Beach		Seaside	Plural=Playas; Gender=Feminine; Article=La
+1415213221734	Nouns	Pista	Trail		ClueTrack	Plural=Pistas; Gender=Feminine; Article=La
+1415213264927	Nouns	Patria	Native country		HomelandFatherland	Gender=Feminine; Article=La
+1415213312767	Nouns	Patio	Patio		CourtyardBackyard	Plural=Patios; Gender=Masculine; Article=El
+1415213354667	Nouns	Parque	Park			Gender=Masculine; Article=El
+1415213381966	Nouns	Palicio	Palace			Gender=Masculine; Article=El
+1415213517523	Nouns	País	Country	Nación	NationLand	Plural=Países; Gender=Masculine; Article=El
+1415213550457	Nouns	Oficina	Office			Gender=Feminine; Article=La
+1415213779493	Nouns	Oeste	West			Gender=Masculine; Article=El
+1415213804466	Nouns	Nación	Nation	País	Country	Plural=Naciones
+1415213860711	Nouns	Museo	Museum		Gallery	Plural=Museos; Gender=Masculine; Article=El
+1415219481410	Nouns	Lugar	Place		Seat	Plural=Lugares; Gender=Masculine; Article=El
+1415219525119	Nouns	Jardín	Garden		Yard	Plural=Jardines; Gender=Masculine; Article=El
+1415219558549	Nouns	Isla	Island			Plural=Islas; Gender=Feminine; Article=La
+1415219579094	Nouns	Instituo	Institute			Plural=Institutos; Gender=Masculine; Article=El
+1415219622333	Nouns	Institución	Institution		Establishment	Plural=Instituciones; Gender=Feminine; Article=La
+1415219667233	Nouns	Hotel	Hotel			Plural=Hoteles; Gender=Masculine; Article=El
+1415219695978	Nouns	Hospital	Hospital			Plural=Hospitales; Gender=Masculine; Article=El
+1415219722899	Nouns	Hogar	Home			Gender=Masculine; Article=El
+1415219746227	Nouns	Hacienda	Estate		RanchProperty	Plural=Haciendas; Gender=Feminine; Article=La
+1415219784134	Nouns	Galería	Gallery	Museo	BalconyCorridor	Gender=Feminine; Article=La
+1415219842352	Nouns	Frontera	Border		Frontier	Gender=Feminine; Article=La
+1415219881074	Nouns	Festival	Festival	Fiesta		Plural=Festivales; Gender=Masculine; Article=El
+1415219924149	Nouns	Esquina	Corner	Rincón		Gender=Feminine; Article=La
+1415219949162	Nouns	Escuela	School	ColegioAcademia		Plural=Escuelas; Gender=Feminine; Article=La
+1415221029268	Nouns	Edificio	Building			Plural=Edificios; Gender=Masculine; Article=El
+1415221064414	Nouns	Distancia	Distance			Gender=Feminine; Article=La
+1415221147722	Nouns	Departamento	Department		AppartmentCompartment	Gender=Masculine; Article=El
+1415221246500	Nouns	Cuarto	Room	SalaDormitorioHabitación	Four	
+1415221363700	Nouns	Costa	Coast		ShoreBank	Gender=Feminine; Article=La
+1415221400110	Nouns	Contienente	Continent		Container	Plural=Continentes; Gender=Masculine; Article=El
+1415221443900	Nouns	Comunidad	Community	Colonia		Plural=Comunidades; Gender=Feminine; Article=La
+1415221483187	Nouns	Colonia	Colony		Community	Gender=Feminine; Article=La
+1415222021647	Nouns	Ciudad	City		Town	Plural=Ciudades; Gender=Feminine; Article=La
+1415222061240	Nouns	Castillo	Castle			Plural=Castillos; Gender=Masculine; Article=El
+1415222113000	Nouns	Casa	House			Plural=Casas; Gender=Feminine; Article=La
+1415222147053	Nouns	Carretera	Road	Ruta		Plural=Carreteras; Gender=Feminine; Article=La
+1415222198418	Nouns	Cárcel	Prison		Jail	Gender=Feminine; Article=La
+1415222228982	Nouns	Capital	Capital			Gender=Feminine; Article=La
+1415222264522	Nouns	Calle	Street		Lane	Plural=Calles; Gender=Feminine; Article=La
+1415222301408	Nouns	Café	Coffee		Café	Plural=Cafés; Gender=Masculine; Article=El
+1415222343973	Nouns	Biblioteca	Library		CollectionBookshelf	Plural=Bibliotecas; Gender=Feminine; Article=La
+1415222431289	Nouns	Barrio	Neighborhood			Gender=Masculine; Article=El
+1415222474603	Nouns	Bar	Bar			Gender=Masculine; Article=El
+1415222494166	Nouns	Banco	Bank		BenchStook	Plural=Bancos; Gender=Masculine; Article=El
+1415222521436	Nouns	Avenida	Avenue		Boulevard	Gender=Feminine; Article=La
+1415222556365	Nouns	Área	Area	RegiónZona		Plural=Áreas; Gender=Feminine; Article=La
+1415222645006	Nouns	Agencia	Agency			Gender=Feminine; Article=La
+1415222674973	Nouns	Aeropuerto	Airport			Gender=Masculine; Article=El
+1415225940496	Nouns	Adulto	Adult (male)			Plural=Adultos; Gender=Masculine; Article=El
+1415225975457	Nouns	Adulta	Adult (femail)			Plural=Adultas; Gender=Feminine; Article=La
+1415225990745	Nouns	Amigo	Friend (male)			Plural=Amigos; Gender=Masculine; Article=El
+1415226426402	Nouns	Amiga	Friend (femail)			Plural=Amigas; Gender=Feminine; Article=La
+1415226440501	Nouns	Campesino	Peasant (male)		FarmerCountry Man	Plural=Campesinos; Gender=Masculine; Article=El
+1415226551425	Nouns	Campesina	Peasant (femail)			Plural=Campesinas; Gender=Feminine; Article=La
+1415226589861	Nouns	Ciudadano	Citizen (male)			Plural=Ciudadana; Gender=Masculine; Article=El
+1415226676759	Nouns	Ciudadana	Citizen (femail)			Plural=Ciudadanas; Gender=Feminine; Article=La
+1415226696217	Nouns	Enemigo	Enemy (male)			Plural=Enemigos; Gender=Masculine; Article=El
+1415226776482	Nouns	Enemiga	Enemy (femail)			Plural=Enemigas; Gender=Feminine; Article=La
+1415226794008	Nouns	Individuo	Individual (male)		Person	Plural=Individuos; Gender=Masculine; Article=El
+1415226843293	Nouns	Individua	Individual (femail)		Person	Plural=Individuas; Gender=Feminine; Article=La
+1415226870518	Nouns	Trabajador	Worker (male)		Employee	Plural=Trabajadores; Gender=Masculine; Article=El
+1415227031611	Nouns	Trabajadora	Worker (femail)		Employee	Gender=Feminine; Article=La
+1415227054498	Nouns	Vencina	Neighbor (femail)			Plural=Vencinas; Gender=Feminine; Article=La
+1415227141703	Nouns	Turismo	Turism			Gender=Masculine; Article=El
+1415227384952	Occupations	Testigo	Witness			
+1415227459155	Nouns	Señor	Sir		GentlemanMan	Gender=Masculine; Article=El
+1415227492504	Nouns	Señora	Madam		Lady	Gender=Feminine; Article=La
+1415227522270	Nouns	Revolución	Revolution			Gender=Feminine; Article=La
+1415227583873	Nouns	Población	Population		ColonyTown	Gender=Feminine; Article=La
+1415227620568	Nouns	Pareja	Couple	Par	PairPartner	Plural=Parejas; Gender=Feminine; Article=La
+1415227727986	Nouns	Matrimonio	Marrage		WeddingMatrimony	Gender=Masculine; Article=El
+1415227765375	Nouns	Humanidad	Humanity			Gender=Feminine; Article=La
+1415228026695	Nouns	Gente	People	Personas		Gender=Feminine; Article=La
+1415228094872	Nouns	Feria	Fair		Festival	Gender=Feminine; Article=La
+1415228204148	Nouns	Cultura	Culture			Plural=Culturas; Gender=Feminine; Article=La
+1415228237911	Nouns	Costumbre	Custom		Habbit	Plural=Costumbres; Gender=Feminine; Article=La
+1415228273734	Nouns	Compañera	Companion (femail)		Partner	Plural=Compañeras; Gender=Feminine; Article=La
+1415228318123	Nouns	Compañero	Companion (male)		Partner	Plural=Compañeros; Gender=Masculine; Article=El
+1415228342510	Nouns	Chico	Boy	Niño	YoungSmallSon	Plural=Chicos; Gender=Masculine; Article=El
+1415228404945	Nouns	Chica	Girl	Niña	YoungMaidDaughter	Plural=Chicas; Gender=Feminine; Article=La
+1415228468787	Nouns	Audiencia	Audience			Gender=Feminine; Article=La
+1415228560547	Nouns	Caballero	Gentleman	Señor	Knight	Plural=Caballeros; Gender=Masculine; Article=El
+1415288983861	Numbers	1	One			Number=Uno
+1415288995464	Numbers	Dos	Two			Number=2
+1415289005685	Numbers	Tres	Three			Number=3
+1415289020495	Numbers	Cuatro	Four			Number=4
+1415289030865	Numbers	Cinco	Five			Number=5
+1415289038592	Numbers	Seis	Six			Number=6
+1415289053074	Numbers	Siete	Seven			Number=7
+1415289067163	Numbers	Ocho	Eight			Number=8
+1415289091824	Numbers	Nueve	Nine			Number=9
+1415289099200	Numbers	Diez	Ten			Number=10
+1415289109859	Numbers	Once	Eleven			Number=11
+1415289119996	Numbers	Doce	Twelve			Number=12
+1415289127308	Numbers	Trece	Thirteen			Number=13
+1415289134721	Numbers	Catorce	Fourteen			Number=14
+1415289150261	Numbers	Quince	Fifteen			Number=15
+1415289174326	Numbers	Cincuente	Fifty			Number=50
+1415289203283	Numbers	Cuarenta	Forty			Number=40
+1415289213772	Numbers	Veinte	Twenty			Number=20
+1415289227301	Numbers	Treinta	Thirty			Number=30
+1415289251253	Numbers	Mil	Thousand			Number=1000
+1415289282917	Numbers	Sesenta	Sixty			Number=60
+1415289296756	Numbers	Setenta	Seventy			Number=70
+1415289674908	Nouns	Número	Number	Cifra	Size	Plural=Números; Gender=Masculine; Article=El
+1415289731438	Nouns	Mayoría	Majority			Gender=Feminine; Article=La
+1415289823965	Nouns	Metro	Meter		Subway	Plural=Metros; Gender=Masculine; Article=El
+1415289910098	Nouns	Par	Pair	Masculine	EvenCouple	Gender=El
+1415289989258	Nouns	Kilómetro	Kilometer			Plural=Kilómetros; Gender=Masculine; Article=El
+1415290038711	Nouns	Millón	Million			Plural=Millones; Gender=Masculine; Article=El
+1415290089876	Nouns	Tonelada	Ton			Plural=Toneladas; Gender=Feminine; Article=La
+1415290167078	Nouns	Mitad	Half			Gender=Feminine; Article=La
+1415290390694	Adjevtives	Tercero / Tercera	Third			"Notes=""Tercer "" is used before Masculine Singular Nouns"
+1415290418095	Adjevtives	Doble	Double			
+1415290972808	Verbs Preterite Indicative	Abrir	Opened			Yo=abrí; Tú=abriste; Él=abrió; Nosotros=abrimos; Ellos=abrieron
+1415291871280	Verbs Preterite Indicative	Alcanzar	Reached	Llegar		Note (Yo)=Verbs ending in 'zar' change to 'cé' in the first person past; Yo=alcancé; Tú=alcanzaste; Él=alcanzó; Nosotros=alcanzamos; Ellos=alcanzaron
+1415291977119	Verbs Preterite Indicative	Aparecer	Appeared	Parecer		Yo=aparecí; Tú=apareciste; Él=apareció; Nosotros=aparecimos; Ellos=aparecieron
+1415292094307	Verbs Preterite Indicative	Beber	Drank	Tomar		Yo=bebí; Tú=bebiste; Él=bebió; Nosotros=bebimos; Ellos=bebieron
+1415292183272	Verbs Preterite Indicative	Caer	Fell			Yo=caí; Tú=caíste; Él=cayó; Nosotros=cayómos; Ellos=cayeron
+1415292305536	Verbs Preterite Indicative	Comenzar	Commenced	EmpezarIniciar		Note (Yo)=Verbs ending in 'zar' change to 'cé' in the first person preterite; Yo=comencé; Tú=comenzaste; Él=comenzó; Nosotros=comenzamos; Ellos=comenzaron
+1415292642929	Verbs Preterite Indicative	Comer	Ate			Yo=comí; Tú=comiste; Él=comió; Nosotros=comimos; Ellos=comieron
+1415292723670	Verbs Preterite Indicative	Considerar	Considered			Yo=consideré; Tú=consideraste; Él=consideró; Nosotros=consideramos; Ellos=consideraron
+1415293015441	Verbs Preterite Indicative	Conseguir	Got	ObtenerLograr		Yo=conseguí; Tú=conseguiste; Él=consiguió; Nosotros=conseguimos; Ellos=consiguieron
+1415293132105	Verbs Preterite Indicative	Contestar	Answered	Responder		Yo=contesté; Tú=contestaste; Él=contestó; Nosotros=contestamos; Ellos=contestaron
+1415293608431	Verbs Preterite Indicative	Contar	Counted			Yo=conté; Tú=contaste; Él=contó; Nosotros=contamos; Ellos=contaron
+1415293733027	Verbs Preterite Indicative	Decidir	Decided			Yo=decidí; Tú=decidiste; Él=decidió; Nosotros=decidimos; Ellos=decidieron
+1415293901494	Verbs Preterite Indicative	Dejar	Left	Salir		Yo=dejé; Tú=dejaste; Él=dejó; Nosotros=dejamos; Ellos=dejaron
+1415294221535	Verbs Preterite Indicative	Decir	Said			Yo=dije; Tú=dijiste; Él=dijo; Nosotros=dijimos; Ellos=dijeron
+1415294402386	Verbs Preterite Indicative	Empezar	Started	ComenzarIniciar		Note (Yo)=Verbs ending in 'zar' change to 'cé' in the first person preterite; Yo=empecé; Tú=empezaste; Él=empezó; Nosotros=empezamos; Ellos=empezaron
+1415294597888	Verbs Preterite Indicative	Encontrar	Found			Yo=encontré; Tú=encontraste; Él=encontró; Nosotros=encontramos; Ellos=encontraron
+1415294656284	Verbs Preterite Indicative	Entrar	Entered			Yo=entré; Tú=entraste; Él=entró; Nosotros=entramos; Ellos=entraron
+1415294714979	Verbs Preterite Indicative	Escribir	Wrote			Yo=escribí; Tú=escribiste; Él=escribió; Nosotros=escribimos; Ellos=escribieron
+1415294767363	Ser, Estar, and other	Estar	Be	Ser		Tense=Preterite (past complete) Indicative; Yo=estuve; Tú=estuviste; Él=estuvo; Nosotros=estuvimos; Ellos=estuvieron
+1415294841492	Verbs Preterite Indicative	Explicar	Explained	Definir		Note (Yo)=Verbs ending in 'car' change to 'qué' in the first person preterite; Yo=expliqué; Tú=explicaste; Él=explicó; Nosotros=explicamos; Ellos=esplicaron
+1415294927566	Verbs Preterite Indicative	Ir	Went			Yo=fui; Tú=fuiste; Él=fue; Nosotros=fuimos; Ellos=fueron
+1415295185424	Ser, Estar, and other	Ser	Be	Estar		Tense=Preterite (past complete) Indicative; Yo=fui; Tú=fuiste; Él=fue; Nosotros=fuimos; Ellos=fueron
+1415295219480	Verbs Preterite Indicative	Ganar	Won			Yo=gané; Tú=ganaste; Él=ganó; Nosotros=ganamos; Ellos=ganaron
+1415295868994	Ser, Estar, and other	Gustar	Be Pleasing		To Like	Tense=Present Indicative; Yo=gusto; Tú=gustas; Él=gusta; Nosotros=gustamos; Ellos=gustan
+1415296052810	Verbs Preterite Indicative	Hablar	Spoke			Yo=hablé; Tú=hablaste; Él=habló; Nosotros=hablamos; Ellos=hablaron
+1415296435397	Verbs Preterite Indicative	Hacer	Did			Yo=hice; Tú=hiciste; Él=hizo; Nosotros=hicimos; Ellos=hicieron
+1415296476906	Verbs Preterite Indicative	Iniciar	Initiated	ComenzarEmpezar		Yo=inicié; Tú=iniciaste; Él=inició; Nosotros=iniciamos; Ellos=iniciaron
+1415296675083	Verbs Preterite Indicative	Insistir	Insisted			Yo=insistí; Tú=insististe; Él=insistió; Nosotros=insistimos; Ellos=insistieron
+1415297009089	Verbs Preterite Indicative	Intentar	Tried	ProbarTratar De		Yo=intenté; Tú=intentaste; Él=intentó; Nosotros=intentamos; Ellos=intentaron
+1415297117624	Verbs Preterite Indicative	Llamar	Called			Yo=llamé; Tú=llamaste; Él=llamó; Nosotros=llamamos; Ellos=llamaron
+1415297314447	Verbs Preterite Indicative	Llegar	Came	Venir		Note (Yo)=Verbs ending in 'gar' change to 'gué' in the first person preterite; Yo=llegué; Tú=llegaste; Él=llegó; Nosotros=llegamos; Ellos=llegaron
+1415297393833	Verbs Preterite Indicative	Llevar	Took	Tomar		Yo=llevé; Tú=llevaste; Él=llevó; Nosotros=llevamos; Ellos=llevaron
+1415297545742	Verbs Preterite Indicative	Llover	Rained			Él=llovió
+1415297722311	Verbs Preterite Indicative	Lograr	Got	ConseguirObtener		Yo=logré; Tú=lograste; Él=logró; Nosotros=logramos; Ellos=lograron
+1415297870819	Verbs Preterite Indicative	Mirar	Looked at			Yo=miré; Tú=miraste; Él=miró; Nosotros=miramos; Ellos=miraron
+1415298217108	Verbs Preterite Indicative	Mostrar	Showed			Yo=mostré; Tú=mostraste; Él=mostró; Nosotros=mostramos; Ellos=mostraron
+1415299068165	Verbs Preterite Indicative	Negar	Denied			Note (Yo)=Verbs ending in 'gar' change to 'gué' in the first person preterite; Yo=negué; Tú=negaste; Él=negó; Nosotros=negamos; Ellos=negaron
+1415299123966	Verbs Preterite Indicative	Obtener	Obtained			Yo=obtuve; Tú=obtuviste; Él=obtuvo; Nosotros=obtuvimos; Ellos=obtuvieron
+1415299213455	Verbs Preterite Indicative	Ocurrir	Occured			Yo=ocurrí; Tú=ocurriste; Él=ocurrió; Nosotros=ocurrimos; Ellos=ocurrieron
+1415299290391	Verbs Preterite Indicative	Oír	Heard			Yo=oí; Tú=oíste; Él=oyó; Nosotros=oímos; Ellos=oyeron
+1415299345846	Verbs Preterite Indicative	Pasar	Passed			Yo=pasé; Tú=Pasaste; Él=pasó; Nosotros=pasamos; Ellos=pasaron
+1415299436541	Verbs Preterite Indicative	Pensar	Thought	Creer		Yo=pensé; Tú=pensaste; Él=pensó; Nosotros=pensamos; Ellos=pensaron
+1415300154803	Verbs Preterite Indicative	Perder	Lost			Yo=perdí; Tú=perdiste; Él=perdió; Nosotros=perdimos; Ellos=perdieron
+1415300224952	Verbs Preterite Indicative	Permitir	Permitted			Yo=permití; Tú=permitiste; Él=permitió; Nosotros=permitimos; Ellos=permitieron
+1415300328765	Verbs Preterite Indicative	Pedir	Asked for			Yo=pedí; Tú=pediste; Él=pidió; Nosotros=pedimos; Ellos=pidieron
+1415300368208	Verbs Preterite Indicative	Preguntar	Asked	Pedir		Yo=pregunté; Tú=preguntaste; Él=preguntó; Nosotros=preguntamos; Ellos=preguntaron
+1415300576472	Verbs Preterite Indicative	Presentar	Introduced			Yo=presenté; Tú=presentaste; Él=presentó; Nosotros=presentamos; Ellos=presentaron
+1415300634335	Verbs Preterite Indicative	Poner	Put	Colocar		Yo=puse; Tú=pusiste; Él=puso; Nosotros=pusimos; Ellos=pusieron
+1415300700395	Verbs Preterite Indicative	Quedar	Stayed			Yo=quedé; Tú=quedaste; Él=quedó; Nosotros=quedamos; Ellos=quedaron
+1415301090144	Verbs Preterite Indicative	Querer	Wanted	Desear		Yo=quise; Tú=quisiste; Él=quiso; Nosotros=quisimos; Ellos=quisieron
+1415301155862	Verbs Preterite Indicative	Recibir	Received			Yo=recibí; Tú=recibiste; Él=recibió; Nosotros=recibimos; Ellos=recibieron
+1415306798435	Adverbs, Conjunctions & Prepositions	Recién	Recently	RecientementeHace Poco	Just	
+1415306947830	Verbs Preterite Indicative	Recordar	Remembered			Yo=recordé; Tú=recordaste; Él=recordó; Nosotros=recordamos; Ellos=redordaron
+1415306978382	Verbs Preterite Indicative	Responder	Responded	Contestar		Yo=respondí; Tú=respondiste; Él=respondió; Nosotros=respondimos; Ellos=respondieron
+1415307093883	Verbs Preterite Indicative	Sacar	Took out			Note (Yo)=Verbs ending in 'car' change to 'qué' in the first person preterite; Yo=saqué; Tú=sacaste; Él=sacó; Nosotros=sacamos; Ellos=sacaron
+1415307318444	Verbs Preterite Indicative	Salir	Left	DejarAbandonar		Yo=salí; Tú=saliste; Él=salió; Nosotros=salimos; Ellos=salieron
+1415307474742	Verbs Preterite Indicative	Seguir	Followed			Yo=seguí; Tú=seguiste; Él=siguió; Nosotros=seguimos; Ellos=siguieron
+1415307543716	Verbs Preterite Indicative	Sentir	Felt			Yo=sentí; Tú=sentiste; Él=sintió; Nosotros=sentimos; Ellos=sintieron
+1415307650423	Adverbs, Conjunctions & Prepositions	Siquiera	At least	Al menosPor lo menos		
+1415307704343	Verbs Preterite Indicative	Saber	Knew	Conocer		Yo=supe; Tú=supiste; Él=supo; Nosotros=supimos; Ellos=supieron
+1415307725601	Verbs Preterite Indicative	Terminar	Finished	Acabar		Yo=terminé; Tú=terminaste; Él=terminó; Nosotros=terminamos; Ellos=terminaron
+1415307798253	Verbs Preterite Indicative	Tocar	Touched			Note (Yo)=Verbs ending in 'car' change to 'qué' in the first person preterite; Yo=toqué; Tú=tocaste; Él=tocó; Nosotros=tocamos; Ellos=tocaron
+1415307859829	Verbs Preterite Indicative	Tomar	Took (possession)	llevar		Yo=tomé; Tú=tomaste; Él=tomó; Nosotros=tomamos; Ellos=tomaron
+1415307920967	Verbs Preterite Indicative	Tener	Had			Yo=tuve; Tú=tuviste; Él=tuvo; Nosotros=tuvimos; Ellos=tuvieron
+1415307961387	Verbs Preterite Indicative	Ver	Saw			Yo=vi; Tú=viste; Él=vio; Nosotros=vimos; Ellos=vieron
+1415308040272	Verbs Preterite Indicative	Venir	Came	Llegar		Yo=vine; Tú=viniste; Él=vino; Nosotros=vinimos; Ellos=vinieron
+1415308117017	Verbs Preterite Indicative	Volver	Returned	Regresar		Yo=volví; Tú=volviste; Él=volvió; Nosotros=volvimos; Ellos=volvieron
+1415308642690	Verbs Preterite Indicative	Acabar	Finished	Terminar		Yo=acabé; Tú=acabaste; Él=acabó; Nosotros=acabamos; Ellos=acabaron
+1415308712724	Verbs Preterite Indicative	Aceptar	Accepted			Yo=acepté; Tú=aceptaste; Él=aceptó; Nosotros=aceptamos; Ellos=aceptaron
+1415308743042	Verbs Preterite Indicative	Ayudar	Helped			Yo=ayudé; Tú=ayudaste; Él=ayudó; Nosotros=ayudamos; Ellos=ayudaron
+1415308789891	Verbs Preterite Indicative	Bajar	Decended			Yo=bajé; Tú=bajaste; Él=bajó; Nosotros=bajamos; Ellos=bajaron
+1415308860270	Verbs Preterite Indicative	Buscar	Searched for			Note (Yo)=Verbs ending in 'car' change to 'qué' in the first person preterite; Yo=busqué; Tú=buscaste; Él=buscó; Nosotros=buscamos; Ellos=buscaron
+1415308933271	Verbs Preterite Indicative	Caber	Fit			Yo=cupe; Tú=cupiste; Él=cupo; Nosotros=cupimos; Ellos=cupieron
+1415308970295	Verbs Preterite Indicative	Caminar	Walked	Andar		Yo=caminé; Tú=caminaste; Él=caminó; Nosotros=caminamos; Ellos=caminaron
+1415309017284	Verbs Preterite Indicative	Cerrar	Closed			Yo=cerré; Tú=cerraste; Él=cerró; Nosotros=cerramos; Ellos=cerraron
+1415309054961	Verbs Preterite Indicative	Cocinar	Cooked			Yo=cociné; Tú=cocinaste; Él=cocinó; Nosotros=cocinamos; Ellos=cocinaron
+1415309091150	Verbs Preterite Indicative	Conocer	Knew	Saber		Yo=conocí; Tú=conociste; Él=conoció; Nosotros=conocimos; Ellos=conocieron
+1415309134851	Verbs Preterite Indicative	Correr	Ran	Dirigir		Yo=corrí; Tú=corriste; Él=corrió; Nosotros=corrimos; Ellos=corrieron
+1415309166866	Verbs Preterite Indicative	Culpar	Blamed			Yo=culpé; Tú=culpaste; Él=culpó; Nosotros=culpamos; Ellos=culparon
+1415309271671	Verbs Preterite Indicative	Dar	Gave			Yo=di; Tú=diste; Él=dio; Nosotros=dimos; Ellos=dieron
+1415309301217	Verbs Preterite Indicative	Depender	Depended			Yo=dependí; Tú=dependiste; Él=dependió; Nosotros=dependimos; Ellos=dependieron
+1415309353281	Verbs Preterite Indicative	Dormir	Slept			Yo=dormí; Tú=dormiste; Él=durmió; Nosotros=dormimos; Ellos=durmieron
+1415309414482	Verbs Preterite Indicative	Entregar	Delivered			Note (Yo)=Verbs ending in 'gar' change to 'gué' in the first person preterite; Yo=entregué; Tú=entregaste; Él=entregó; Nosotros=entregamos; Ellos=entregaron
+1415309471636	Verbs Preterite Indicative	Estudiar	Studied			Yo=estudié; Tú=estudiaste; Él=estudió; Nosotros=estudiamos; Ellos=estudiaron
+1415309509203	Verbs Preterite Indicative	Importar	Imported			Yo=importé; Tú=importaste; Él=importó; Nosotros=importamos; Ellos=importaron
+1415309576371	Verbs Preterite Indicative	Incluir	Included			Yo=incluí; Tú=incluiste; Él=incluyó; Nosotros=incluimos; Ellos=incluyeron
+1415309609072	Verbs Preterite Indicative	Jugar	Played	Tocar (Played an Instrument)		Note (Yo)=Verbs ending in 'gar' change to 'gué' in the first person preterite; Yo=jugué; Tú=jugaste; Él=jugó; Nosotros=jugamos; Ellos=jugaron
+1415309648198	Verbs Preterite Indicative	Leer	Read			Yo=leí; Tú=leíste; Él=leyó; Nosotros=leímos; Ellos=leyeron
+1415309706318	Verbs Preterite Indicative	Limpiar	Cleaned			Yo=limpié; Tú=limpiaste; Él=limpió; Nosotros=limpiamos; Ellos=limpiaron
+1415310076447	Verbs Preterite Indicative	Nadar	Swam			Yo=nadé; Tú=nadate; Él=nadó; Nosotros=nadamos; Ellos=nadaron
+1415310115165	Verbs Preterite Indicative	Pagar	Paid			Note (Yo)=Verbs ending in 'gar' change to 'gué' in the first person preterite; Yo=pagué; Tú=pagaste; Él=pagó; Nosotros=pagamos; Ellos=pagaron
+1415310141698	Verbs Preterite Indicative	Parecer	Seemed			Yo=parecí; Tú=pareciste; Él=pareció; Nosotros=parecimos; Ellos=parecieron
+1415310186005	Verbs Preterite Indicative	Pesar	Weighed			Yo=pesé; Tú=pesaste; Él=pesó; Nosotros=pesamos; Ellos=pesaron
+1415310240026	Verbs Preterite Indicative	Poder	Could			Yo=pude; Tú=pudiste; Él=pudo; Nosotros=pudimos; Ellos=pudieron
+1415310268293	Verbs Preterite Indicative	Probar	Tasted			Yo=probé; Tú=probaste; Él=probó; Nosotros=probamos; Ellos=probaron
+1415310313891	Verbs Preterite Indicative	Requerir	Requiered	Necesitar		Yo=requerí; Tú=requeriste; Él=requirió; Nosotros=requerimos; Ellos=requirieron
+1415310360360	Verbs Preterite Indicative	Respetar	Respected			Yo=respeté; Tú=respetaste; Él=respetó; Nosotros=respetamos; Ellos=respetaron
+1415310412019	Verbs Preterite Indicative	Visitar	Visited			Yo=visité; Tú=visitaste; Él=visitó; Nosotros=visitamos; Ellos=visitaron
+1415376514616	Verbs Present Indicative	Conseguir	Get	Obtener	To Obtain	Note (Yo)=Verbs ending in 'guir' change to 'go' in the first person present; Yo=consigo; Tú=consigues; Él=consigue; Nosotros=conseguimos; Ellos=consiguen
+1415376593191	Verbs Present Indicative	Obtener	Obtain	Conseguir	Get	Yo=obtengo; Tú=obtienes; Él=obtiene; Nosotros=obtenemos; Ellos=obtienen
+1415376643355	Verbs Present Indicative	Contestar	Answer	Responder		Yo=contesto; Tú=contestas; Él=contasta; Nosotros=contestamos; Ellos=contestan
+1415376764295	Verbs Present Indicative	Decidir	Decide		To ResolveTo Settle	Yo=decido; Tú=decides; Él=decide; Nosotros=decidimos; Ellos=deciden
+1415376815062	Verbs Present Indicative	Explicar	Explain			Yo=explico; Tú=explicas; Él=explica; Nosotros=expliamos; Ellos=explican
+1415376856338	Verbs Present Indicative	Iniciar	Initiate	ComenzarEmpezar	StartBegin	Yo=inicio; Tú=inicias; Él=inicia; Nosotros=iniciamos; Ellos=inician
+1415376929764	Verbs Present Indicative	Insistir	Insist			Yo=insisto; Tú=insistes; Él=insiste; Nosotros=insistimos; Ellos=insisten
+1415377271504	Verbs Present Indicative	lograr	Achieve		To GetTo Obtain	Yo=logro; Tú=lograslogra; Él=logramos; Nosotros=logran
+1415377576358	Verbs Present Indicative	Negar	Deny		To Refuse	Yo=niego; Tú=niegas; Él=niega; Nosotros=negamos; Ellos=niegan
+1415377903297	Verbs Present Indicative	Ocurrir	Occur		To Happen	Yo=ocurro; Tú=ocurres; Él=ocurre; Nosotros=ocurrimos; Ellos=ocurren
+1415377973455	Verbs Present Indicative	Sacar	Take Out		To Stick Out	Yo=saco; Tú=sacas; Él=saca; Nosotros=sacamos; Ellos=sacan
+1415378101399	Verbs Preterite Indicative	Soñar	Dreamed			Yo=soñé; Tú=soñaste; Él=soñó; Nosotros=soñamos; Ellos=soñaron
+1415378164940	Verbs Preterite Indicative	Servir	Served			Yo=serví; Tú=serviste; Él=sirvió; Nosotros=servimos; Ellos=sirvieron
+1415378375431	Verbs Present Indicative	Alcanzar	Reached	Llegar	To CatchTo Catch up with	Yo=alcanzo; Tú=alcanzas; Él=alcanza; Nosotros=alcanzamos; Ellos=alcanzan
+1415378464851	Verbs Present Indicative	Caer	Fall			Yo=caigo; Tú=caes; Él=cae; Nosotros=caemos; Ellos=caen
+1415378580853	Verbs Present Indicative	Considerar	Consider		To Think	Yo=considero; Tú=consideras; Él=considera; Nosotros=consideramos; Ellos=consideran
+1415378880771	Verbs Present Indicative	Dejar	Leave	SalirPartir	To AbandonTo Allow	Yo=dejo; Tú=dejas; Él=deja; Nosotros=dejamos; Ellos=dejan
+1415379011153	Verbs Present Indicative	Ganar	Win		To EarnTo Gain	Yo=gano; Tú=ganas; Él=gana; Nosotros=ganamos; Ellos=ganan
+1415379126199	Verbs Present Indicative	Intentar	Try	ProbarTratar De	To Attempt	Yo=intento; Tú=intentas; Él=intenta; Nosotros=intentamos; Ellos=intentan
+1415379199818	Verbs Present Indicative	Llamar	Call		To Name	Yo=llamo; Tú=llamas; Él=llama; Nosotros=llamamos; Ellos=llaman
+1415379265435	Verbs Present Indicative	Llover	Rain			Yo=lluevo; Tú=llueves; Él=llueve; Nosotros=llovemos; Ellos=llueven
+1415379314901	Verbs Present Indicative	Pasar	Pass		To Go ByTo Happen	Yo=paso; Tú=pasas; Él=pasa; Nosotros=pasamos; Ellos=pasan
+1415379641976	Verbs Present Indicative	Pedir	Ask for		To Request	Yo=pido; Tú=pides; Él=pide; Nosotros=pedimos; Ellos=piden
+1415380105196	Verbs Present Indicative	Perder	Lose			Yo=pierdo; Tú=pierdes; Él=pierde; Nosotros=perdemos; Ellos=pierden
+1415380156997	Verbs Present Indicative	Permitir	Permit		To Allow	Yo=permito; Tú=permites; Él=permite; Nosotros=permitimos; Ellos=permiten
+1415380208203	Verbs Present Indicative	Poner	To Put	Colocar	To PlaceTo Set	Yo=pongo; Tú=pones; Él=pone; Nosotros=ponemos; Ellos=ponen
+1415380373466	Verbs Present Indicative	Preguntar	Ask	Pedir	To QuestionTo Inquire	Yo=pregunto; Tú=preguntas; Él=pregunta; Nosotros=pregutamos; Ellos=preguntan
+1415380561690	Verbs Present Indicative	Recibir	Receive		To Welcome	Yo=recibo; Tú=recibes; Él=recibe; Nosotros=recibimos; Ellos=reciben
+1415380919865	Verbs Present Indicative	Responder	Respond	Contestar	To AnswerTo Reply to	Yo=respondo; Tú=respondes; Él=responde; Nosotros=respondemos; Ellos=responden
+1415380977358	Verbs Present Indicative	Salir	Go Out		To Leave	Yo=salgo; Tú=sales; Él=sale; Nosotros=salimos; Ellos=salen
+1415381969936	Verbs Present Indicative	Terminar	Finish	Acabar	To End	Yo=termino; Tú=terminas; Él=termina; Nosotros=terminamos; Ellos=terminan
+1415383811804	Verbs Present Indicative	Volar	Fly			Yo=vuelo; Tú=vuelas; Él=vuela; Nosotros=volamos; Ellos=vuelan
+1415383968685	Verbs Present Indicative	Vivir	Live			Yo=vivo; Tú=vives; Él=vive; Nosotros=vivimos; Ellos=viven
+1415384101934	Ser, Estar, and other	Valer	Be Worth		To Cost	Tense=Present Indicative; Yo=valgo; Tú=vales; Él=vale; Nosotros=valemos; Ellos=valen
+1415384463505	Verbs Present Indicative	Usar	Use	Utilizar	Wear	Yo=uso; Tú=usas; Él=usa; Nosotros=usamos; Ellos=usan
+1415384486626	Verbs Present Indicative	Tratar	Treat	Curar	To Handle	Yo=trato; Tú=tratas; Él=trata; Nosotros=tratamos; Ellos=tratan
+1415384529252	Verbs Present Indicative	Trabajar	Work	Servir		Yo=trabajo; Tú=trabajas; Él=trabaja; Nosotros=trabajamos; Ellos=trabajan
+1415384562129	Verbs Present Indicative	Tirar	Throw		To Throw AwayTo HurlTo ShootTo Discard	Yo=tiro; Tú=tiras; Él=tira; Nosotros=tiramos; Ellos=tiran
+1415384607859	Verbs Present Indicative	Secar	Dry		To dry upTo dry off	Yo=seco; Tú=secas; Él=seca; Nosotros=secamos; Ellos=secan
+1415384656437	Verbs Present Indicative	Salvar	Save		To Rescue	Yo=salvo; Tú=salvas; Él=salva; Nosotros=salvamos; Ellos=salvan
+1415384697304	Verbs Present Indicative	Saltar	Jump		To LeapTo SkipTo Omit	Yo=salto; Tú=saltas; Él=salta; Nosotros=saltamos; Ellos=saltan
+1415384742545	Verbs Present Indicative	Reservar	Reserve		To Keep	Yo=reservo; Tú=reservas; Él=reserva; Nosotros=reservamos; Ellos=reservan
+1415385005411	Verbs Present Indicative	Regresar	Return	Volver	To Go Back	Yo=regreso; Tú=regresas; Él=regresa; Nosotros=regresamos; Ellos=regresan
+1415385110672	Verbs Present Indicative	Reconocer	Recognize			Note (Yo)=Verbs ending in 'cer' change to 'zco' in the first person present; Yo=reconozco; Tú=reconoces; Él=reconoce; Nosotros=reconocemos; Ellos=reconocen
+1415394563384	Verbs Present Indicative	Rechazar	Reject		To RefuseTo Push Back	Yo=rechazo; Tú=rechazas; Él=rechaza; Nosotros=rechazamos; Ellos=rechazan
+1415394622792	Verbs Present Indicative	Poseer	Possess	poseo		Yo=posees; Tú=posee; Él=poseemos; Nosotros=poseen
+1415394675023	Verbs Present Indicative	Pertenecer	Belong		To Pertain	Note (Yo)=Verbs ending in 'cer' change to 'zco' in the first person present; Yo=pertenezco; Tú=pertenences; Él=pertenence; Nosotros=pertenecemos; Ellos=pertenecen
+1415394735878	Verbs Present Indicative	Parar	Stop	Detener	To HaltTo Stand	Yo=paro; Tú=paras; Él=para; Nosotros=paramos; Ellos=paran
+1415394793574	Verbs Present Indicative	Ofrecer	Offer			Note (Yo)=Verbs ending in 'cer' change to 'zco' in the first person present; Yo=ofrezco; Tú=ofreces; Él=ofrece; Nosotros=ofrecemos; Ellos=ofrecen
+1415394828890	Verbs Present Indicative	Odiar	Hate			Yo=odio; Tú=odias; Él=odia; Nosotros=odiamos; Ellos=odian
+1415654214168	Verbs Present Indicative	Ocupar	Concern		To Take Up	Yo=ocupo; Tú=ocupas; Él=ocupa; Nosotros=ocupamos; Ellos=ocupan
+1415654289923	Verbs Present Indicative	Observar	Observe			Yo=observo; Tú=observas; Él=observa; Nosotros=observamos; Ellos=observan
+1415654338258	Verbs Present Indicative	Necesitar	Need	Requerir	To Require	Yo=necesito; Tú=necesitas; Él=necesita; Nosotros=necesitamos; Ellos=necesitan
+1415654408324	Verbs Present Indicative	Mezclar	Mix			Yo=mezclo; Tú=mezclas; Él=mezcla; Nosotros=mezclamos; Ellos=mezclan
+1415654466934	Verbs Present Indicative	Mejorar	Better		To Improve	Yo=mejoro; Tú=mejoras; Él=mejora; Nosotros=mejoramos; Ellos=mejoran
+1415654521260	Verbs Present Indicative	Manejar	Manage	Dirigir	To HandleTo Drive	Yo=manejo; Tú=manejas; Él=maneja; Nosotros=manejamos; Ellos=manejan
+1415654586201	Verbs Present Indicative	Llenar	Fill			Yo=lleno; Tú=llenas; Él=llena; Nosotros=llenamos; Ellos=llenan
+1415654629849	Verbs Present Indicative	Levantar	Lift		To Raise	Yo=levanto; Tú=levantas; Él=levanta; Nosotros=levantamos; Ellos=levantan
+1415654662953	Verbs Present Indicative	Interesar	Interest			Yo=intereso; Tú=interesas; Él=intersa; Nosotros=interesamos; Ellos=interesan
+1415654720126	Verbs Present Indicative	Girar	Turn		To revolve	Yo=giro; Tú=grias; Él=gira; Nosotros=giramos; Ellos=giran
+1415654751942	Verbs Present Indicative	Gastar	Spend			Yo=gasto; Tú=gastas; Él=gasta; Nosotros=gastamos; Ellos=gastan
+1415654784876	Verbs Present Indicative	Expresar	Espress			Yo=expreso; Tú=expresas; Él=expresa; Nosotros=expresamos; Ellos=expresan
+1415654828360	Verbs Present Indicative	Esperar	Wait		To Hope	Yo=espero; Tú=esperas; Él=espera; Nosotros=esperamos; Ellos=esperan
+1415824952974	Verbs Present Indicative	Entender	Understand	Comprender		Yo=entiendo; Tú=entiendes; Él=entiende; Nosotros=entendemos; Ellos=entienden
+1415825059675	Verbs Present Indicative	Dudar	Doubt			Yo=dudo; Tú=dudas; Él=duda; Nosotros=dudamos; Ellos=dudan
+1415825095176	Verbs Present Indicative	Desear	Desire		To WishTo Want	Yo=deseo; Tú=deseas; Él=desea; Nosotros=deseamos; Ellos=desean
+1415825136309	Verbs Present Indicative	Descansar	Rest			Yo=descanso; Tú=descansas; Él=descansa; Nosotros=descansamos; Ellos=descansan
+1415825170131	Verbs Present Indicative	Derrotar	Defeat			Yo=derroto; Tú=derrotas; Él=derrota; Nosotros=derrotamos; Ellos=derrotan
+1415825205404	Verbs Present Indicative	Curar	Cure		To Treat	Yo=curo; Tú=curas; Él=cura; Nosotros=curamos; Ellos=curan
+1415825241539	Verbs Present Indicative	Creer	Believe		To Think	Yo=creo; Tú=crees; Él=cree; Nosotros=creemos; Ellos=creen
+1415898965408	Verbs Present Indicative	Crear	Create		To Make	Yo=creo; Tú=creas; Él=crea; Nosotros=creamos; Ellos=crean
+1415899023066	Verbs Present Indicative	Costar	Cost			Yo=cuesto; Tú=cuestas; Él=cuesta; Nosotros=costamos; Ellos=cuestan
+1415899084207	Verbs Present Indicative	Cortar	Cut	Partir		Yo=corto; Tú=cortas; Él=corta; Nosotros=cortamos; Ellos=cortan
+1415899109280	Verbs Present Indicative	Continuar	Continue	Seguir		Yo=continúo; Tú=continúas; Él=continúa; Nosotros=continuamos; Ellos=continúan
+1415899160581	Verbs Present Indicative	Contener	Contain		To Hold	Yo=contengo; Tú=contienes; Él=contiene; Nosotros=contenemos; Ellos=contienen
+1415899195503	Verbs Present Indicative	Consultar	Consult		To seek advice	Yo=consulto; Tú=consultas; Él=consulta; Nosotros=consultamos; Ellos=consultan
+1415899233356	Verbs Present Indicative	Comprar	Buy		To Purchase	Yo=compro; Tú=compras; Él=compra; Nosotros=compramos; Ellos=compran
+1415899270052	Verbs Present Indicative	Cantar	Sing			Yo=canto; Tú=cantas; Él=canta; Nosotros=cantamos; Ellos=cantan
+1415899301843	Verbs Present Indicative	Andar	Walk	Caminar		Yo=ando; Tú=andas; Él=anda; Nosotros=andamos; Ellos=andan
+1415899355377	Verbs Present Indicative	Añadir	Add	AumentarSumar	To Increase	Yo=añado; Tú=añades; Él=añade; Nosotros=añadimos; Ellos=añaden
+1415899487787	Verbs Present Indicative	Afectar	Affect		To Pretend	Yo=afecto; Tú=afectas; Él=afecta; Nosotros=afectamos; Ellos=afectan
+1415901124567	Verbs Present Indicative	Alquilar	Rent			Yo=alquilo; Tú=alquilas; Él=alquila; Nosotros=alquilamos; Ellos=alquilan
+1415901190088	Verbs Present Indicative	Cambiar	Change			Yo=cambio; Tú=cambias; Él=cambia; Nosotros=cambiamos; Ellos=cambian
+1415901230506	Verbs Present Indicative	Despertar	Wake Up			Yo=despierto; Tú=despiertas; Él=despierta; Nosotros=despertamos; Ellos=despiertan
+1415901271954	Verbs Present Indicative	Establecer	Establish			Note (Yo)=Verbs ending in 'cer' change to 'zco' in the first person present; Yo=establezco; Tú=estableces; Él=establece; Nosotros=establecemos; Ellos=establecen
+1415901312739	Verbs Present Indicative	Evitar	Avoid		To Prevent	Yo=evito; Tú=evitas; Él=evita; Nosotros=evitamos; Ellos=evitan
+1415901348064	Verbs Present Indicative	Mantener	Maintain		To Keep	Yo=mantengo; Tú=mantienes; Él=mantiene; Nosotros=mantenemos; Ellos=mantienen
+1415901422863	Verbs Present Indicative	Morir	Die			Yo=muero; Tú=mueres; Él=muere; Nosotros=morimos; Ellos=mueren
+1415901455064	Verbs Present Indicative	Partir	Cut	Cortar	To BreakTo Leave	Yo=parto; Tú=partes; Él=parte; Nosotros=partimos; Ellos=parten
+1415901584191	Verbs Present Indicative	Producir	Produce			Note (Yo)=Verbs ending in 'cir' change to 'zco' in the first person present; Yo=produzco; Tú=produces; Él=produce; Nosotros=producimos; Ellos=producen
+1415901627129	Verbs Present Indicative	Realizar	Carry Out		To AchieveTo AttainTo Realize	Yo=realizo; Tú=realizas; Él=realiza; Nosotros=realizamos; Ellos=realizan
+1415902189457	Verbs Present Indicative	Repetir	Repeat			Yo=repito; Tú=repites; Él=repite; Nosotros=repetimos; Ellos=repiten
+1415902232989	Verbs Present Indicative	Resolver	Solve		To Resolve	Yo=resuelvo; Tú=resuelves; Él=resuelve; Nosotros=resolvemos; Ellos=resuelven
+1415987349967	Basic - Front & Back	Con qué frecuencia	How often			
+1415988669485	Verbs Present Indicative	Abandonar	Abandon	Dejar	To Leave BehindTo Quit	Yo=abandono; Tú=abandonas; Él=abandona; Nosotros=abandonamos; Ellos=abandonan
+1415988695368	Verbs Present Indicative	Aprender	Learn			Yo=aprendo; Tú=aprendes; Él=aprende; Nosotros=aprendemos; Ellos=aprenden
+1415988730588	Verbs Present Indicative	Aumentar	Increase	Añadir	To Add To	Yo=aumento; Tú=aumentas; Él=aumenta; Nosotros=aumentamos; Ellos=aumentan
+1415988824343	Verbs Present Indicative	Controlar	Control			Yo=controlo; Tú=controlas; Él=controla; Nosotros=controlamos; Ellos=controlan
+1415988870871	Verbs Present Indicative	Defender	Defend			Yo=defiendo; Tú=defiendes; Él=defiende; Nosotros=defendemos; Ellos=defienden
+1415988907434	Verbs Present Indicative	Demostrar	Demonstrate		To Show	Yo=demuestro; Tú=demuestras; Él=demuestra; Nosotros=demostramos; Ellos=demuestran
+1415988984031	Verbs Present Indicative	Descubrir	Discover			Yo=descubro; Tú=descubres; Él=descubre; Nosotros=descubrimos; Ellos=descubren
+1415989043169	Verbs Present Indicative	Elegir	Choose		To Elect	Note (Yo)=Verbs ending in 'gir' change to 'jo' in the first person present; Yo=elijo; Tú=eligues; Él=elige; Nosotros=elegimos; Ellos=eligen
+1415989090516	Verbs Present Indicative	Escuchar	Listen to		To Hear	Yo=escucho; Tú=escuchas; Él=escucha; Nosotros=escuchamos; Ellos=escuchan
+1415989189578	Verbs Present Indicative	Olvidar	Forget			Yo=olvido; Tú=olvidas; Él=olvida; Nosotros=olvidamos; Ellos=olvidan
+1415989245987	Verbs Present Indicative	Recuperar	Recover			Yo=recupero; Tú=recuperas; Él=recupera; Nosotros=recuperamos; Ellos=recuperan
+1415989281393	Verbs Present Indicative	Superar	Exceed		To Overcome	Yo=supero; Tú=superas; Él=supera; Nosotros=superamos; Ellos=superan
+1415996306202	Nouns	América	America			
+1415996323825	Nouns	Argentina	Argentina			
+1415996352708	Nouns	China	China			
+1415996374419	Nouns	España	Spain			
+1415996387758	Nouns	Europa	Europe			
+1415996439280	Nouns	Francia	France			Gender=Feminine; Article=La
+1415996460722	Nouns	Inglaterra	England			
+1415996473427	Nouns	México	Mexico			
+1415996479206	Nouns	París	Paris			
+1415996492228	Nouns	Roma	Rome			
+1415996531268	Adjevtives	Americano / Americanos / Americana / Americanas	American	Estadounidense		
+1415996633346	Adjevtives	Argentino / Argentinos / Argentina / Argentinas	Argentinian			
+1415996651888	Adjevtives	británico / británicos / británica / británicas	British			
+1415996688456	Adjevtives	Chino / Chinos / China / Chinas	Chinese			
+1415996721792	Adjevtives	Cubano / Cubanos / Cubana / Cubanas	Cuban			
+1415996752944	Adjevtives	Español / Españoles / Española / Españolas	Spanish			
+1415996844396	Adjevtives	Estadounidense / Estadounidenses	American	Americano		
+1415997305406	Adjevtives	Europeo / Europeos / Europea / Europeas	European			
+1415997341394	Adjevtives	Francés / Franceses / Francesa / Francesas	French			
+1415997429719	Adjevtives	Inglés / Inglesa	English			
+1415997534022	Adjevtives	Internacional / Internacionales	International			
+1415997638525	Adjevtives	Italiano / Italianos / Italiana / Italianas	Italian			
+1415997669047	Adjevtives	Mexicano / Mexicanos / Mexicana / Mexicanas	Mexican			
+1415997687233	Adjevtives	Norteamericano / Norteamericanos / Norteamericana / Norteamericanas	North American			
+1415997743439	Adjevtives	Extranjero / Extranjeros / Extranjera / Extranjeras	Foreign		Foreigner	
+1420846875331	Basic - Front & Back	Unos Cuantos	A Few			
+1434044873143	Nouns	Niña	Girl			Plural=Niñas; Gender=Feminine; Article=La
+1434044967313	Nouns	Mujer	Woman			Plural=Mujeres; Gender=Feminine; Article=La
+1434045000223	Nouns	Niño	Boy		Child	Plural=Niños; Gender=Masculine; Article=El
+1434045040526	Nouns	Hombre	Man			Plural=Hombres; Gender=Masculine; Article=El
+1434045112012	Pronouns & Determiners	Yo	I			Plurality=Singular
+1434045225918	Pronouns & Determiners	Un	A			Gender=Masculine; Plurality=Singular
+1434045269627	Pronouns & Determiners	Una	A			Gender=Feminine; Plurality=Singular
+1434045314944	Pronouns & Determiners	La	The			Gender=Feminine; Plurality=Singular
+1434045316454	Pronouns & Determiners	El	The			Gender=Masculine; Plurality=Singular
+1434580798697	Adjevtives	Vegetariano / Vegetarianos / Vegetariana / Vegetarianas	Vegetarian			
+1435256578179	Por and Para	Dos {{c1::POR}} dos son cuatro	Two times two is four			Extra=Use POR for MULTIPICATION
+1435256662334	Por and Para	Yo corro una vez {{c1::Por}} semana	I run once per week			Extra=Use POR for velocity, FREQUENCY and proportion
+1435256779694	Por and Para	Caminamos {{c1::POR}} el parque	We walk through the park			"Extra=Use POR when meaning ""THROUGH,"" ""along,"" ""by"" or ""in the area of""(Use PARA to indicate DESTINATION - El hombre dijó para el parque; The man left for the park)"
+1435256866925	Por and Para	Él me dio diez dólares {{c1::POR}} el libro	He gave me ten dollars for the book			Extra=Use POR when talking about EXCHANGE and COST(Use PARA to indicate a RECIPIENT - Este regalo es para ti; This gift is for you)
+1435259385754	Por and Para	Yo no leo {{c1::POR}} la noche	I do not read at (during the) night			"Extra=Use POR to express an undetermined, or general time, meaning ""during"""
+1435259611176	Por and Para	El hombre murió {{c1::POR}} falta de agua	The man died for lack of water			"Extra=Use POR to man ""Because of"" to express cause or reason"
+1435259666284	Por and Para	Estoy {{c1::PARA}} tomar café.	I'm in the mood to drink coffee			"Extra=In Latin AmericaUse ""Estar PARA"" to mean ""To be in favour of"" or ""In the mood for""And use ""Estar POR"" to mean ""is about to""In SpainUse ""Estar PARA"" to mean ""is about to""And use ""Estar POR"" to mean ""To be in favour of"" or ""In the mood for"""
+1435259828089	Basic - Front & Back	Por Adelantado	In advance			
+1435259854843	Basic - Front & Back	Por allí	Around ThereThat Way			
+1435259883596	Basic - Front & Back	Por aquí	Around hereThis way			
+1435259906332	Basic - Front & Back	por casualidad	by chance			
+1435259966140	Basic - Front & Back	por ciento	percent			
+1435259974103	Basic - Front & Back	por completo	completely			
+1435259982734	Basic - Front & Back	por dentro	inside			
+1435259988170	Basic - Front & Back	por desgracia	unfortunately			
+1435260003429	Basic - Front & Back	por eso	therefore			
+1435260014881	Basic - Front & Back	por fin	finally			
+1435260022136	Basic - Front & Back	por lo general	generally			
+1435260033355	Basic - Front & Back	por lo visto	apparently			
+1435260041975	Basic - Front & Back	Por lo menos	At least	Al menosSiquiera		
+1435260060234	Basic - Front & Back	por lo tanto	consequently			
+1435260093010	Basic - Front & Back	por mi parte	as for me			
+1435260101939	Basic - Front & Back	por ningún lado	nowhere			
+1435260115869	Basic - Front & Back	por otra parte	on the other hand			
+1435260139993	Basic - Front & Back	por separado	separatly			
+1435260180694	Basic - Front & Back	por suerte	fortunately			
+1435260189909	Basic - Front & Back	por todos partes	everywhere			
+1435260199261	Basic - Front & Back	por todos lados	on all sides			
+1435260207983	Basic - Front & Back	por último	finally			
+1435260241993	Por and Para	El hombre salió {{c1::PARA}} el parque	The man left for the park			"Extra=Use PARA to indicate DESTINATION(Use POR when meaning ""THROUGH,"" ""along,"" ""by"" or ""in the area of"" - Caminamos por el parque; We walk through the park.)"
+1435260277429	Por and Para	El vaso es {{c1::PARA}} agua	The glass is for water			"Extra=Use PARA to show the use of a thing or to mean ""For the purpose of"""
+1435260368363	Por and Para	Este regalo es {{c1::PARA}} ti	This gift is for you			Extra=Use PARA to indicate a RECIPIENT(Use POR when talking about EXCHANGE and COST - Él me dio diez dólares por el libro; He gave me ten dollars for the book)
+1435260489151	Por and Para	Esto está {{c1::POR}} Terminar	This is about to end			"Extra=In Latin AmericaUse ""Estar POR"" to mean ""is about to"" Use ""Estar PARA"" to mean ""To be in favour of"" or ""In the mood for""In SpainUse ""Estar POR"" to mean ""To be in favour of"" or ""In the mood for""And use ""Estar PARA"" to mean ""is about to"""
+1435266253291	Nouns	Martes	Tuesday			
+1435335077597	Nouns	Madrugada	Daybreak		Dawn	Gender=Feminine; Article=La
+1435335192913	Nouns	Cita	Appointment			Plural=Citas; Gender=Feminine; Article=La
+1435335254823	Nouns	Fecha	Date			Plural=Fechas; Gender=Feminine; Article=La
+1435335312308	Nouns	Vacación	Vacation			Plural=Vacaciones; Gender=Feminine; Article=La
+1435335413860	Nouns	Mediodía	Midday		NoonLunchtime	Gender=Masculine; Article=El
+1435335471682	Nouns	Cumpleaños	Birthday			Gender=Masculine; Article=El
+1435335504220	Basic - Front & Back	Anoche	Last Night			
+1435349904117	Nouns	Sábana	Sheet			Plural=Sábanas; Gender=Feminine; Article=La
+1436284571420	Adjevtives	Gran	Large (before Masculine Singluar Nouns)	GrandeGrandes	Great	
+1436291233900	Occupations	Pintor / Pintora	Painter			
+1436291320262	Occupations	Dueño / Dueña	Owner		ProprietorLandlord	
+1436291448572	Occupations	Agente	Agent			
+1436300598396	Occupations	Carpintero / Carpintera	Carpenter			
+1436305290601	Adjevtives	Buen	Good (before Masculine Singular Nouns)			
+1436305893177	Adjevtives	Último / Últimos / Última / Últimas	Last			
+1436306715168	Adjevtives	Tanto / Tantos / Tanta / Tantas	So Much		So Many	
+1436376778519	Pronouns & Determiners	Unos	Some	Alguno	Ones	Gender=Masculine; Plurality=Plural
+1436376926179	Pronouns & Determiners	Unas	Some	Alguna	One	Gender=Femine
+1436377119623	Pronouns & Determiners	Mucha	A Lot		ManyMuch	Gender=Feminine; Plurality=Singluar
+1436377609666	Pronouns & Determiners	Algún	Some	AlgunoUnos	AnySomeone	Gender=Masculine; Plurality=Singular (before noun)
+1436377961630	Pronouns & Determiners	Muchas	A Lot		ManyMuch	Gender=Feminine; Plurality=Plural
+1436384901108	Adverbs, Conjunctions & Prepositions	Tanto	So Much		As much asSo	
+1436389463245	Adverbs, Conjunctions & Prepositions	Desde Luego	Of Course	Por SupuestoNaturalmente		
+1436389870276	Adverbs, Conjunctions & Prepositions	General	General			
+1436389892713	Adverbs, Conjunctions & Prepositions	En General	Generally	Generalmente		
+1436393503327	Adverbs, Conjunctions & Prepositions	Posiblemente	Possibly			
+1436393725785	Adverbs, Conjunctions & Prepositions	Relativamente	Relatively			
+1436394011323	Adverbs, Conjunctions & Prepositions	Necesariamente	Necessarily			
+1436471808362	Ser & Estar Uses	¿Qué hora {{c1::ES}}?	What time is it?			Extra=Use SER to express the DATE or Day
+1436472052085	Ser & Estar Uses	¿Cuál {{c1::ES}} tu trabajo?	What is your job?			Extra=Use SER to express OCCUPATION
+1436472120450	Ser & Estar Uses	La mesa {{c1::ES}} roja	The table is red			Extra=Use SER to espress CHARACTERISTICS or essential qualities
+1436472302213	Ser & Estar Uses	{{c1::Son}} las dos	It is two o'clock			Extra=Use SER to express TIME
+1436472358557	Ser & Estar Uses	¿De dónde {{c1::ERES}} tú?	Where are you from?			Extra=Use SER to espress place of ORIGIN and nationality
+1436472441144	Ser & Estar Uses	Él {{c1::ES}} mi tío	He is my uncle			Extra=Use SER to Express RELATION and possession
+1436472734037	Ser & Estar Uses	La fiesta {{c1::es}} en el jardín	The party is in the garden			Extra=Use SER to tell where an event is taking place (An acception to the use estar for location rule)
+1436472912154	Ser & Estar Uses	La pluma {{c1::está}} sobre el escritorio	The pen is on the desk			Extra=Use ESTAR to espress POSITION
+1436473135854	Ser & Estar Uses	Puerto Vallarta {{c1::está}} en México	Puerto Vallarta is in Mexico			Extra=Use ESTAR to express LOCATION (except to express where an event is taking place)
+1436473257164	Ser & Estar Uses	Yo {{c1::ESTOY}} comiendo arroz	I am eating rice			Extra=Use ESTAR to with progressive tense verbs to express ongoing ACTION
+1436473415284	Ser & Estar Uses	La sopa {{c1::está}} fria	The soup is cold			Extra=Use ESTAR to express CONDITION
+1436473510984	Ser & Estar Uses	Yo {{c1::Estoy}} feliz	I am happy			Extra=Use ESTAR to express EMOTION
+1436541182863	Numbers	Dieciséis	Sixteen			Number=16
+1436541237431	Numbers	Diecisiete	Seventeen			Number=17
+1436541259846	Numbers	Dieciocho	Eighteen			Number=18
+1436541285201	Numbers	Diecinueve	Nineteen			Number=19
+1436541300663	Numbers	Ochenta	Eighty			Number=80
+1436541318806	Numbers	Noventa	Ninety			Number=90
+1436541340956	Numbers	Cien	Hundred			Number=100
+1436541595118	Numbers	Veintiuno	Twenty One			Number=21
+1436541636346	Numbers	Treinta y uno	Thirty one			Number=31
+1436541751105	Numbers	Vientidos	Twenty two			Number=22
+1436541783804	Numbers	Vientitres	Twenty three			Number=23
+1436541801455	Numbers	Cuarenta y tres	Forty three			Number=43
+1436541848678	Numbers	Ciento uno	One Hundred and one			Number=101
+1436541883546	Numbers	doscientos	Two Hundres			Number=200
+1436541894576	Numbers	Trescientos	Three Hundres			Number=300
+1436541908652	Numbers	Cuatrocientos	Four Hundres			Number=400
+1436541919765	Numbers	Quinientos	Five Hundres			Number=500
+1436541957132	Numbers	Ciento Dos	One Hundres and two			Number=102
+1436542025483	Numbers	Doscientos uno	Two Hundred and one			Number=201
+1436547033808	Verbs Preterite Indicative	Ofrecer	Offered			Yo=ofrecí; Tú=ofrecías; Él=ofrecía; Nosotros=ofrecíamos; Ellos=ofrecían
+1436547436923	Ser, Estar, and other	Gustar	Be Pleasing		To Like	Tense=Preterite (past complete) Indicative; Yo=gusté; Tú=gustaste; Él=gustó; Nosotros=gustamos; Ellos=gustaron
+1436549796190	Verbs Preterite Indicative	Firmar	Signed			Yo=firmé; Tú=firmaste; Él=firmó; Nosotros=firmamos; Ellos=firmaron
+1436557486321	Verbs Preterite Indicative	Salvar	Saved			Yo=salvé; Tú=salvaste; Él=salvó; Nosotros=salvamos; Ellos=salvaron
+1436557572575	Verbs Preterite Indicative	Comprar	Bought			Yo=compré; Tú=compraste; Él=compró; Nosotros=compramos; Ellos=compraron
+1436557681663	Verbs Preterite Indicative	Regresar	Returned	Volver		Yo=regresé; Tú=regraste; Él=regresó; Nosotros=regresamos; Ellos=regresaron
+1436557760169	Verbs Preterite Indicative	Llenar	Filled			Yo=llené; Tú=llenaste; Él=llenó; Nosotros=llenamos; Ellos=llenaron
+1436557844806	Verbs Preterite Indicative	Dudar	doubted			Yo=dudé; Tú=dudaste; Él=dudó; Nosotros=dudamos; Ellos=dudaron
+1436557914975	Verbs Preterite Indicative	Continuar	Continued	Seguir		Yo=Continué; Tú=Continuaste; Él=Continuó; Nosotros=Continuamos; Ellos=Continuaron
+1436558551807	Verbs Preterite Indicative	Poseer	Possessed			Yo=Poseí; Tú=poseíste; Él=poseyó; Nosotros=poseímos; Ellos=poseyeron
+1436558932839	Verbs Preterite Indicative	Mezclar	Mixed			Yo=mezclé; Tú=mezclaste; Él=mezcló; Nosotros=mezclamos; Ellos=mezclaron
+1436559129072	Verbs Preterite Indicative	Parar	Stoped	Detener		Yo=paré; Tú=paraste; Él=paró; Nosotros=paramos; Ellos=pararon
+1436559199429	Verbs Preterite Indicative	Vivir	Lived			Yo=Viví; Tú=viviste; Él=vivió; Nosotros=vivimos; Ellos=vivieron
+1436559420775	Verbs Preterite Indicative	Utilizar	Utilized	Usar		Note (Yo)=Verbs ending in 'zar' change to 'cé' in the first person preterite; Yo=utilicé; Tú=utilizaste; Él=utilizó; Nosotros=utilizamos; Ellos=utilizaron
+1436559527101	Verbs Present Indicative	Utilizar	Utilize	Usar	Use	Yo=utilizo; Tú=utilizas; Él=utiliza; Nosotros=utilizamos; Ellos=utilizan
+1436559569081	Verbs Preterite Indicative	Añadir	Added	AumentarSumar		Yo=Añadí; Tú=Añadiste; Él=Añadió; Nosotros=Añadimos; Ellos=Añadieron
+1436559922508	Ser, Estar, and other	Valer	Was Worth			Tense=Perterite (Past Complete) Indicative; Yo=valí; Tú=valiste; Él=valió; Nosotros=valimos; Ellos=valieron
+1436560320620	Verbs Preterite Indicative	Derrotar	Defeated			Yo=derroté; Tú=derrotaste; Él=derrotó; Nosotros=derrotamos; Ellos=derrotaron
+1436560352783	Verbs Preterite Indicative	Entender	Understood	Comprender		Yo=entendí; Tú=entendiste; Él=entendió; Nosotros=entendimos; Ellos=entendieron
+1436560644288	Verbs Preterite Indicative	Gastar	Spent			Yo=gasté; Tú=gastaste; Él=gastó; Nosotros=gastamos; Ellos=gastaron
+1436560707649	Verbs Preterite Indicative	Reconocer	Recognized			Yo=reconocí; Tú=reconociste; Él=reconoció; Nosotros=reconocimos; Ellos=reconocieron
+1436565271801	Verbs Preterite Indicative	Trabajar	Worked			Yo=trabajé; Tú=trabajaste; Él=trabajó; Nosotros=trabajamos; Ellos=trabajaron
+1436565402745	Verbs Preterite Indicative	Cortar	Cut	Partir		Yo=corté; Tú=cortaste; Él=cortó; Nosotros=cortamos; Ellos=cortaron
+1436565477109	Verbs Preterite Indicative	Manejar	Managed			Yo=manejé; Tú=manejaste; Él=manejó; Nosotros=manejamos; Ellos=manejaron
+1436565565483	Verbs Preterite Indicative	Costar	Cost			Yo=costé; Tú=costaste; Él=costó; Nosotros=costamos; Ellos=costaron
+1436565689087	Verbs Preterite Indicative	Rechazar	Refused			Note (Yo)=Verbs ending in 'zar' change to 'cé' in the first person preterite; Yo=rechacé; Tú=rechazaste; Él=rechazó; Nosotros=rechazamos; Ellos=rechazaron
+1436566318405	Verbs Preterite Indicative	Mejorar	Improved			Yo=mejoré; Tú=mejoraste; Él=mejoró; Nosotros=mejoramos; Ellos=mejoraron
+1436566558972	Verbs Preterite Indicative	Consultar	Consulted			Yo=consulté; Tú=consultaste; Él=consultó; Nosotros=consultamos; Ellos=consultaron
+1436566641870	Verbs Preterite Indicative	Afectar	Affected			Yo=afecté; Tú=afectaste; Él=afectó; Nosotros=afectamos; Ellos=afectaron
+1436566824222	Verbs Preterite Indicative	Desear	Desired			Yo=deseé; Tú=deseaste; Él=deseó; Nosotros=deseamos; Ellos=desearon
+1436566904712	Verbs Preterite Indicative	Observar	observed			Yo=observé; Tú=observaste; Él=observó; Nosotros=obervamos; Ellos=observaron
+1436567014907	Verbs Preterite Indicative	Reservar	reserved			Yo=reservé; Tú=reservaste; Él=reservó; Nosotros=reservamos; Ellos=reservaron
+1436567134138	Verbs Preterite Indicative	Volar	Flew			Yo=volé; Tú=volaste; Él=voló; Nosotros=volamos; Ellos=volaron
+1436567188730	Verbs Preterite Indicative	Crear	Created			Yo=creé; Tú=creaste; Él=creó; Nosotros=creamos; Ellos=crearon
+1436567262417	Verbs Preterite Indicative	Creer	believed	Pensar		Yo=Creí; Tú=Creíste; Él=creyó; Nosotros=creímos; Ellos=creyeron
+1436567815149	Verbs Preterite Indicative	Pertenecer	belonged			Yo=pertenecí; Tú=perteneciste; Él=perteneció; Nosotros=pertenecimos; Ellos=pertenecieron
+1436567972032	Verbs Preterite Indicative	Usar	used	Utilizar		Yo=usé; Tú=usaste; Él=usó; Nosotros=usamos; Ellos=usaron
+1436568069249	Verbs Preterite Indicative	Andar	walked	Caminar		Yo=anduve; Tú=anduviste; Él=anduvo; Nosotros=anduvimos; Ellos=anduvieron
+1436568208705	Verbs Preterite Indicative	Tratar	treated	Curar		Yo=traté; Tú=trataste; Él=trató; Nosotros=tratamos; Ellos=trataron
+1436568290276	Verbs Preterite Indicative	Necesitar	Needed	Requerir		Yo=necesité; Tú=necesitaste; Él=necesitó; Nosotros=necesitamos; Ellos=necesitaron
+1436568480030	Verbs Preterite Indicative	Esperar	waited			Yo=esperé; Tú=esperaste; Él=esperó; Nosotros=esperamos; Ellos=esperaron
+1436568562028	Verbs Preterite Indicative	Tirar	threw			Yo=tiré; Tú=tiraste; Él=tiró; Nosotros=tiramos; Ellos=tiraron
+1436568696747	Verbs Preterite Indicative	Levantar	lifted			Yo=levanté; Tú=levantaste; Él=levantó; Nosotros=levantamos; Ellos=levantaron
+1436568804002	Verbs Preterite Indicative	Descansar	rested			Yo=descansé; Tú=descansaste; Él=descansó; Nosotros=descansamos; Ellos=descansaron
+1436568876396	Verbs Preterite Indicative	Cantar	sang			Yo=canté; Tú=cantaste; Él=cantó; Nosotros=cantamos; Ellos=cantaron
+1436568986472	Verbs Preterite Indicative	Odiar	hated			Yo=odié; Tú=odiaste; Él=odió; Nosotros=odiamos; Ellos=odiaron
+1436569077287	Verbs Preterite Indicative	Secar	dried			Note (Yo)=Verbs ending in 'car' change to 'qué' in the first person preterite; Yo=sequé; Tú=secaste; Él=secó; Nosotros=secamos; Ellos=secaron
+1436569127745	Verbs Preterite Indicative	Curar	cured			Yo=curé; Tú=curaste; Él=curó; Nosotros=curamos; Ellos=curaron
+1436798486577	Verbs Preterite Indicative	Girar	Turned			Yo=giré; Tú=giraste; Él=giró; Nosotros=giramos; Ellos=giraron
+1436798575933	Verbs Preterite Indicative	Saltar	Jumped			Yo=salté; Tú=saltaste; Él=saltó; Nosotros=saltamos; Ellos=saltaron
+1436821622576	Basic - Front & Back	Tener que	To have to			
+1436885687556	Basic - Front & Back	De nuevo	Again			
+1436885692863	Verbs Preterite Indicative	Repetir	repeated			Yo=repetí; Tú=repetiste; Él=repitió; Nosotros=repetimos; Ellos=repitieron
+1436885863569	Verbs Preterite Indicative	Partir	Cut	Cortar		Yo=partí; Tú=partiste; Él=partió; Nosotros=partimos; Ellos=partieron
+1436885980887	Verbs Preterite Indicative	Alquilar	rented			Yo=alquilé; Tú=alquilaste; Él=alquiló; Nosotros=alquilamos; Ellos=alquilaron
+1436886308989	Verbs Preterite Indicative	Despertar	woke			Yo=desperté; Tú=despertaste; Él=despertó; Nosotros=despertamos; Ellos=despertaron
+1436889935182	Verbs Preterite Indicative	Evitar	avoided			Yo=evité; Tú=evitaste; Él=evitó; Nosotros=evitamos; Ellos=evitaron
+1436889982927	Verbs Preterite Indicative	Mantener	maintained			Yo=mantuve; Tú=mantuviste; Él=mantuvo; Nosotros=mantuvimos; Ellos=mantuvieron
+1436892893184	Verbs Preterite Indicative	Establecer	established			Yo=establecí; Tú=estableciste; Él=estableció; Nosotros=establecimos; Ellos=establecieron
+1436898381450	Verbs Preterite Indicative	Cambiar	changed			Yo=cambié; Tú=cambiaste; Él=cambió; Nosotros=cambiamos; Ellos=cambiaron
+1436906698648	Verbs Preterite Indicative	Producir	produced			Yo=produje; Tú=produjiste; Él=produjo; Nosotros=produjimos; Ellos=produjeron
+1436906770346	Verbs Preterite Indicative	Morir	died			Yo=morí; Tú=moriste; Él=morió; Nosotros=morimos; Ellos=murieron
+1436906975193	Verbs Preterite Indicative	Realizar	Carried Out			Note (Yo)=Verbs ending in 'zar' change to 'cé' in the first person preterite; Yo=realicé; Tú=realizaste; Él=realizó; Nosotros=realizamos; Ellos=realizaron
+1436907325699	Verbs Preterite Indicative	Resolver	resolved			Yo=resolví; Tú=resolviste; Él=resolvió; Nosotros=resolvimos; Ellos=resolvieron
+1436972101306	Verbs Present Indicative	Reducir	Reduce			Note (Yo)=Verbs ending in 'cir' change to 'zco' in the first person present; Yo=reduzco; Tú=reduces; Él=reduce; Nosotros=reducimos; Ellos=reducen
+1436972174448	Verbs Preterite Indicative	Reducir	reduced			Yo=reduje; Tú=redujiste; Él=redujo; Nosotros=redujimos; Ellos=redujeron
+1436972350106	Verbs Preterite Indicative	Escuchar	listened			Yo=escuché; Tú=escuchaste; Él=escuchó; Nosotros=escuchamos; Ellos=escucharon
+1436972410020	Verbs Preterite Indicative	Olvidar	forgot			Yo=ovidé; Tú=olvidaste; Él=olvidó; Nosotros=ovidamos; Ellos=olvidaron
+1436972536120	Verbs Preterite Indicative	Abandonar	abandoned	Dejar		Yo=abandoné; Tú=abandonaste; Él=abandonó; Nosotros=abandonamos; Ellos=abandonaron
+1436972678089	Verbs Preterite Indicative	Superar	exceeded			Yo=superé; Tú=superate; Él=superó; Nosotros=superamos; Ellos=superaron
+1436972765356	Verbs Preterite Indicative	Aumentar	increased	Añadir		Yo=aumenté; Tú=aumentaste; Él=aumentó; Nosotros=aumentamos; Ellos=aumentaron
+1436972894499	Verbs Preterite Indicative	Descubrir	discovered			Yo=discubrí; Tú=descubriste; Él=descubrió; Nosotros=descubrimos; Ellos=descubrieron
+1436973467768	Verbs Preterite Indicative	Elegir	chose			Yo=elegí; Tú=elegiste; Él=eligió; Nosotros=elegimos; Ellos=eligieron
+1436973584199	Verbs Preterite Indicative	Aprender	learned			Yo=aprendí; Tú=aprendiste; Él=aprendió; Nosotros=aprendimos; Ellos=aprendieron
+1436974001775	Verbs Preterite Indicative	Aplicar	applied			Note (Yo)=Verbs ending in 'car' change to 'qué' in the first person preterite; Yo=apliqué; Tú=aplicaste; Él=aplicó; Nosotros=aplicamos; Ellos=alicaron
+1436974042871	Verbs Present Indicative	Aplicar	Apply			Yo=aplico; Tú=aplicas; Él=aplica; Nosotros=aplicamos; Ellos=aplican
+1436974201148	Verbs Preterite Indicative	Controlar	controlled			Yo=controlé; Tú=controlaste; Él=controló; Nosotros=controlamos; Ellos=controlaron
+1436974239560	Verbs Preterite Indicative	Demostrar	showed			Yo=demostré; Tú=demostraste; Él=demostró; Nosotros=demostramos; Ellos=demostraron
+1436974336090	Verbs Preterite Indicative	Recuperar	recovered			Yo=recuperé; Tú=recuperaste; Él=recuperó; Nosotros=recuperamos; Ellos=recuperaron
+1436974439178	Verbs Preterite Indicative	Vender	sold			Yo=vendí; Tú=vendiste; Él=vendióí; Nosotros=vendimos; Ellos=vendieron
+1436989491973	Verbs Present Indicative	Vender	Sell			Yo=vendo; Tú=vendes; Él=vende; Nosotros=venden
+1436989598702	Verbs Preterite Indicative	Defender	defended			Yo=defendí; Tú=defendiste; Él=defendió; Nosotros=defendimos; Ellos=defendieron
+1436990319407	Basic - Front & Back	Ocuparse de	To Take Care ofTo Deal With			
+1436990417786	Basic - Front & Back	Tratar de	To Try	ProbarIntentar		
+1436998197691	Verbs Preterite Indicative	Expresar	expressed			Yo=expresé; Tú=expresaste; Él=expresó; Nosotros=expresamos; Ellos=expresaron
+1436998316342	Verbs Preterite Indicative	Interesar	interested			Yo=interesé; Tú=interesaste; Él=interesó; Nosotros=interesamos; Ellos=interesaron
+1436998594285	Verbs Preterite Indicative	Ocupar	concerned			Yo=ocupé; Tú=ocupaste; Él=ocupó; Nosotros=ocupamos; Ellos=ocuparon
+1437059131998	Basic - Front & Back	Levantarse	To get up			
+1437060212139	Basic - Front & Back	En el extranjero	Abroad			
+1437063920387	Adjevtives	Enfermo / Enfermos / Enferma / Enfermas	Sick		illUnwell	
+1437064116319	Adjevtives	Cansado / Cansados / Cansada / Cansadas	Tired	Sueño		
+1437064628012	Adjevtives	Limpio / Limpios / Limpia / Limpias	Clean			
+1437064728067	Adjevtives	Disponible / Disponibles	Available			
+1437067734382	Adjevtives	Sucio / Sucios / Sucia / Sucias	Dirty		Messy	
+1437067757467	Adjevtives	Regular / Regulares	Regular			
+1437067799099	Adjevtives	Abierto / Abiertos / Abierta / Abiertas	Open			
+1437067821336	Adjevtives	Perdido / Perdidos / Perdida / Perdidas	Lost			
+1437067953383	Adjevtives	Amplio / Amplios / Amplia / Amplias	Ample		SpaciousWide	
+1437067998315	Adjevtives	Especial / Especiales	Special	Particular	Particular	
+1437068024786	Adjevtives	Interesante / Interesante	Interesting			
+1437068041923	Adjevtives	Universal / Universales	Universal			
+1437068072785	Adjevtives	máximo / máximos / máxima / máximas	Maximum		Top	
+1437068128421	Basic - Front & Back	Más grande	bigger			
+1437068155250	Basic - Front & Back	El más grande	Biggest			
+1437068242141	Adjevtives	Intelectual / Intelectuales	Intellectual			
+1437068284700	Adjevtives	Numeroso / Numerosos / Numerosa / Numerosas	Numerous	Múltiple	ManyLarge	
+1437068342445	Adjevtives	Común / Comunes	Common		Mutual	
+1437068379185	Adjevtives	Múltiple / Múltiples	Multiple	Numerous	Many	Notes=Numeroso
+1437068461247	Adjevtives	Extraño / Extraños / Extrana / Extranas	Strange		Odd	
+1437068642117	Adjevtives	Moderno / Modernos / Moderna / Moderna	Modern		TrendyFashionable	
+1437068663628	Adjevtives	Independiente / Independientes	Independent		Separate	
+1437068691192	Adjevtives	Ideal / Ideales	Ideal			
+1437068710599	Adjevtives	Nacional / Nacionales	National			
+1437070213039	Adjevtives	Lógico / Lógicos / Lógica / Lógicas	Logical		NaturalOf Course	
+1437070248685	Adjevtives	Mundial / Mundiales	World		Global	
+1437070279254	Adjevtives	Industrial / Industriales	Industrial			
+1437070308417	Adjevtives	Excelente / Excelentes	Excellent			
+1437070354443	Adjevtives	Verdadero / Verdaderos / Verdadera / Verdaderas	True	Cierto	Real	
+1437070389886	Adjevtives	Superior / Superiores	Superior			
+1437070423443	Adjevtives	Profundo / Profundos / Profunda / Profundas	Deep		ProfoundIntense	
+1437070512374	Adjevtives	Oscuro / Oscuros / Oscura / Oscuras	Dark		ObscureDubious	
+1437070544294	Adjevtives	Puro / Puros / Pura / Puras	Pure		ChasteInnocent	
+1437070703480	Adjevtives	Original / Originales	Original		DifferentEccentric	
+1437070950615	Adjevtives	Infantil / Infantiles	Childish		Infantile	
+1437070989840	Adjevtives	Adecuado / Adecuados / Adecuada / Adecuadas	Adequate		Appropriate	
+1437071156178	Adjevtives	Similar / Similares	Similar		Like	
+1437071271452	Adjevtives	Dulce / Dulces	Sweet		Kind	
+1437071297530	Adjevtives	Antiguo / Antiguos / Antigua / Antiguas	Antique		OldOld Fashioned	
+1437071335899	Adjevtives	Probable / Probables	Probable		LikelyProvable	
+1437071369240	Adjevtives	Consciente	Conscious		Aware	
+1437072450455	Adjevtives	Loco / Locos / Loca / Locas	Crazy		MadInsaneNuts	
+1437072477244	Adjevtives	Eléctrico / Eléctricos / Eléctrica / Eléctricas	Electric		Electrical	
+1437072516078	Adjevtives	Famoso / Famosos / Famosa / Famosas	Famous		Well Known	
+1437072635554	Adjevtives	Eficaz / Eficazes	Effective		Efficient	
+1437072661691	Adjevtives	Conveniente	Convenient		SuitableAppropriate	
+1437072699299	Adjevtives	Particular / Particulares	Particular	Especial	PecularSpecial	
+1437072769386	Adjevtives	Inmediato / Inmediatos / Inmediata / Inmediatas	Immediate			
+1437072862668	Adjevtives	Terrible / Terribles	Terrible		horrific	
+1437072882626	Adjevtives	Clásico / Clásicos / Clásica / Clásicas	Classic		ClassicalTraditionalVintage	
+1437072932160	Adjevtives	Escaso / Escasos / Escasa / Escasas	Scarce		ScantLimitedRare	
+1437073035652	Adjevtives	Elevado / Elevados / Elevada / Elevadas	High	Alto	ElevatedIncreased	
+1437073076710	Adjevtives	Brillante / Brillantes	Brilliant		BrightShiny	
+1437073174956	Adjevtives	Revolucionaro / Revolucionaros / Revolucionara / Revolucionaras	Revolutionary			
+1437073233109	Adjevtives	Negativo / Negativos / Nagativa / Negativas	Negative		DenialRefusal	
+1437073267613	Adjevtives	Previo / Previos / Previa / Previas	Previous		FormerPriorPreliminary	
+1437073302132	Adjevtives	Pendiente / Pendientes	Pending		SlopeEarring	
+1437073329877	Adjevtives	Vivo / Vivos	Alive			
+1437073387885	Adjevtives	Perfecto / Perfectos / Perfecta / Perfectas	Perfect		AbsoluteComplete	
+1437073419914	Adjevtives	ácido / ácidos / ácida / ácidas	Tart		AcidicSharpBitter	
+1437073458342	Adjevtives	Dificil / Dificiles	Difficult			
+1437073486790	Adjevtives	Mínimo / Mínimos / Mínima / Mínimas	Minimum			
+1437073517492	Adjevtives	Privado / Privados / Privada / Privadas	Private		Unlisted	
+1437073578625	Adjevtives	Básico / Básicos / Básica / Básicas	Basic	Primero		
+1437073697280	Adjevtives	Libre / Libres	Free			
+1437073713803	Adjevtives	Formal / Formales	Formal		FirmResponsible	
+1437073726825	Adjevtives	Legal / Legales	Legal		Far OutGreat	
+1437073753047	Adjevtives	Presente / Presentes	Present			
+1437073777438	Adjevtives	Sencillo / Sencillos / Sencilla / Sencillas	Simple		StraightforwardPlain	
+1437073814332	Adjevtives	Tranquilo / Tranquilos / Tranquila / Tranquilas	Tranquil		CalmPeacefulQuiet	
+1437073845873	Adjevtives	Femenino / Femeninos / Femenina / Femeninas	Feminine			
+1437073872993	Adjevtives	Débil / Débiles	Weak		FeebleLame	
+1437073890813	Adjevtives	Igual / Iguales	Equal		Same	
+1437146367022	Adjevtives	Ese / Esos / Esa / Esas	That	QueAquéllo		
+1437146461235	Adjevtives	Este / Estos / Esta / Estas	This			
+1437146565583	Adjevtives	Otro / Otros / Otra / Otras	Other		Another	
+1437146632007	Adjevtives	Todo / Todos / Toda / Todas	All		EverythingEverybody	
+1437146667771	Adjevtives	Vario / Varios / Varia / Varias	Various		SeveralAssorted	
+1437147560907	Basic - Front & Back	A pesar	In spite of		Despite	
+1437147713875	Pronouns & Determiners	Ti	You			Plurality=Singular
+1437147855067	Basic - Front & Back	De momento	At this moment			
+1437153914963	Nouns	Izquierda	Left			Gender=Feminine; Article=La
+1437153938063	Nouns	Entrada	Entrance			Plural=Entradas; Gender=Feminine; Article=La
+1437153979609	Nouns	Lado	Side	Cara		Plural=Lados; Gender=Masculine; Article=El
+1437154019106	Nouns	Derecha	Right			Gender=Feminine; Article=La
+1437154034941	Nouns	Centro	Center			Plural=Centros; Gender=Masculin; Article=El
+1437154071434	Nouns	Exterior	Outside		Exterior	Gender=Masculine; Article=El
+1437154124589	Nouns	Posición	Position		StandingStance	Plural=Posiciónes; Gender=Feminine; Article=La
+1437154213763	Nouns	Fin	End			Plural=Fines; Gender=Masculine; Article=El
+1437154518220	Nouns	Salida	Exit			Plural=Salidas; Gender=Feminine; Article=La
+1437154535925	Nouns	Llegada	Arrival			Plural=Llegadas; Gender=Feminine; Article=La
+1437154597105	Nouns	Búsqueda	Search			Plural=Búsquedas; Gender=Femine; Article=La
+1437154625856	Nouns	Tráfico	Traffic			Gender=Masculine; Article=El
+1437154644390	Nouns	Viaje	Trip		JourneyVoyage	Plural=Viajes; Gender=Masculine; Article=El
+1437154709102	Nouns	Orientación	Orientation		Direction	Gender=Feminine; Article=La
+1437154867607	Nouns	Sur	South			Gender=Masculine; Article=El
+1437155197022	Nouns	Señal	Sign		Signal	Plural=Señales; Gender=Feminine; Article=La
+1437155227284	Nouns	Norte	North			Gender=Masculine; Article=El
+1437155245615	Nouns	Rumbo	Course	Curso	Direction	Gender=Masculine; Article=El
+1437155302767	Nouns	Dirección	Direction	OrientaciónRumbo		Gender=Feminine; Article=La
+1437155382570	Nouns	Paso	Step		Pace	Plural=Pasos; Gender=Masculine; Article=El
+1437156157395	Adverbs, Conjunctions & Prepositions	Hace	Ago	He/She/It/You do/make		
+1437162120540	Basic - Front & Back	Contar con	To count on			
+1437166345877	Nouns	Educación	Education			Plural=Educaciónes; Gender=Feminine; Article=La
+1437166396115	Nouns	Historia	History		Story	Gender=Feminine; Article=La
+1437166433222	Nouns	Problema	Problem			Plural=Problemas; Gender=Masculine; Article=El
+1437166507175	Nouns	Ejemplo	Example			Plural=Ejemplos; Gender=Masculine; Article=El
+1437166608135	Verbs Present Indicative	Sumar	Add	AñadirAumentar	Sum	Yo=sumo; Tú=sumas; Él=suma; Nosotros=sumamos; Ellos=suman
+1437166889880	Verbs Preterite Indicative	Sumar	added	AñadirAumentar		Yo=sumé; Tú=sumaste; Él=sumó; Nosotros=sumamos; Ellos=sumaron
+1437166947266	Nouns	Nivel	Level	Altura		Gender=Masculine; Article=El
+1437167214153	Adjevtives	Alguno / Algunos / Alguna / Algunas	Some	Unos	AnySomeone	Notes=Use Algún before masculine singular nouns
+1437167553236	Nouns	Material	Material			Gender=Masculine; Article=El
+1437167592662	Nouns	Grado	Grade		Degree	Plural=Grados; Gender=Masculine; Article=El
+1437167635157	Nouns	Respuesta	Response		AnswerReply	Plural=Respuestas; Gender=Feminine; Article=La
+1437167795741	Nouns	Colegio	College		School	Gender=Masculine; Article=El
+1437167858729	Nouns	Curso	Course	Rumbo	School Year	Plural=Cursos; Gender=Masculine; Article=El
+1437167910706	Nouns	Estudio	Study		EducationStudio	Plural=Estudios; Gender=Masculine; Article=El
+1437167966255	Nouns	Título	Title		DegreeDeed	Plural=Títulos; Gender=Masculine; Article=El
+1437168037124	Nouns	Juego	Game		Play	Plural=Juegos; Gender=Masculine; Article=El
+1437168933322	Nouns	Inteligencia	Intelligence			Gender=Feminine; Article=La
+1437168978372	Nouns	Lectura	Reading			Gender=Feminine; Article=La
+1437169046956	Nouns	Caítulo	Chapter		episode	Plural=Caítulos; Gender=Masculine; Article=El
+1437169095143	Nouns	Clase	Class		Classroom	Plural=Clases; Gender=Feminine; Article=La
+1437169126218	Nouns	Tarea	Task		JobHomework	Plural=Tareas; Gender=Feminine; Article=La
+1437169186039	Nouns	Ausencia	Absense			Plural=Ausencias; Gender=Feminine; Article=La
+1437169264233	Nouns	Academia	Academy		School	Plural=Academias; Gender=Feminine; Article=La
+1437169566166	Nouns	Facultad	Faculty			Plural=Facultades; Gender=Feminine; Article=La
+1437169622170	Nouns	Discusión	Argument	Argumento	Discussion	Plural=Discusiónes; Gender=Feminine; Article=La
+1437169651215	Nouns	Premio	Prize		Award	Plural=Premios; Gender=Masculine; Article=El
+1437169667747	Nouns	Conocimiento	Knowledge		Consciousness	Gender=Masculine; Article=El
+1437169694996	Nouns	Sección	Section		Department	Gender=Feminine; Article=La
+1437169730773	Nouns	Explicación	Explanation			Gender=Feminine; Article=La
+1437169756463	Nouns	Solución	Solution			Plural=Soluciones; Gender=Feminine; Article=La
+1437169777817	Nouns	Tema	Topic		SubjectThemeLesson	Plural=Temas; Gender=Masculine; Article=El
+1437420897272	Basic - Front & Back	De pronto	Suddenly			
+1437427575097	Nouns	Sombra	Shadow		Shade	Gender=Feminine; Article=La
+1437427731810	Nouns	Grupo	Group			Plural=Grupos; Gender=Masculine; Article=El
+1437427875725	Nouns	Cambio	Change			Plural=Cambios; Gender=Masculine; Article=El
+1437427881447	Nouns	Tiempo	Time		WeatherMomentDays	Plural=Tiempos; Gender=Masculine; Article=El
+1437427913097	Nouns	Tipo	Type		GuySortRateFigure	Plural=Tipos; Gender=Masculine; Article=El
+1437427948255	Nouns	Edad	Age		Period	Plural=Edades; Gender=Feminine; Article=La
+1437427965679	Nouns	Proceso	Process			Plural=Procesos; Gender=Masculine; Article=El
+1437427995349	Nouns	Realidad	Reality		Truth	Gender=Feminine; Article=La
+1437428019013	Nouns	Obra	Work			Plural=Obras; Gender=Feminine; Article=La
+1437490398754	Nouns	Información	Information		News	Gender=Feminine; Article=La
+1437490426931	Nouns	acción	Action		Acts	Plural=acciones; Gender=Feminine; Article=La
+1437490447297	Nouns	servicio	Service		BathroomWashroomServant	Gender=Masculine; Article=El
+1437490451642	Nouns	Producción	Production			Plural=Producciónes; Gender=Feminine; Article=La
+1437490462706	Nouns	Paz	Peace			Gender=Feminine; Article=La
+1437490470608	Nouns	Sector	Sector			Plural=Sectores; Gender=Masculine; Article=El
+1437490474042	Nouns	Imagen	Image		PictureStatue	Plural=Imágenes; Gender=Feminine; Article=La
+1437490477224	Nouns	Movimiento	Movement		Motion	Plural=Movimientos; Gender=Masculine; Article=El
+1437490481547	Nouns	Actividad	Activity			Plural=Actividades; Gender=Feminine; Article=La
+1437490488890	Nouns	Código	Code			Plural=Códigos; Gender=Masculine; Article=El
+1437490504280	Nouns	Capacidad	Capacity		Ability	Plural=Capacidades; Gender=Feminine; Article=La
+1437490508239	Nouns	Efecto	Effect		AimPurposeImpression	Plural=Efectos; Gender=Masculine; Article=El
+1437490514654	Nouns	Investigación	Research		InvestigationInquiery	Plural=Investigaciónes; Gender=Feminine; Article=La
+1437490526395	Nouns	Necesidad	Need		NecessityRequirement	Plural=Necesidades; Gender=Feminine; Article=La
+1437490530354	Nouns	Carácter	Character	Personaje	PersonalityNature	Plural=Caracteres; Gender=Masculine; Article=El
+1437490538691	Nouns	Control	Control			Gender=Masculine; Article=El
+1437490545200	Nouns	Resultado	Result			Plural=Resultados; Gender=Masculine; Article=El
+1437490549118	Nouns	Importancia	Importance			Plural=Importancias; Gender=Feminine; Article=La
+1437490554263	Nouns	Objetivo	Objective		Target	Gender=Masculine; Article=El
+1437490562216	Nouns	Origen	Origin		Source	Plural=Origenes; Gender=Masculine; Article=El
+1437490565521	Nouns	Crecimiento	Growth		IncreaseRise	Plural=Crecimientos; Gender=Masculine; Article=El
+1437490570402	Nouns	éxito	Success			Plural=éxitos; Gender=Masculine; Article=El
+1437490579307	Nouns	Construcción	Construction		Building	Gender=Feminine; Article=La
+1437490588302	Nouns	Práctica	Practice		Experience	Gender=Feminine; Article=La
+1437490595994	Nouns	Memoria	Memory			Plural=Memorias; Gender=Feminine; Article=La
+1437490602696	Nouns	Expresión	Expression			Plural=Expresiónes; Gender=Feminine; Article=La
+1437490611811	Nouns	Creación	Creation			Gender=Feminine; Article=La
+1437490622986	Nouns	Aspecto	Aspect		Appearance	Plural=Aspectos; Gender=Masculine; Article=El
+1437490628948	Nouns	Mirada	Look		Glance	Plural=Miradas; Gender=Feminine; Article=La
+1437490632767	Nouns	Suerte	Luck		FateChance	Gender=Feminine; Article=La
+1437490635831	Nouns	Principio	Principle		StartBeginningSource	Plural=Principios; Gender=Masculine; Article=El
+1437490652555	Nouns	Ocasión	Occasion		Opportunity	Gender=Feminine; Article=La
+1437490659329	Nouns	Asunto	Issue		MatterSubject	Plural=Asuntos; Gender=Masculine; Article=El
+1437490662575	Nouns	Contenido	Contents		RestrainedControlled	Plural=Contenidos; Gender=Masculine; Article=El
+1437490671913	Nouns	Juicio	Trial			Plural=Juicios; Gender=Masculine; Article=El
+1437490677968	Nouns	Término	Term		End	Plural=Términos; Gender=Masculine; Article=El
+1437490688597	Nouns	Selección	Selection			Plural=Selecciones; Gender=Feminine; Article=La
+1437490698016	Nouns	Red	Net		Hair NetNetwork	Gender=Feminine; Article=La
+1437490701698	Nouns	Acceso	Access		Entrance	Plural=Accesos; Gender=Masculine; Article=El
+1437490707797	Nouns	Aplicación	Application		EffortDeterminationImplementationUse	Plural=Aplicaciónes; Gender=Feminine; Article=La
+1437490720305	Nouns	Pensamiento	Thought			Plural=Pensamientos; Gender=Masculine; Article=El
+1437490725707	Nouns	Frecuencia	Frequency			Plural=Frecuencias; Gender=Feminine; Article=La
+1437490729981	Nouns	Altura	Height		AltitudeLevel	Gender=Feminine; Article=La
+1437490734878	Nouns	Peligro	Danger		HazardThreat	Plural=Peligros; Gender=Masculine; Article=El
+1437490738388	Nouns	Escena	Scene			Plural=Escena; Gender=Feminine; Article=La
+1437490740972	Nouns	Protección	Protection			Gender=Feminine; Article=La
+1437490745759	Nouns	Circunstancia	Circumstance			Plural=Circunstancias; Gender=Feminine; Article=La
+1437490751014	Nouns	Propósito	Purpose		Intention	Gender=Masculine; Article=El
+1437490760946	Nouns	Competencia	Competition		Rivalry	Plural=Competencias; Gender=Feminine; Article=La
+1437491095481	Basic - Front & Back	Al menos	At least	Por lo menosSiquiera		
+1437491612077	Nouns	Posibilidad	Possibilities			Plural=Posibilidades
+1437495396463	Nouns	Programa	Program			Plural=Programas; Gender=Masculine; Article=El
+1437495430536	Nouns	Calidad	Quality		Status	Plural=Calidades; Gender=Feminine; Article=La
+1437495464955	Nouns	Oficial	Official		Officer	Gender=Masculine; Article=El
+1437577787695	Basic - Front & Back	Para siempre	Forever			
+1437586307964	Basic - Front & Back	Las/Los Dos	Both	AmbasAmbos	The Two	
+1437589634560	Nouns	Personaje	Character	Carácter		Plural=Personajes; Gender=Feminine or Masculine; Article=El/La
+1437675574147	Basic - Front & Back	Ni Siquiera	Not even			
+1437758138543	Basic - Front & Back	Más que nunca	More than ever			
+1437769186521	Verbs Past Participle	Sentado	Seated		SuitedSat	
+1437769302053	Verbs Past Participle	Detenido	Detained	Parado	ArrestedStopped	
+1437769317318	Verbs Past Participle	Cocinado	Cooked		BakedRoasted	
+1437769469820	Verbs Past Participle	Pagado	Paid			
+1437769587820	Verbs Past Participle	Dedicado	Dedicated			
+1437769621045	Verbs Past Participle	Publicado	Published			
+1437769628553	Verbs Past Participle	Heridos	Injured		Wounded	
+1437769888605	Verbs Present Indicative	Dedicar	Dedicate			Yo=dedico; Tú=dedicas; Él=dedica; Nosotros=dedicamos; Ellos=dedican
+1437769947327	Verbs Preterite Indicative	Dedicar	Dedicated			Note (Yo)=Verbs ending in 'car' change to 'qué' in the first person preterite; Yo=dediqué; Tú=dedicaste; Él=dedicó; Nosotros=dedicamos; Ellos=dedicaron
+1437769977479	Verbs Preterite Indicative	Detener	Stopped	Parar		Yo=detuve; Tú=detuviste; Él=detuvo; Nosotros=detuvimos; Ellos=detuvieron
+1437770049501	Verbs Present Indicative	Detener	Stop	Parar	To DetainTo ArrestDelayTo Hold up	Yo=detengo; Tú=detienes; Él=detiene; Nosotros=detenemos; Ellos=detienen
+1437770103386	Verbs Present Indicative	Herir	Hurt		To InjureTo WoundTo BeatTo Strike	Yo=hiero; Tú=hieres; Él=hiere; Nosotros=herimos; Ellos=hieren
+1437770168308	Verbs Preterite Indicative	Herir	Injured			Yo=herí; Tú=heriste; Él=hirió; Nosotros=herimos; Ellos=hirieron
+1437770200841	Verbs Preterite Indicative	Publicar	Published			Note (Yo)=Verbs ending in 'car' change to 'qué' in the first person preterite; Yo=publiqué; Tú=publicaste; Él=publicó; Nosotros=publicamos; Ellos=publicaron
+1437770309025	Verbs Present Indicative	Publicar	Publish			Yo=publico; Tú=publicas; Él=publica; Nosotros=publicamos; Ellos=publican
+1437770330292	Verbs Present Indicative	Sentar	Sit			Yo=siento; Tú=sientas; Él=sienta; Nosotros=sentamos; Ellos=sientan
+1437770368243	Verbs Preterite Indicative	Sentar	Sat			Yo=senté; Tú=sentaste; Él=sentó; Nosotros=sentamos; Ellos=sentaron
+1437771806234	Verbs Past Participle	Bebido	Drunk	Tomado		
+1437771831729	Verbs Past Participle	Caminado	Walked	Andado		
+1437771884884	Verbs Past Participle	Comido	Eaten			
+1437772539762	Verbs Past Participle	Dormido	Slept			
+1437772649271	Verbs Past Participle	Escrito	Written			
+1437774807279	Verbs Past Participle	Hablado	Spoken		Talked	
+1437774869341	Verbs Past Participle	Abandonado	Abandoned	Dejado		
+1437774935077	Verbs Past Participle	Abierto	Opened			
+1437774972026	Verbs Past Participle	Acabado	Finished	Terminado	Ended	
+1437775058799	Verbs Past Participle	Aceptado	Accepted			
+1437775096053	Verbs Past Participle	Afectado	Affected		Pretended	
+1437775150912	Verbs Past Participle	Ido	Gone			
+1437775270635	Verbs Past Participle	Dado	Given			
+1437775324471	Verbs Past Participle	Dicho	Said			
+1437775353201	Verbs Past Participle	Descubierto	Discovered			
+1437775410321	Verbs Past Participle	Oído	Heard	Escuchado		
+1437775510272	Verbs Past Participle	Empezado	Begun	ComenzadoIniciado	Startedcommenced	
+1437775560635	Verbs Past Participle	Intentado	Tried	Tratado deProbado	Attempted	
+1437778638837	Verbs Past Participle	Alcanzado	Reached	llegado	Caught Caught u with	
+1437778679522	Verbs Past Participle	Alquilado	Rented			
+1437778720413	Verbs Past Participle	Andado	Walked	Caminado		
+1438015337090	Verbs Past Participle	Aparecido	Appeared	Parecido	Shown up	
+1438015397357	Verbs Past Participle	Aplicado	Applied			
+1438015435425	Verbs Past Participle	Aprendido	Learned			
+1438015465902	Verbs Past Participle	Aumentado	Increased			
+1438036540635	Verbs Past Participle	Ayudado	Helped			
+1438036604242	Verbs Past Participle	Añadido	Added			
+1438036712266	Verbs Past Participle	Bajado	Lowered			
+1438036773853	Verbs Past Participle	Buscado	Searched for			
+1438036852170	Verbs Past Participle	Cabido	Fit			
+1438036906606	Verbs Past Participle	Caído	Fallen			
+1438036950397	Verbs Past Participle	Cambiado	Changed			
+1438036998070	Verbs Past Participle	Cantado	Sung			
+1438037090852	Verbs Past Participle	Cerrado	Shut			
+1438037116150	Verbs Past Participle	Comenzado	Begun	EmpezadoIniciado	StartedCommenced	
+1438037268405	Verbs Past Participle	Comprado	Bought			
+1438099887365	Verbs Past Participle	Conseguido	Gotten			
+1438100512027	Verbs Past Participle	Considerando	Considered			
+1438100560694	Verbs Past Participle	Consultado	Consulted			
+1438100599805	Verbs Past Participle	Contado	Counted			
+1438100681217	Nouns	Alegría	Joy	Felicidad	Happiness	Gender=Feminine; Article=La
+1438100736934	Nouns	Amor	Love			Gender=Masculine; Article=El
+1438100783703	Nouns	Felicidad	Happiness	Alegría	Joy	Gender=Feminine; Article=La
+1438100854995	Nouns	Sonrisa	Smile			Gender=Feminine; Article=La
+1438100881619	Nouns	Tensión	Tension			Gender=Feminine; Article=La
+1438100915466	Nouns	Amistad	Friendship			Gender=Feminine; Article=La
+1438100972822	Adjevtives	Feliz	Happy		Joyful	
+1438101063821	Nouns	Miedo	Fear	Temor		Gender=Masculine; Article=El
+1438101077146	Nouns	Dolor	Pain		GriefSorrow	Gender=Masculine; Article=El
+1438101104593	Nouns	Esperanza	Hope			Gender=Feminine; Article=La
+1438101138752	Nouns	Personalidad	Personality		Public Figure	Gender=Feminine; Article=La
+1438101181854	Nouns	Sorpresa	Surprise			Gender=Feminine; Article=La
+1438101220072	Nouns	Temor	Fear	Miedo	Dread	Gender=Masculine; Article=El
+1438101267298	Nouns	Placer	Pleasure			Gender=Masculine; Article=El
+1438101296511	Nouns	Humor	Mood		Humour	Gender=Masculine; Article=El
+1438101332426	Nouns	Satisfacción	Satisfaction			Gender=Feminine; Article=La
+1438101373521	Nouns	Celebración	Celebration			Gender=Feminine; Article=La
+1438101398849	Nouns	Curiosidad	Curiosity		Inquisitiveness	Gender=Feminine; Article=La
+1438101430646	Nouns	Deseo	Desire		Wish	Plural=Deseos; Gender=Masculine; Article=El
+1438101475467	Nouns	Solidad	Loneliness			Gender=Feminine; Article=La
+1438107896923	Adjevtives	Triste	Sad		MelancholyGloomy	
+1438107913209	Adjevtives	Nervioso / Nerviosos / Nerviosa / Nerviosas	Nervous			
+1438107992191	Nouns	Sentimiento	Feeling			Plural=Sentimientos; Gender=Masculine; Article=El
+1438118200652	Verbs Past Participle	Estado	Been	Sido		
+1438118257493	Verbs Past Participle	Sido	Been	Estado		
+1438118337134	Verbs Past Participle	Vivido	Lived			
+1438118747257	Verbs Present Indicative	Haber	Have	Tener		Yo=he; Tú=has; Él=ha; Nosotros=hemos; Ellos=han
+1438118864065	Verbs Preterite Indicative	Haber	Have	Tener		Yo=hube; Tú=hubiste; Él=hubo; Nosotros=hubimos; Ellos=hubieron
+1438118909443	Verbs Past Participle	Tocado	Touched		Played (an instrument)	
+1438118972378	Verbs Past Participle	Tratado	Treated	Curado		
+1438119088243	Verbs Past Participle	Tratado de	Tried to	Intentado		
+1438119113769	Verbs Past Participle	Llamado	Called			
+1438119158614	Verbs Past Participle	Hecho	Made		Done	
+1438119165873	Verbs Past Participle	Querido	Wanted	Deseado	Loved	
+1438119540845	Verbs Past Participle	Venido	Come			
+1438122783330	Verbs Past Participle	Pasado	Passed		Past	
+1438122821187	Verbs Past Participle	Perdido	Lost			
+1438122869317	Verbs Past Participle	Conocido	Known	Sabido	AcquaintanceMet	
+1438122939525	Verbs Past Participle	Preparado	Prepared			
+1438123008229	Verbs Past Participle	Leído	Read			
+1438123070788	Verbs Past Participle	Llovido	Rained			
+1438123610772	Verbs Past Participle	Salido	Gone Out			
+1438123640205	Verbs Past Participle	Ocurrido	Occurred		Happened	
+1438123669974	Verbs Past Participle	Enviado	Sent			
+1438123712435	Verbs Past Participle	Seguido	Followed		Continuing	
+1438123741614	Verbs Past Participle	Obligado	Required			
+1438181561998	Verbs Past Participle	Nacido	Been Born			
+1438181609369	Verbs Past Participle	Permitido	Allowed			
+1438181637812	Verbs Past Participle	Reducido	Reduced			
+1438181661753	Verbs Past Participle	Demostrado	Demonstrated	MostradoPresentado	Shown	
+1438181744290	Verbs Past Participle	Presentado	Introduced		Presented	
+1438181919399	Verbs Past Participle	Terminado	Finished	Acabado	Ended	
+1438181977518	Verbs Past Participle	Realizado	Carried Out		AchievedAttainedRealized	
+1438181988921	Verbs Past Participle	Tomado	Taken (possession)	Llevado	Drunk	
+1438182114379	Verbs Past Participle	Llevado	Taken	Tomado		
+1438182156978	Verbs Past Participle	Citado	Cited			
+1438182815050	Verbs Past Participle	Logrado	Achieved			
+1438182864715	Verbs Past Participle	Pedido	Asked			
+1438182886572	Verbs Past Participle	Ganado	Won		Earned	
+1438182925174	Verbs Past Participle	Elegido	Chosen			
+1438182953630	Verbs Past Participle	Desarrollado	Developed			
+1438183013762	Verbs Past Participle	Sentido	Felt		Regretted	
+1438183178672	Verbs Past Participle	Tenido	Had			
+1438183204225	Verbs Past Participle	Sufrido	Suffered			
+1438183260028	Verbs Past Participle	Producido	Produced			
+1438183695414	Verbs Past Participle	Puesto	Put	Colocado	Position	
+1438183715935	Verbs Past Participle	Establecido	Established			
+1438183886176	Verbs Past Participle	Determinado	Determined			
+1438183924138	Verbs Past Participle	Previsto	Anticipated			
+1438183962038	Verbs Past Participle	Supuesto	Supposed		Assumed	
+1438184039659	Verbs Past Participle	Llegado	Arrived		ComeReached	
+1438184221009	Verbs Past Participle	Visto	Seen			
+1438184266515	Verbs Past Participle	Utilizado	Utilized	Usado	Used	
+1438184381519	Verbs Past Participle	Usado	Used	Utilizado		
+1438184620380	Verbs Present Indicative	Citar	Cite		To QuoteTo Mention	Yo=Cito; Tú=Citas; Él=Cita; Nosotros=Citamos; Ellos=Citan
+1438184746866	Verbs Preterite Indicative	Citar	Cited			Yo=cité; Tú=Citaste; Él=citó; Nosotros=Citamos; Ellos=Citaron
+1438184756745	Verbs Preterite Indicative	Desarrollar	Developed			Yo=desarrollé; Tú=desarrollaste; Él=desarrolló; Nosotros=desarrollamos; Ellos=desarrollaron
+1438185191005	Verbs Present Indicative	Desarrollar	Develop		To ExpandTo UnfollTo Unfold	Yo=desarrollo; Tú=desarrollas; Él=desarrolla; Nosotros=desarrollamos; Ellos=desarrollan
+1438185267204	Verbs Present Indicative	Determinar	Determine			Yo=determino; Tú=determinas; Él=determina; Nosotros=determinamos; Ellos=determinan
+1438185316108	Verbs Preterite Indicative	Determinar	Determined			Yo=determiné; Tú=determinaste; Él=determinó; Nosotros=determinamos; Ellos=determinaron
+1438185356903	Verbs Preterite Indicative	Enviar	Sent			Yo=envié; Tú=enviaste; Él=envió; Nosotros=enviamos; Ellos=enviaron
+1438185403630	Verbs Present Indicative	Enviar	Send			Yo=envío; Tú=envías; Él=envía; Nosotros=enviamos; Ellos=envían
+1438185655989	Ser, Estar, and other	Nacer	Be Born			Tense=Present Preterite; Note (Yo)=Verbs ending in 'cer' change to 'zco' in the first person present; Yo=nazco; Tú=naces; Él=nace; Nosotros=nacemos; Ellos=nacen
+1438185742923	Ser, Estar, and other	Nacer	Be Born			Tense=Past Preterite; Yo=nací; Tú=naciste; Él=nació; Nosotros=nacimos; Ellos=nacieron
+1438185897599	Verbs Present Indicative	Obligar	Oblige			Yo=obligo; Tú=obligas; Él=obliga; Nosotros=obligamos; Ellos=obligan
+1438201384822	Verbs Preterite Indicative	Obligar	Obliged			Note (Yo)=Verbs ending in 'gar' change to 'gué' in the first person preterite; Yo=obligué; Tú=obligaste; Él=obligó; Nosotros=obligamos; Ellos=obligaron
+1438201446114	Verbs Preterite Indicative	Preparar	Prepared			Yo=preparé; Tú=preparaste; Él=preparó; Nosotros=preparamos; Ellos=prepararon
+1438201501531	Verbs Present Indicative	Preparar	Prepare			Yo=preparo; Tú=preparas; Él=prepara; Nosotros=preparamos; Ellos=preparan
+1438201531598	Verbs Present Indicative	Prever	Anticipate		To ForeseeTo Visualize	Yo=prevo; Tú=prevés; Él=prevé; Nosotros=prevemos; Ellos=prevén
+1438201597513	Verbs Preterite Indicative	Prever	Anticipated			Yo=preví; Tú=previste; Él=previó; Nosotros=previmos; Ellos=previeron
+1438201631974	Verbs Preterite Indicative	Sufrir	Suffered			Yo=sufrí; Tú=sufriste; Él=sufrió; Nosotros=sufrimos; Ellos=sufrieron
+1438201681314	Verbs Present Indicative	Sufrir	Suffer			Yo=sufro; Tú=sufres; Él=sufre; Nosotros=sufrimos; Ellos=sufren
+1438202958053	Verbs Imperfect Indicative	Haber	Had			Yo=Había; Tú=Habías; Él=Había; Nosotros=Habíamos; Ellos=Habían
+1438203623772	Verbs Past Participle	Encontrado	Found		Encountered	
+1438203723941	Verbs Past Participle	Formado	Formed			
+1438203793106	Verbs Past Participle	Decidido	Decided		ResolvedSettled	
+1438206762104	Verbs Past Participle	Muerto	Died		Dead (Adjective)Dead Body (Noun)	
+1438206787971	Verbs Past Participle	Dirigido	Directed		RunManaged	
+1438206864902	Verbs Past Participle	Partido	Cut	Cortado		
+1438207095212	Verbs Past Participle	Cortado	Cut	Partido		
+1438208838494	Verbs Present Indicative	Dirigir	Direct		To RunTo Manage	Note (Yo)=Verbs ending in 'gir' change to 'jo' in the first person present; Yo=dirijo; Tú=diriges; Él=dirige; Nosotros=dirigimos; Ellos=dirigen
+1438208936478	Verbs Preterite Indicative	Dirigir	Directed			Yo=dirigí; Tú=dirigiste; Él=dirigió; Nosotros=dirigimos; Ellos=dirigieron
+1438209303509	Verbs Preterite Indicative	Formar	Formed			Yo=formé; Tú=formaste; Él=formó; Nosotros=formamos; Ellos=formaron
+1438209477490	Verbs Present Indicative	Formar	Form		To ShapeTo Fashion	Yo=formo; Tú=formas; Él=forma; Nosotros=formamos; Ellos=forman
+1438209844597	Verbs Past Participle	Contenido	Contained			
+1438209860680	Verbs Past Participle	Contestado	Answered	Respondido		
+1438209889467	Verbs Past Participle	Continuado	Continued	Siguido		
+1438209915450	Verbs Past Participle	Controlado	Controlled			
+1438209944473	Verbs Past Participle	Corrido	Run	Dirigido		
+1438209968271	Verbs Past Participle	Costado	Cost			
+1438210067651	Verbs Past Participle	Creado	Created			
+1438210108144	Verbs Past Participle	Creído	Believed			
+1438210134408	Verbs Past Participle	Culpado	Blamed		AccusedCondemned	
+1438267992359	Basic - Front & Back	Ponerse	To Put onTo Wear			
+1438268399784	Verbs Past Participle	Curado	Cured		Treated	
+1438268428719	Verbs Past Participle	Defendido	Defended			
+1438268457301	Verbs Past Participle	Dejado	Left	Abandonado	Abandoned	
+1438268482267	Verbs Past Participle	Vuelto	Returned	Regresado	Gone Back	
+1438276858512	Nouns	Flor	Flower			Plural=Flores; Gender=Feminine; Article=La
+1438276881373	Nouns	árbol	Tree			Plural=árboles; Gender=Masculine; Article=El
+1438276887377	Nouns	Pasto	Grass			Gender=Masculine; Article=El
+1438276893372	Nouns	Cielo	Sky		Heaven	Gender=Masculine; Article=El
+1438276896216	Nouns	Mar	Sea			Gender=Masculine or Feminine; Article=El/La
+1438276898946	Nouns	Río	River		Stream	Plural=Ríos; Gender=Masculine; Article=El
+1438276907211	Nouns	Luna	Moon		GlassWindowMirror	Gender=Feminine; Article=La
+1438276910535	Nouns	Sol	Sun		Sunshine	Gender=Masculine; Article=El
+1438276914448	Nouns	Mundo	World			Gender=Masculine; Article=El
+1438276917663	Nouns	Lluvia	Rain			Gender=Feminine; Article=La
+1438276924761	Nouns	Volcán	Volcano			Gender=Masculine; Article=El
+1438276937674	Nouns	Fuego	Fire			Gender=Masculine; Article=El
+1438276941159	Nouns	Tierra	Earth		Land	Gender=Feminine; Article=La
+1438276944713	Nouns	Luz	Light			Plural=Luces; Gender=Feminine; Article=La
+1438276947597	Nouns	Campo	Field		CountrysideCountryPasture	Gender=Masculine; Article=El
+1438276955875	Nouns	Aire	Air		WindDraft	Gender=Masculine; Article=El
+1438276958844	Nouns	Naturaleza	Nature			Gender=Feminine; Article=La
+1438276967820	Nouns	Especie	Species			Gender=Feminine; Article=La
+1438276972157	Nouns	Evolución	Evolution		DevelopmentProgress	Gender=Feminine; Article=La
+1438276980575	Nouns	Calor	Heat		Warmth	Gender=Masculine; Article=El
+1438276983172	Nouns	Madera	Wood	Bosque		Gender=Feminine; Article=La
+1438276986395	Nouns	Piedra	Stone	Hueso		Gender=Feminine; Article=La
+1438276989765	Nouns	Hoja	Leaf		BladeSheetPage	Plural=Hojas; Gender=Feminine; Article=La
+1438276992576	Nouns	Célula	Cells			Plural=Células; Gender=Feminine; Article=La
+1438276999773	Nouns	Universo	Universe			Gender=Masculine; Article=El
+1438277003878	Nouns	Clima	Climate		Atmosphere	Gender=Masculine; Article=El
+1438277006551	Nouns	Gas	Gas			Gender=Masculine; Article=El
+1438277009131	Nouns	Planeta	Plante			Gender=Masculine; Article=El
+1438277012455	Nouns	Cerebro	Brain			Plural=Cerebros; Gender=Masculine; Article=El
+1438277016477	Nouns	Diente	Tooth			Gender=Masculine; Article=El
+1438277020948	Nouns	Paisaje	Scenery			Gender=Masculine; Article=El
+1438277029056	Nouns	Montaña	Mountain	Monte		Plural=Montañas; Gender=Feminine; Article=La
+1438277046933	Nouns	Bosque	Forest	Madera	WoodsWoodland	Gender=Masculine; Article=El
+1438277051699	Nouns	Hueso	Bone			Gender=Masculine; Article=El
+1438277054729	Nouns	Humo	Smoke		FumesVaporSteam	Gender=Masculine; Article=El
+1438277057284	Nouns	Ambiente	Enviroment		Atmosphere	Gender=Masculine; Article=El
+1438277060075	Nouns	Monte	Hill		MountainMountScrubland	Gender=Masculine; Article=El
+1438277062704	Nouns	Planta	Plant			Gender=Feminine; Article=La
+1438277065224	Nouns	Estrella	Star			Gender=Feminine; Article=La
+1438277068249	Nouns	Viento	Wind		BreezeRope	Gender=Masculine; Article=El
+1438277071017	Nouns	Corriente	Current			Gender=Feminine; Article=La
+1438277073774	Nouns	Espacio	Space			Plural=Espacios; Gender=Masculine; Article=El
+1438277083267	Nouns	Rosa	Rose		Pink	Plural=Rosas; Gender=Feminine; Article=La
+1438277085948	Nouns	Arena	Sand		ArenaBullring	Gender=Feminine; Article=La
+1438277142533	Verbs Past Participle	Soñado	Dreamed			
+1438277187230	Verbs Past Participle	Dependido	Depended			
+1438277292129	Verbs Past Participle	Derrotado	Defeated			
+1438277372719	Verbs Past Participle	Descansado	Rested			
+1438277494309	Verbs Past Participle	Deseado	Desired		WishedWanted	
+1438277594516	Verbs Past Participle	Despertado	Woken Up			
+1438277716088	Verbs Past Participle	Dudado	Doubted			
+1438277830601	Verbs Past Participle	Entendido	Understood	Comprendido		
+1438278253652	Verbs Past Participle	Entrado	Entered		Gone inCome in	
+1438278475444	Verbs Past Participle	Entregado	Delivered			
+1438278523882	Verbs Past Participle	Volado	Flown			
+1438278705911	Verbs Past Participle	Visitado	Visited			
+1438278761165	Verbs Past Participle	Vendido	Sold			
+1438279540705	Verbs Past Participle	Sabido	Known	Conocido		
+1438279641986	Verbs Past Participle	Sacado	Taken Out			
+1438279815007	Verbs Past Participle	Escuchado	Listened			
+1438279911789	Verbs Past Participle	Evitado	Avoided		Prevented	
+1438279989596	Verbs Past Participle	Firmado	Signed			
+1438280050840	Verbs Past Participle	Gastado	Spent			
+1438280098105	Verbs Past Participle	Girado	Turned			
+1438280166854	Verbs Past Participle	Gustado	Liked			
+1438280251782	Verbs Past Participle	Importado	Imported			
+1438280305825	Verbs Past Participle	Incluido	Included			
+1438280359862	Verbs Past Participle	Llenado	Filled			
+1438280435412	Verbs Past Participle	Limpiado	Cleaned			
+1438280503645	Verbs Past Participle	Levantado	Lifted			
+1438280613806	Verbs Past Participle	Mantenido	Maintained		Kept	
+1438280708511	Verbs Past Participle	Mirado	Watched		Looked at	
+1438285449970	Verbs Past Participle	Mostrado	Shown	DemostradoPresentado	Displayed	
+1438285509363	Verbs Past Participle	Nadado	Swum			
+1438286967747	Nouns	Raíz	Root			Plural=Raíces; Gender=Feminine; Article=La
+1438292446082	Verbs Past Participle	Esperado	Waited		Hoped	
+1438292463127	Verbs Past Participle	Estudiado	Studied			
+1438292526579	Verbs Past Participle	Explicado	Explained			
+1438292556386	Verbs Past Participle	Expresado	Expressed			
+1438292584869	Verbs Past Participle	Iniciado	Initiated	EmpezadoComenzado	BegunCommenced	
+1438292611243	Verbs Past Participle	Insistido	Insisted			
+1438292635928	Verbs Past Participle	Interesado	Interested			
+1438292659274	Verbs Past Participle	Jugado	Played	Tocado (Played an Instrument)		
+1438292682642	Verbs Past Participle	Manejado	Managed	Dirigido	HandledDriven	
+1438292720799	Verbs Past Participle	Mejorado	Improved			
+1438292743711	Verbs Past Participle	Mezclado	Mixed			
+1438292783663	Verbs Past Participle	Necesitado	Needed	Requerido	Required	
+1438293848097	Verbs Past Participle	Negado	Denied		Refused	
+1438293875717	Verbs Past Participle	Observado	Observed			
+1438293912993	Verbs Past Participle	Obtenido	Obtained			
+1438293945844	Verbs Past Participle	Ocupado	Concerned		Taken up	
+1438293980763	Verbs Past Participle	Odiado	Hated			
+1438294016681	Verbs Past Participle	Ofrecido	Offered			
+1438294039001	Verbs Past Participle	Olvidado	Forgotten			
+1438294100383	Verbs Past Participle	Parado	Stopped	Detenido	Halted	
+1438294595380	Verbs Past Participle	Parecido	Seemed			
+1438294779843	Verbs Past Participle	Pensado	Thought			
+1438294858766	Verbs Past Participle	Pertenecido	Belonged		Pertained	
+1438294904659	Verbs Past Participle	Trabajado	Worked			
+1438295326765	Verbs Past Participle	Pesado	Weighed			
+1438295354227	Verbs Past Participle	Podido	Been Able			
+1438295381537	Verbs Past Participle	Poseído	Possessed			
+1438295446674	Verbs Past Participle	Preguntado	Asked			
+1438295470037	Verbs Past Participle	Probado	Tasted			
+1438295503209	Verbs Past Participle	Quedado	Stayed		RemainedBeen LeftBeen Located	
+1438295534587	Verbs Past Participle	Rechazado	Rejected		Refused	
+1438295557587	Verbs Past Participle	Recibido	Received			
+1438295667425	Verbs Past Participle	Reconocido	Recognized			
+1438295950982	Verbs Past Participle	Recordado	Remembered		Reminded	
+1438295980676	Verbs Past Participle	Recuperado	Recovered			
+1438296005774	Verbs Past Participle	Regresado	Returned	Vuelto	Gone Back	
+1438296031703	Verbs Past Participle	Repetido	Repeated			
+1438296059890	Verbs Past Participle	Requerido	Required	Necesitado	NeededRequested	
+1438296099819	Verbs Past Participle	Reservado	Reserved		Kept	
+1438296132042	Verbs Past Participle	Resuelto	Solved			
+1438296160864	Verbs Past Participle	Respetado	Respected			
+1438296186786	Verbs Past Participle	Respondido	Responded	Contestado	AnsweredReplied to	
+1438296211453	Verbs Past Participle	Saltado	Jumped		skippedleaptOmitted	
+1438296234130	Verbs Past Participle	Salvado	Saved		Rescued	
+1438296265285	Verbs Past Participle	Secado	Dried			
+1438296284391	Verbs Past Participle	Servido	Served			
+1438296303640	Verbs Past Participle	Tirado	Thrown			
+1438369950471	Nouns	Intención	Intention			Plural=Intenciónes; Gender=Feminine; Article=La
+1438369987953	Nouns	Gesto	Guesture			Gender=Masculine; Article=El
+1438369991961	Nouns	Influencia	Influence			Gender=Feminine; Article=La
+1438369995546	Nouns	Belleza	Beauty			Gender=Feminine; Article=La
+1438370027929	Nouns	Ceremonia	Ceremony			Plural=Ceremonias; Gender=Feminine; Article=La
+1438370054736	Nouns	Relación	Relationship			Plural=Relaciónes; Gender=Feminine; Article=La
+1438370058348	Nouns	Unidad	Unity		Unit	Plural=Unidades; Gender=Feminine; Article=La
+1438370060853	Nouns	Unión	Union			Gender=Feminine; Article=La
+1438370067360	Nouns	Conducta	Conduct		Behaviour	Gender=Feminine; Article=La
+1438370070766	Nouns	Consecuencia	Censequence		Consistency	Plural=Consecuencias; Gender=Feminine; Article=La
+1438370075512	Nouns	Versión	Version			Gender=Feminine; Article=La
+1438370083171	Nouns	Situación	Situation		LocationPosition	Plural=Situaciónes; Gender=Feminine; Article=La
+1438370181232	Nouns	Pérdida	Loss		Waste	Gender=Feminine; Article=La
+1438370189217	Nouns	Distribución	Distribution		DeleveryLayout	Gender=Feminine; Article=La
+1438370211776	Nouns	Presencia	Presence			Gender=Feminine; Article=La
+1438370216321	Nouns	Edición	Edition		Publication	Gender=Feminine; Article=La
+1438370221163	Nouns	Identidad	Identity			Plural=Identidades; Gender=Feminine; Article=La
+1438370224476	Nouns	Presentación	Presentation		IntroductionAppearance	Plural=Presentaciónes; Gender=Feminine; Article=La
+1438370229917	Nouns	Comportamiento	Behavior	Conducta		Gender=Masculine; Article=El
+1438370236373	Nouns	División	Division			Gender=Feminine; Article=La
+1438370240870	Nouns	Decision	Decision			Plural=Decisiones; Gender=Feminine; Article=La
+1438370245138	Nouns	Continuación	Continuation		SequalNext	Gender=Feminine; Article=La
+1438370251296	Nouns	Canal	Canal		Channel	Gender=Masculine; Article=El
+1438370254547	Nouns	Puesto	Position		PostPlace(have/had) Put	Plural=Puestos; Gender=Masculine; Article=El
+1438370261448	Nouns	Margen	Margin		SideLeeway	Plural=Margenes; Gender=Masculine; Article=El
+1438370308117	Nouns	Misión	Mission		TaskExpedition	Gender=Feminine; Article=La
+1438370313824	Nouns	Caída	Fall			Gender=Feminine; Article=La
+1438370322133	Nouns	Preocupación	Concern		Worry	Plural=Preocupaciones; Gender=Feminine; Article=La
+1438370339195	Nouns	Esfuerzo	Effort		ForceStress	Gender=Masculine; Article=El
+1438370345208	Nouns	Perspectiva	Perspective		ViewProspect	Gender=Feminine; Article=La
+1438370349078	Nouns	Factor	Factor			Plural=Factores; Gender=Masculine; Article=El
+1438370351685	Nouns	Concentración	Concentration		Gathering	Gender=Feminine; Article=La
+1438370357584	Nouns	Motivo	Reason		CauseMotive	Plural=Motivos; Gender=Masculine; Article=El
+1438370360437	Nouns	Honor	Honor		Virtue	Gender=Masculine; Article=El
+1438370362689	Nouns	Recurso	Resource			Plural=Recursos; Gender=Masculine; Article=El
+1438370366266	Nouns	Propuesta	Proposal		Offer	Plural=Propuestas; Gender=Feminine; Article=La
+1438370370256	Nouns	Sesión	Session		MeetingShow/Performance	Plural=Sesiones; Gender=Feminine; Article=La
+1438370374808	Nouns	Significado	Meaning		Significance	Plural=Significado; Gender=Masculine; Article=El
+1438370378723	Nouns	Intensidad	Intensity			Gender=Feminine; Article=La
+1438370383246	Nouns	Ruido	Noise			Gender=Masculine; Article=El
+1438370386330	Nouns	Experiencia	Experience		Experiment	Gender=Feminine; Article=La
+1438370390345	Nouns	Excepción	Exception			Gender=Feminine; Article=La
+1438370405278	Nouns	Definición	Definition			Gender=Feminine; Article=La
+1438370409525	Nouns	Extensión	Extension		AreaLengthScopeRange	Gender=Feminine; Article=La
+1438370413958	Nouns	Sueño	Dream		Tired	Plural=Sueños; Gender=Masculine; Article=El
+1438370422681	Nouns	Impacto	Impact		Mark	Gender=Masculine; Article=El
+1438370426763	Nouns	Crítica	Criticism			Plural=Críticas; Gender=Feminine; Article=La
+1438370436426	Nouns	Orden	Order			Plural=órdenes; Gender=Masculine; Article=El
+1438370440832	Nouns	Fracaso	Failure			Gender=Masculine; Article=El
+1438370444704	Nouns	Cargo	Charge		Post Position	Gender=Masculine; Article=El
+1438370447402	Nouns	Pausa	Pause		Rest	Gender=Feminine; Article=La
+1438370454726	Nouns	Compromiso	Commitment			Gender=Masculine; Article=El
+1438372699397	Nouns	Error	Error		Mistake	Plural=Errores; Gender=Masculine; Article=El
+1438372715909	Nouns	Categoría	Category			Plural=Categorías; Gender=Feminine; Article=La
+1438702421396	Basic - Front & Back	Estar a cargo	To be in charge			
+1438728820359	Basic - Front & Back	Quedarse Sin	To be left without (something)		To run out of (something)	
+1438792584108	Verbs Present Indicative	Suponer	Suppose			Yo=Supongo; Tú=Supones; Él=Supone; Nosotros=Suponemos; Ellos=Suponen
+1438792626475	Verbs Preterite Indicative	Suponer	Supposed			Yo=supuse; Tú=supusiste; Él=supuso; Nosotros=supusimos; Ellos=supusieron
+1438793197526	Verbs Present Indicative	Comprender	Understand	Entender	To Comprehend	Yo=comprendo; Tú=comprendes; Él=comprende; Nosotros=comprendemos; Ellos=comprenden
+1438793297752	Verbs Preterite Indicative	Comprender	Understood	Entender		Yo=comprendí; Tú=comprendiste; Él=comprendió; Nosotros=comprendimos; Ellos=compredieron
+1438793427375	Verbs Present Indicative	Participar	Participate		To Take PartTo Share inTo Inform	Yo=participo; Tú=participas; Él=participa; Nosotros=participamos; Ellos=participan
+1438793435566	Verbs Present Indicative	Construir	Build		To Construct	Stem Change Note=Verbs ending in 'UIR' add 'Y' before the ending in the present tense; Yo=construyo; Tú=construyes; Él=construye; Nosotros=construimos; Ellos=construyen
+1438798275221	Verbs Present Indicative	Actuar	Act		To PerformTo ActuateTo Operate	Yo=actúo; Tú=actúas; Él=actúa; Nosotros=actuamos; Ellos=actúan
+1438798560719	Verbs Present Indicative	Comprobar	Check		To Confirm	Yo=compruebo; Tú=compruebas; Él=comprueba; Nosotros=comprobamos; Ellos=comprueban
+1438802908525	Basic - Front & Back	El doble de grande	Twice the size		Twice as bigTwice as large	
+1438811689581	Verbs Present Indicative	Analizar	Analize			Yo=analizo; Tú=analizas; Él=analiza; Nosotros=analizamos; Ellos=analizan
+1438811698979	Verbs Present Indicative	Matar	Kill		To SlayTo Slaughter	Yo=mato; Tú=matas; Él=mata; Nosotros=matamos; Ellos=matan
+1438811718608	Verbs Present Indicative	Definir	Define		To ExplainTo Clarify	Yo=defino; Tú=difines; Él=define; Nosotros=definimos; Ellos=definen
+1438812195430	Verbs Present Indicative	Subir	Rise		To Go UpTo ClimbTo Lift Up	Yo=subo; Tú=subes; Él=sube; Nosotros=subimos; Ellos=suben
+1438812226842	Verbs Present Indicative	Colocar	Locate		To PlaceTo Put	Yo=Coloco; Tú=Colocas; Él=coloca; Nosotros=colocamos; Ellos=colocan
+1438812282839	Verbs Present Indicative	Cubrir	Cover			Yo=cubro; Tú=cubres; Él=cubre; Nosotros=cubrimos; Ellos=cubren
+1438814299896	Verbs Present Indicative	Atender	Attend to		To Pay Attention to	Yo=atiendo; Tú=atiendes; Él=atiende; Nosotros=atendemos; Ellos=atienden
+1438814336935	Verbs Present Indicative	Asumir	Assume	Suponer		Yo=asumo; Tú=asumes; Él=asume; Nosotros=asumimos; Ellos=asumen
+1438814358706	Verbs Present Indicative	Eliminar	Eliminate		To RemoveTo Get Rid of	Yo=elimino; Tú=eliminas; Él=elimina; Nosotros=eliminamos; Ellos=eliminan
+1438814797651	Verbs Present Indicative	Romper	Break			Yo=rompo; Tú=rompes; Él=rompe; Nosotros=rompemos; Ellos=rompen
+1438814825196	Verbs Present Indicative	Impedir	Prevent		HamperHinder	Yo=Impido; Tú=Impides; Él=Impide; Nosotros=Impedimos; Ellos=impiden
+1438814841232	Verbs Present Indicative	Existir	Exist			Yo=existo; Tú=existes; Él=existe; Nosotros=existimos; Ellos=existen
+1438873323120	Verbs Preterite Indicative	Actuar	Acted			Yo=actué; Tú=actuaste; Él=actuó; Nosotros=actuamos; Ellos=actuaron
+1438873442698	Verbs Preterite Indicative	Analizar	Analized			Yo=analicé; Tú=analizaste; Él=analizó; Nosotros=analizamos; Ellos=analizaron
+1438873561610	Verbs Past Participle	Analizado	Analized			
+1438873624105	Verbs Past Participle	Actuado	Acted		PerformedActuatedOperated	
+1438873700227	Verbs Past Participle	Asumido	Assumed	Supuesto		
+1438873859847	Verbs Preterite Indicative	Asumir	Assumed	Suponer		Yo=asumí; Tú=asumiste; Él=asumió; Nosotros=asumimos; Ellos=asumieron
+1438873969742	Verbs Preterite Indicative	Atender	Attended			Yo=atendí; Tú=atendiste; Él=atendió; Nosotros=atendimos; Ellos=atendieron
+1438874327980	Verbs Past Participle	Atendido	Attened to		Paid Attention to	
+1438874367995	Verbs Past Participle	Colocado	Located		PlacedPut	
+1438874563056	Verbs Preterite Indicative	Colocar	Located			Note (Yo)=Verbs ending in 'car' change to 'qué' in the first person preterite; Yo=coloqué; Tú=colocaste; Él=colocó; Nosotros=colocamos; Ellos=colocaron
+1438874625233	Verbs Preterite Indicative	Comprobar	Checked			Yo=comprobé; Tú=comprobaste; Él=comprobó; Nosotros=comprobamos; Ellos=comprobaron
+1438874945999	Verbs Past Participle	Comprobado	Checked			
+1438876029648	Verbs Past Participle	Construido	Built		Constructed	
+1438876078652	Verbs Preterite Indicative	Construir	Built			Yo=construí; Tú=construiste; Él=construyó; Nosotros=construimos; Ellos=construyeron
+1438876288318	Verbs Preterite Indicative	Cubrir	Covered			Yo=cubrí; Tú=cubriste; Él=cubrió; Nosotros=cubrimos; Ellos=cubrieron
+1438883100810	Verbs Past Participle	Cubierto	Covered			
+1438883131488	Verbs Past Participle	Definido	Defined			
+1438883402387	Verbs Preterite Indicative	Definir	Defined			Yo=definí; Tú=definiste; Él=definío; Nosotros=definimos; Ellos=definieron
+1438883801588	Verbs Preterite Indicative	Eliminar	Eliminated			Yo=eliminé; Tú=eliminaste; Él=eliminó; Nosotros=eliminamos; Ellos=eliminaron
+1438883845683	Verbs Past Participle	Eliminado	Eliminated			
+1438883914899	Verbs Past Participle	Existido	Existed			
+1438883997506	Verbs Preterite Indicative	Existir	Existed			Yo=existí; Tú=exististe; Él=existió; Nosotros=existimos; Ellos=existieron
+1438884031447	Verbs Preterite Indicative	Impedir	Prevented			Yo=impedí; Tú=impediste; Él=impidió; Nosotros=impedimos; Ellos=impidieron
+1438890238861	Verbs Past Participle	Impedido	Prevented			
+1438890274018	Verbs Past Participle	Matado	Killed			
+1438890355464	Verbs Preterite Indicative	Matar	Killed			Yo=maté; Tú=mataste; Él=mató; Nosotros=matamos; Ellos=mataron
+1438890382974	Verbs Preterite Indicative	Participar	Participated			Yo=participé; Tú=participaste; Él=participó; Nosotros=participamos; Ellos=participaron
+1438890487431	Verbs Past Participle	Participado	Participated			
+1438890509256	Verbs Past Participle	Roto	Broken			
+1438891143610	Verbs Preterite Indicative	Romper	Broken			Yo=rompí; Tú=rompiste; Él=rompió; Nosotros=rompimos; Ellos=rompieron
+1438891182695	Verbs Preterite Indicative	Subir	rose			Yo=subí; Tú=subiste; Él=subió; Nosotros=subimos; Ellos=subieron
+1438891319011	Verbs Past Participle	Subido	Risen		Went Up	
+1438891791142	Occupations	Jugador / Jugadora	Player			
+1438891866341	Nouns	Fútbol	Soccer		Football (UK)	Gender=Masculine; Article=El
+1438891926831	Nouns	Equipo	Team		Equipment	Plural=Equipos; Gender=Masculine; Article=El
+1438891970971	Nouns	Ejercicio	Exercise		TestExamPractice	Plural=Ejercicios; Gender=Masculine; Article=El
+1438892018398	Nouns	Estadio	Stadium		Stage	Plural=Estadios; Gender=Masculine; Article=El
+1438892056352	Nouns	Torneo	Tournament			Plural=Torneos; Gender=Masculine; Article=El
+1438892083860	Nouns	Gol	Goal			Plural=Goles; Gender=Masculine; Article=El
+1438892112264	Nouns	Descenso	Decline		DecentDropDownhill	Gender=Masculine; Article=El
+1438892185139	Nouns	Campeonato	Championship			Plural=Campeonatos; Gender=Masculine; Article=El
+1438892280765	Nouns	Carrera	Race		Career	Plural=Carreras; Gender=Feminine; Article=La
+1438892313332	Nouns	Deporte	Sport			Plural=Deportes; Gender=Masculine; Article=El
+1438892339492	Occupations	Campeón / Campeona	Champion			
+1438892698985	Nouns	Liga	League			Gender=Feminine; Article=La
+1438979150922	Questions	Cebolla	Onion			
+1439218844686	Nouns	Boca	Mouth			Gender=Feminine; Article=La
+1439218858813	Nouns	Pie	Foot		StemBase	Gender=Masculine; Article=El
+1439218863315	Nouns	Brazo	Arm			Plural=Brazos; Gender=Masculine; Article=El
+1439218872563	Nouns	Pierna	Leg			Plural=Piernas; Gender=Feminine; Article=La
+1439218881333	Nouns	Labio	Lip		RimEdge	Plural=Labios; Gender=Masculine; Article=El
+1439218886645	Nouns	Cuerpo	Body		GroupSquad	Plural=Cuerpos; Gender=Masculine; Article=El
+1439218892304	Nouns	Oído	Ear		Hearing	Gender=Masculine; Article=El
+1439218901364	Nouns	Cara	Face		SideLookExpensive (Feminine Singular Adjective)	Plural=Caras; Gender=Feminine; Article=La
+1439220010320	Nouns	Cuello	Neck		Collar	Plural=Cuellos; Gender=Masculine; Article=El
+1439220015505	Nouns	Ojo	Eye		Hole	Plural=Ojos; Gender=Masculine; Article=El
+1439220019159	Nouns	Espalda	Back			Plural=Espaldas; Gender=Feminine; Article=La
+1439220021998	Nouns	Dedo	Toe		Finger	Plural=Dedos; Gender=Masculine; Article=El
+1439220024938	Nouns	Cabeza	Head			Gender=Feminine; Article=La
+1439220028866	Nouns	Nariz	Nose			Plural=Narices; Gender=Feminine; Article=La
+1439220036254	Nouns	Estómago	Stomach			Gender=Masculine; Article=El
+1439224463079	Nouns	Pelo	Hair		Fur	Gender=Masculine; Article=El
+1439224467264	Nouns	Lengua	Tongue		Language	Plural=Lenguas; Gender=Feminine; Article=La
+1439224471024	Nouns	Mano	Hand			Plural=Manos; Gender=Feminine; Article=La
+1439224482357	Nouns	Pecho	Chest		BreastBust	Plural=Pechos; Gender=Masculine; Article=El
+1439224486607	Nouns	Piel	Skin			Gender=Feminine; Article=La
+1439224495300	Nouns	Frente	Front			Gender=Masculine; Article=El
+1439304975996	Nouns	Rodilla	Knee			Plural=Rodillas; Gender=Feminine; Article=La
+1439304979028	Nouns	Codo	Elbow			Plural=Codos; Gender=Masculine; Article=El
+1439304982349	Nouns	Hombro	Shoulder			Plural=Hombros; Gender=Masculine; Article=El
+1439304986049	Nouns	Salud	Health			Gender=Feminine; Article=La
+1439304990669	Nouns	Sangre	Blood			Gender=Feminine; Article=La
+1439307402111	Verbs Present Indicative	Doler	Hurt			Yo=duelo; Tú=dueles; Él=duele; Nosotros=dolemos; Ellos=duelen
+1439307435838	Verbs Preterite Indicative	Doler	Hurt			Yo=dolí; Tú=doliste; Él=dolió; Nosotros=dolimos; Ellos=dolieron
+1439307492176	Verbs Past Participle	Dolido	Hurt			
+1439309864328	Nouns	Ambulancia	Ambulance			Plural=Ambulancias; Gender=Feminine; Article=La
+1439309879243	Nouns	Emergencia	Emergency			Plural=Emergencia; Gender=Feminine; Article=La
+1439309884806	Nouns	Enfermedad	Disease		Illness	Gender=Feminine; Article=La
+1439309889573	Nouns	Corazón	Heart			Gender=Masculine; Article=El
+1439310089802	Occupations	Médico / Médica	Doctor	Doctor(a)		
+1439310374307	Nouns	Riesgo	Risk			Gender=Masculine; Article=El
+1439310406157	Nouns	Operación	Operation		Transaction	Plural=Operaciones; Gender=Feminine; Article=La
+1439313689412	Nouns	Condición	Condition			Gender=Feminine; Article=La
+1439313703320	Nouns	Presión	Pressure			Gender=Feminine; Article=La
+1439313707900	Nouns	Medicina	Medicine	Remedio	Drug	Gender=Feminine; Article=La
+1439313711727	Nouns	Síntoma	Symptom			Plural=Síntomas; Gender=Masculine; Article=El
+1439313729892	Nouns	Diagnóstico	Diagnosis			Gender=Masculine; Article=El
+1439313734538	Nouns	Dosis	Dose			Gender=Feminine; Article=La
+1439314298473	Occupations	Paciente	Patient			
+1439314359055	Nouns	Depresión	Depression		Breakdown	Gender=Feminine; Article=La
+1439322351012	Nouns	Virus	Virus			Gender=Masculine; Article=El
+1439322355673	Nouns	órgano	Organ			Plural=órganos; Gender=Masculine; Article=El
+1439322365248	Nouns	Clínica	Clinic			Plural=Clinicas; Gender=Feminine; Article=La
+1439322369635	Nouns	lágrima	Tear		Teardrop	Plural=lágrimas; Gender=Feminine; Article=La
+1439322376195	Nouns	Dieta	Diet			Gender=Feminine; Article=La
+1439322383603	Nouns	Emoción	Emotion		Excitement	Plural=Emociones; Gender=Feminine; Article=La
+1439400420448	Basic - Front & Back	Hace Poco	Recently	RecientementeRecién	Not long ago	
+1439400855880	Nouns	Remedio	Remedy	Medicina	CureMedicine	Gender=Masculine; Article=El
+1439400869581	Nouns	Proteína	Protein			Plural=Proteínas; Gender=Feminine; Article=La
+1439400877857	Nouns	Circulación	Circulation		Traffic	Gender=Feminine; Article=La
+1439400894632	Nouns	Cadáver	Corpse		Dead Body	Gender=Masculine; Article=El
+1439400902221	Nouns	Mente	Mind			Gender=Feminine; Article=La
+1439400904952	Nouns	Olor	Smell			Gender=Masculine; Article=El
+1439400907174	Nouns	Sabor	Flavor		Taste	Gender=Masculine; Article=El
+1439400911305	Nouns	Ayuda	Help		AssistanceAid	Gender=Feminine; Article=La
+1439401519394	Adjevtives	Muerto / Muertos / Muerta / Muertas	Dead		LimpDead Body (Noun)Died (Verb Past Participle)	
+1439401667406	Nouns	Muerto	Corpse		Dead BodyDead (Adjective)Died (Verb Past Participle)	Plural=Muertos; Gender=Masculine; Article=El
+1439408672595	Adjevtives	Grave / Graves	Serious		Grave	
+1439409148918	Basic - Front & Back	Está escaso de	Lacks			
+1439409563334	Verbs Present Participle	Escribiendo	Writing			
+1439409727556	Verbs Present Participle	Comiendo	Eating			
+1439409751427	Verbs Present Participle	Caminando	Walking	Andando		
+1439409761619	Verbs Present Participle	Bebiendo	Drinking			
+1439409770279	Verbs Present Participle	Leyendo	Reading			
+1439409787841	Verbs Present Participle	Durmiendo	Sleeping			
+1439410129771	Verbs Present Participle	Nadando	Swimming			
+1439410255150	Verbs Present Participle	Viendo	Seeing		Watching	
+1439416380854	Verbs Present Participle	Cocinando	Cooking			
+1439416410799	Verbs Present Participle	Teniendo	Having			
+1439416421781	Verbs Present Participle	Corriendo	Running	Dirigiendo		
+1439416432325	Verbs Present Participle	Pagando	Paying			
+1439416441751	Verbs Present Participle	Hablando	Talking		Speaking	
+1439416453923	Verbs Present Participle	Lloviendo	Raining			
+1439416465256	Verbs Present Participle	Tocando	Touching		Playing (an instrument)	
+1439417122053	Verbs Present Participle	Haciendo	Doing		Making	
+1439417134764	Verbs Present Participle	Dando	Giving			
+1439417141185	Verbs Present Participle	Pasando	Passing			
+1439417148172	Verbs Present Participle	Diciendo	Saying		Telling	
+1439417164429	Verbs Present Participle	Pensando	Thinking			
+1439417179430	Verbs Present Participle	Mirando	Looking at			
+1439417188893	Verbs Present Participle	Buscando	Searching for			
+1439418531817	Verbs Present Participle	Dejando	Leaving	SalidoAbandonando	AbandoningAllowing	
+1439418542174	Verbs Present Participle	Esperando	Waiting		Hoping	
+1439418553795	Verbs Present Participle	Siguiendo	Following			
+1439418568041	Verbs Present Participle	Trabajando	Working			
+1439418578842	Verbs Present Participle	Incluyendo	Including			
+1439418734799	Verbs Present Participle	Tomando	Taking (Possesion)		Drinking	
+1439418836836	Verbs Present Participle	Utilizando	Utilizing	Usando	Using	
+1439418870047	Verbs Present Participle	Tratando	Treating	Curando		
+1439419021085	Basic - Front & Back	Tratando de	Trying	IntentandoProbando		
+1439481822346	Nouns	Oferta	Offer		BidTenderSale	Gender=Feminine; Article=La
+1439481838668	Nouns	Negocio	Business		DealTransaction	Gender=Masculine; Article=El
+1439481843146	Nouns	Contrato	Contract			Plural=Contratos; Gender=Masculine; Article=El
+1439481847351	Nouns	Cifra	Figure		NumberSum	Plural=Crifas; Gender=Feminine; Article=La
+1439481852938	Nouns	Interés	Interest			Plural=Intereses; Gender=Masculine; Article=El
+1439481860557	Nouns	Tasa	Rate		TaxFee	Gender=Feminine; Article=La
+1439481865072	Nouns	Comercio	Trade		CommerceShopStore	Gender=Masculine; Article=El
+1439481868499	Nouns	Valor	Value		ValidityBravery	Gender=Masculine; Article=El
+1439481871367	Nouns	Precio	Price	Costo		Gender=Masculine; Article=El
+1439481874894	Nouns	Industria	Industry		Factory	Gender=Feminine; Article=La
+1439481883715	Nouns	Venta	Sale		InnStallSmall Shop	Gender=Feminine; Article=La
+1439481886020	Nouns	Deuda	Debt			Gender=Feminine; Article=La
+1439481891970	Nouns	Crédito	Credit		Loan	Gender=Masculine; Article=El
+1439481900009	Nouns	Cuenta	Bill		AccountCheck	Gender=Feminine; Article=La
+1439481902761	Nouns	Porcentaje	Percentage			Gender=Masculine; Article=El
+1439481907448	Nouns	Ingresos	Income		RevenueEntry	Gender=Masculine; Article=El
+1439481910753	Nouns	Promoción	Promotion			Gender=Feminine; Article=La
+1439481919267	Nouns	Fortuna	Fortune		LuckFate	Gender=Feminine; Article=La
+1439481922054	Nouns	Costo	Cost	Precio	Price	Gender=Masculine; Article=El
+1439481927728	Nouns	Producto	Product		Result	Plural=Productos; Gender=Masculine; Article=El
+1439482144882	Occupations	Ejecutivo / Ejecutiva	Executive			
+1439496417074	Basic - Front & Back	En Venta	For Sale	Se Venta		
+1439496437274	Basic - Front & Back	A la venta	On Sale			
+1439564325225	Nouns	Junta	Meeting	ReuniónEntrevistaSesión	BoardCouncilCommitteeTogether (adjective)	Gender=Feminine; Article=La
+1439564334667	Nouns	Mercado	Market			Plural=Mercados; Gender=Masculine; Article=El
+1439564340876	Nouns	Empresa	Company	Compañía	Enterprise	Gender=Feminine; Article=La
+1439564344795	Nouns	Compañía	Company	Empresa	Firm	Gender=Feminine; Article=La
+1439564354062	Nouns	Propiedad	Property		Ownership	Plural=Propiedades; Gender=Feminine; Article=La
+1439564360432	Nouns	Oro	Gold			Gender=Masculine; Article=El
+1439564362576	Nouns	Reunión	Gathering		Meeting	Gender=Feminine; Article=La
+1439564377771	Nouns	Conferencia	Conference		LectureLong Distance Call	Gender=Feminine; Article=La
+1439564382851	Nouns	Inversión	Investment		Inversion	Plural=Inversiones; Gender=Feminine; Article=La
+1439564405815	Nouns	Economía	Economy			Gender=Feminine; Article=La
+1439564601832	Adjevtives	Económico / Económicos / Económica / Económicas	Economical		EconomicFinancialCheapThrifty	
+1439565119305	Nouns	Inflación	Inflation			Gender=Feminine; Article=La
+1439570511400	Nouns	Negociación	Negotiation			Plural=Negociaciones; Gender=Feminine; Article=La
+1439575599242	Verbs Present Participle	Abandonando	Abandoning	Dejando	Quitting	
+1439575685746	Verbs Present Participle	Abriendo	Opening			
+1439575922181	Verbs Present Participle	Acabando	Finishing	Terminando	Ending	
+1439576006391	Verbs Present Participle	Terminando	Finished	Acabando	Ended	
+1439576132636	Verbs Present Participle	Aceptando	Accepting		ApprovingAgreeing to	
+1439576231200	Verbs Present Participle	Actuando	Acting		PerformingActuatingOperating	
+1439576345943	Verbs Present Participle	Afectando	Affecting		Pretending	
+1439576386725	Verbs Present Participle	Alcanzando	Reaching	llegando	CatchingCatching up with	
+1439579444077	Verbs Present Participle	Alquilando	Renting			
+1439913667631	Verbs Present Participle	Andando	Walking	Caminando		
+1439913731399	Verbs Present Participle	Negando	Denying		Refusing	
+1439917180246	Verbs Present Participle	Visitando	Visiting			
+1439917257426	Verbs Present Participle	Manejando	Managing	Dirigiendo	HandlingDriving	
+1439917358963	Verbs Present Participle	Dirigiendo	Directing		RunningManaging	
+1439917679103	Verbs Present Participle	Curando	Curing		Treating	
+1439917740279	Verbs Present Participle	Intentando	Trying	Tratando dePropando	Attempting	
+1439918089473	Verbs Present Participle	Probando	Tasting			
+1439918164499	Verbs Present Participle	Deseando	Desiring		WishingWanting	
+1439918231719	Verbs Present Participle	Queriendo	Wanting	Deseando	Loving	
+1439918378229	Verbs Present Participle	Salvando	Saving		Rescuing	
+1439918474622	Verbs Present Participle	Quedando	Staying		RemainingBeing LeftBeing Located	
+1439918598237	Verbs Present Participle	Volando	Flying			
+1439927698877	Verbs Present Participle	Sabiendo	Knowing (facts)	Conociendo		
+1439927960980	Verbs Present Participle	Conociendo	Knowing	Sabiendo	Meeting	
+1439928112455	Verbs Present Participle	Estableciendo	Establishing			
+1439934094788	Verbs Present Participle	Oyendo	Hearing	Escuchando		
+1439934170577	Verbs Present Participle	Escuchando	Listening		Hearing	
+1439934367992	Verbs Present Participle	Perteneciendo	Belonging		Pertaining	
+1439934463975	Verbs Present Participle	Ofreciendo	Offering			
+1439934534942	Verbs Present Participle	Soñando	Dreaming			
+1439934651617	Verbs Present Participle	Superando	Exceeding		Overcoming	
+1439934737393	Verbs Past Participle	Superado	Exceeded		Overcome	
+1439934849030	Verbs Present Participle	Mostrando	Showing	DemonstrandoPresentando	Displaying	
+1439934954509	Verbs Present Participle	Presentando	Introducing		Presenting	
+1439935050145	Verbs Present Participle	Demostrando	Demonstrating	MostrandoPresentando	Showing	
+1439935189870	Verbs Present Participle	Comenzando	Commencing	EmpezandoIniciando	StartingBeginning	
+1439935953591	Verbs Present Participle	Empezando	Beginning	ComenzandoIniciando	Starting	
+1439936174753	Verbs Present Participle	Iniciando	Initiating	ComenzandoEmpezando	BeginningStarting	
+1439936271099	Verbs Present Participle	Defendiendo	Defending			
+1439936351773	Verbs Present Participle	Jugando	Playing	Tocando (Playing an Instrument)		
+1440001367484	Verbs Present Participle	Viviendo	Living			
+1440016031925	Verbs Present Participle	Contando	Counting			
+1440016117503	Verbs Present Participle	Consultando	Consulting			
+1440016252813	Verbs Present Participle	Respondiendo	Responding	Contestando	AnsweringReplying to	
+1440016358175	Verbs Present Participle	Contestando	Answering	Respondiendo		
+1440016541862	Verbs Present Participle	Rechazando	Rejecting		Refusing	
+1440022382574	Nouns	Conversación	Conversation			Plural=Conversaciones; Gender=Feminine; Article=La
+1440022442915	Nouns	Voz	Voice			Plural=Voces; Gender=Feminine; Article=La
+1440022447321	Nouns	Prensa	Press		NewspapersPapers	Gender=Feminine; Article=La
+1440022455094	Nouns	Comunicación	Communication			Plural=Comunicaciones; Gender=Feminine; Article=La
+1440022466168	Nouns	Llamada	Call		KnockRing	Gender=Feminine; Article=La
+1440022471087	Nouns	Mensaje	Message			Gender=Masculine; Article=El
+1440022475192	Nouns	Noticia	News			Plural=Noticias; Gender=Feminine; Article=La
+1440022481341	Nouns	Argumento	Argument	Discusión	PlotStory line	Plural=Argumentos; Gender=Masculine; Article=El
+1440022485154	Nouns	Secreto	Secret			Gender=Masculine; Article=El
+1440022489689	Nouns	Contacto	Contact			Plural=Contactos; Gender=Masculine; Article=El
+1440022492953	Nouns	Grito	Shout		Scream	Gender=Masculine; Article=El
+1440022495499	Nouns	Comentario	Comment		RemarkCommentary	Plural=Comentarios; Gender=Masculine; Article=El
+1440022500269	Nouns	Silencio	Silence			Gender=Masculine; Article=El
+1440022503789	Nouns	Frase	Sentence		PhraseExpression	Plural=Frases; Gender=Feminine; Article=La
+1440022507787	Nouns	Entrevista	Interview		Meeting	Gender=Feminine; Article=La
+1440022511850	Nouns	Publicidad	Publicity		Advertising	Gender=Feminine; Article=La
+1440022519597	Nouns	Internet	Internet			Gender=Masculine; Article=El
+1440023525201	Adjevtives	Secreto / Secretos / Secreta / Secretas	Secret			
+1440023639480	Nouns	Artículo	Article			Gender=Masculine; Article=El
+1440023654669	Nouns	Lenguaje	Language			Gender=Masculine; Article=El
+1440023702926	Nouns	Editorial	Editorial			Gender=Masculine; Article=El
+1440024442066	Nouns	Estampilla	Stamp		Postage	Plural=Estampillas; Gender=Feminine; Article=La
+1440024560133	Nouns	Postal	Postcard			Gender=Feminine; Article=La
+1440083930873	Basic - Front & Back	Hay	There is		There are	
+1440083968642	Basic - Front & Back	Hubo	There was	había	There were	
+1440083985172	Basic - Front & Back	Habrá	There will be			
+1440084007904	Basic - Front & Back	había	There was	Hubo	There wereThere used to beI HadHe/She/It HadYou (formal) Had	
+1440084093802	Basic - Front & Back	Haya	There is (Subjunctive)		There are (Subjunctive)	
+1440196949090	Verbs Present Participle	Cambiando	Changing			
+1440197010890	Verbs Present Participle	Deteniendo	Detaining		StoppingArresting	
+1440197103106	Verbs Present Participle	Parando	Stopping	Deteniendo	HaltingStanding	
+1440197404960	Verbs Present Participle	Necesitando	Needing	Requiriendo	Requiring	
+1440197516657	Verbs Present Participle	Requiriendo	Requiring	Necesitando	NeedingRequesting	
+1440518425911	Verbs Present Participle	Pareciendo	Seeming		Appearing	
+1440518479871	Verbs Present Participle	Apareciendo	Appearing	Pareciendo	Showing up	
+1440518591722	Verbs Present Participle	Llamando	Calling			
+1440518954965	Verbs Present Participle	Insistiendo	Insisting			
+1440519030158	Verbs Present Participle	Continuando	Continuing	Siguiendo		
+1440519731354	Verbs Present Participle	Secando	Drying			
+1440519820977	Verbs Present Participle	Realizando	Carrying out		AchievingAttainingRealizing	
+1440519957212	Verbs Present Participle	Gustando	Liking			
+1440520142447	Verbs Present Participle	Yendo	Going			
+1440531356347	Verbs Present Participle	Controlando	Controlling			
+1440534330446	Verbs Present Participle	Cortando	Cutting	Pariendo		
+1440534508816	Verbs Present Participle	Partiendo	Cutting	Cortando		
+1441049857513	Verbs Present Participle	Volviendo	Returning	Regresando	Going Back	
+1441049978854	Verbs Present Participle	Regresando	Returning	Volviendo	Gong Back	
+1441050106751	Verbs Present Participle	Aprendiendo	Learning			
+1441050619379	Verbs Present Participle	llevando	Taking	Tomando	CarryingBrining	
+1441050805617	Verbs Present Participle	Estudiando	Studying			
+1441050888131	Verbs Present Participle	Valiendo	Being Worth			
+1441051026153	Verbs Past Participle	Valido	Been Worth			
+1441051090905	Verbs Present Participle	Culpando	Blaming		AccusingCondemning	
+1441051371560	Verbs Present Participle	Aplicando	Applying			
+1441051858032	Verbs Present Participle	Ayudando	Helping			
+1441051898433	Verbs Present Participle	Cantado	Singing			
+1441051996827	Verbs Present Participle	Cubriendo	Covering			
+1441052105482	Verbs Present Participle	Decidiendo	Deciding		ResolvingSettling	
+1441052211619	Verbs Present Participle	Saltando	Jumping		LeapingSkippingOmitting	
+1441119485762	Verbs Present Participle	Manteniendo	Maintaining		Keeping	
+1441119656204	Verbs Present Participle	Respetando	Respecting			
+1441119770577	Verbs Present Participle	Entrando	Entering		Going inComing in	
+1441120299048	Verbs Present Participle	Despertando	Waking up			
+1441120666057	Verbs Present Participle	Encontrando	Finding		Encountering	
+1441120782196	Verbs Present Participle	Descubriendo	Discovering			
+1441120868420	Verbs Present Participle	Entendiendo	Understanding	Comprendiendo		
+1441120952938	Verbs Present Participle	Comprendiendo	Understanding	Entendiendo	Comprehending	
+1441121070850	Verbs Past Participle	Comprendido	Understood	Entendido	Comprehended	
+1441121271755	Verbs Present Participle	Evitando	Avoiding		Preventing	
+1441121296986	Verbs Present Participle	Firmando	Signing			
+1441121336975	Verbs Present Participle	Sintiendo	Feeling		Regretting	
+1441121608625	Verbs Present Participle	Recordando	Remembering		Reminding	
+1441121691823	Verbs Present Participle	Odiando	Hating			
+1441123669995	Verbs Present Participle	Llegando	Arriving	Alcanzando	ComingReaching	
+1441123830191	Verbs Present Participle	Ocupando	Concerning		Taking up	
+1441124006244	Verbs Present Participle	Ocurriendo	Occurring		Happening	
+1441124092598	Verbs Present Participle	Pudiendo	Being Able			
+1441124197716	Verbs Present Participle	Reservando	Reserving		Keeping	
+1441124277104	Verbs Present Participle	Siendo	Being	Estando		
+1441124393628	Verbs Present Participle	Estando	Being	Siendo		
